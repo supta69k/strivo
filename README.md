@@ -31,10 +31,23 @@ npm run watch:css   # rebuild output.css on changes
 python -m http.server 8000 --directory src
 ```
 
+## Deploy (GitHub Pages)
+
+The live site is served from the `docs/` folder on `main` (GitHub Pages, branch-based — no GitHub Actions needed):
+
+```bash
+npm run build:css   # if you changed styles
+npm run sync:site   # copy src/ -> docs/
+git add -A && git commit -m "update site" && git push
+```
+
+Pages publishes automatically a minute or so after each push.
+
 ## Structure
 
 ```
 src/            site pages, compiled output.css, custom style.css, images
 input.css       Tailwind entry (theme tokens, fonts, plugins)
-.github/        GitHub Actions deploy workflow
+docs/           deployable copy of src/ served by GitHub Pages
+scripts/        sync-site.js (copies src -> docs)
 ```

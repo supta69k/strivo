@@ -5,6 +5,7 @@
   "scripts": {
     "build:css": "tailwindcss -i ./src/input.css -o ./src/output.css",
     "watch:css": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "sync:site": "node scripts/sync-site.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

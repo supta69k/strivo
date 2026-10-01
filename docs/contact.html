@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Strivo</title>
+    <meta name="description" content="Get in touch with the Strivo team — we're here to help.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+    <link href="./output.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <style>
+        .transition-opacity {
+            transition: opacity 0.3s ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="relative">
+
+    <div id="success-popup" class="hidden fixed top-10 left-1/2 transform -translate-x-1/2 z-50 bg-white border-l-4 border-[#2684FF] shadow-lg rounded-md px-6 py-4 flex items-center gap-4 transition-opacity duration-300">
+        <div class="text-green-500">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        </div>
+        <div>
+            <h4 class="font-bold text-[#3B3B3B]">Success!</h4>
+            <p class="text-sm text-gray-600">Your message has been sent successfully.</p>
+        </div>
+    </div>
+
+    <header class="navbar sticky top-0 z-40 mt-3 bg-white/85 backdrop-blur-md">
+        <div class="mx-auto flex w-full max-w-[1200px] items-center justify-between px-5 py-3">
+            <a href="index.html" class="flex items-center" aria-label="Strivo home"><img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto"></a>
+            <nav class="hidden md:block" aria-label="Main navigation">
+                <ul class="flex items-center gap-10 lg:gap-[48px] font-Inter-Tight font-normal">
+                    <li><a class="transition-colors hover:text-[#2C34F6]" href="index.html">Home</a></li>
+                    <li><a class="transition-colors hover:text-[#2C34F6]" href="Features.html">Features</a></li>
+                    <li><a class="transition-colors hover:text-[#2C34F6]" href="contact.html">Contact</a></li>
+                    <li><a class="transition-colors hover:text-[#2C34F6]" href="about.html">About</a></li>
+                </ul>
+            </nav>
+            <div class="flex items-center gap-2">
+                <button class="hidden border-2 px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn">Log In</button>
+                <button class="nav-toggle flex flex-col items-center justify-center gap-[5px] p-2.5 md:hidden" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+                    <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
+                    <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-opacity duration-300"></span>
+                    <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="mobile-menu hidden border-t border-black/5 bg-white md:hidden">
+            <ul class="flex flex-col gap-1 px-5 py-4 font-Inter-Tight">
+                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="index.html">Home</a></li>
+                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="Features.html">Features</a></li>
+                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="contact.html">Contact</a></li>
+                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="about.html">About</a></li>
+                <li class="mt-2 sm:hidden"><button class="w-full rounded-[33px] bg-[#110F16] px-6 py-3 font-Inter-Tight text-white openModalBtn">Log In</button></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="flex flex-col lg:flex-row w-full lg:h-[800px] items-center justify-center gap-16 lg:gap-[205px] py-16 lg:py-0 px-4">
+        <div class="flex flex-col gap-16 lg:gap-[239px]" data-reveal>
+            <div>
+                <div class="flex flex-col gap-[16px]">
+                    <div class="font-Fraunces text-Fraunces-h2 leading-Fraunces-h1 tracking-Fraunces-h1 ">Contact us</div>
+                    <div class="w-[355px] font-Inter-Tight text-h3 leading-h1 text-[#3B3B3B]">We’re here to help! At Biotix, we prioritize your experience and are committed to resolving any issues you may encounter.</div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-[22px]">
+                <div class="flex items-center gap-[12px]">
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="23" viewBox="0 0 22 23" fill="none">
+                            <path d="M12.8386 13.979C12.2913 14.3439 11.6555 14.5368 11 14.5368C10.3446 14.5368 9.70879 14.3439 9.16145 13.979L0.14648 7.96883C0.0964648 7.93548 0.0477383 7.90072 0 7.86497V17.7133C0 18.8424 0.916309 19.7385 2.02525 19.7385H19.9747C21.1038 19.7385 22 18.8222 22 17.7133V7.86493C21.9521 7.90077 21.9033 7.93561 21.8532 7.969L12.8386 13.979Z" fill="#2684FF" />
+                            <path d="M0.861523 6.89623L9.8765 12.9064C10.2178 13.134 10.6089 13.2477 11 13.2477C11.3911 13.2477 11.7822 13.1339 12.1235 12.9064L21.1385 6.89623C21.6779 6.53679 22 5.93523 22 5.28597C22 4.1696 21.0918 3.26141 19.9754 3.26141H2.02456C0.908231 3.26146 0 4.16964 0 5.28705C0 5.93523 0.322094 6.53679 0.861523 6.89623Z" fill="#2684FF" />
+                        </svg>
+                    </div>
+                    <div class="font-Inter-Tight text-h3 leading-h1 ">hello@site.com</div>
+                </div>
+                <div class="flex items-center gap-[12px]">
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="23" height="23" viewBox="0 0 23 23" fill="none">
+                            <g clip-path="url(#clip0_259_515)">
+                                <path d="M19.4941 15.9345C18.1273 14.7655 16.7402 14.0574 15.3902 15.2246L14.5841 15.9301C13.9943 16.4422 12.8977 18.8349 8.65792 13.9576C4.41899 9.08653 6.94151 8.32809 7.53219 7.82041L8.34272 7.11407C9.68565 5.94419 9.17885 4.47147 8.21028 2.95548L7.62578 2.03724C6.6528 0.524784 5.59328 -0.468508 4.24682 0.699604L3.51929 1.33531C2.9242 1.76883 1.26076 3.17798 0.857265 5.85501C0.371656 9.0671 1.90353 12.7454 5.41317 16.7812C8.91839 20.8189 12.3503 22.8469 15.6013 22.8116C18.303 22.7825 19.9347 21.3327 20.445 20.8056L21.1752 20.169C22.5181 19.0018 21.6837 17.8134 20.3161 16.6417L19.4941 15.9345Z" fill="#2684FF" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_259_515">
+                                    <rect width="22.625" height="22.625" fill="white" transform="translate(0 0.1875)" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="font-Inter-Tight text-h3 leading-h1 ">+1-395-385-4819</div>
+                </div>
+                <div class="flex items-center gap-[12px]">
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="25" viewBox="0 0 24 25" fill="none">
+                            <g clip-path="url(#clip0_259_508)">
+                                <path d="M12.0005 0.5C7.20775 0.5 3.30859 4.39916 3.30859 9.19184C3.30859 15.1397 11.087 23.8715 11.4182 24.2404C11.7292 24.5868 12.2723 24.5862 12.5828 24.2404C12.914 23.8715 20.6924 15.1397 20.6924 9.19184C20.6923 4.39916 16.7932 0.5 12.0005 0.5ZM12.0005 13.565C9.58914 13.565 7.62742 11.6032 7.62742 9.19184C7.62742 6.7805 9.58919 4.81878 12.0005 4.81878C14.4118 4.81878 16.3735 6.78055 16.3735 9.19189C16.3735 11.6032 14.4118 13.565 12.0005 13.565Z" fill="#2684FF" />
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_259_508">
+                                    <rect width="24" height="24" fill="white" transform="translate(0 0.5)" />
+                                </clipPath>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="font-Inter-Tight text-h3 leading-h1 ">14, Madison Street, NY, USA 10006</div>
+                </div>
+            </div>
+        </div>
+
+        <form id="contactForm" class="flex flex-col gap-[24px] lg:mt-[-20px] w-full max-w-[480px]" data-reveal>
+
+            <div class="flex flex-col sm:flex-row gap-4 sm:gap-[30px]">
+                <div class="flex-1">
+                    <input class="border-[1px] border-[rgba(59,59,59,0.08)] rounded-[8px] w-full h-[56px] px-[20px] focus:outline-none focus:ring-2 focus:ring-[#2684FF]"
+                           type="text" id="fname" name="fname" placeholder="First Name" required
+                           oninput="this.value = this.value.replace(/[^A-Za-z\s]/g, '')">
+                </div>
+                <div class="flex-1">
+                    <input class="border-[1px] border-[rgba(59,59,59,0.08)] rounded-[8px] w-full h-[56px] px-[20px] focus:outline-none focus:ring-2 focus:ring-[#2684FF]"
+                           type="text" id="lname" name="lname" placeholder="Last Name" required
+                           oninput="this.value = this.value.replace(/[^A-Za-z\s]/g, '')">
+                </div>
+            </div>
+
+            <div>
+                <div>
+                    <input class="border-[1px] border-[rgba(59,59,59,0.08)] rounded-[8px] w-full h-[56px] px-[20px] focus:outline-none focus:ring-2 focus:ring-[#2684FF]" type="email" id="email" name="email" placeholder="Enter your e-mail" required>
+                </div>
+            </div>
+            
+            <div>
+                <div>
+                    <input class="border-[1px] border-[rgba(59,59,59,0.08)] rounded-[8px] w-full h-[56px] px-[20px] focus:outline-none focus:ring-2 focus:ring-[#2684FF]"
+                           type="text" id="subject" name="subject" placeholder="Subject (Max 20 chars)" required maxlength="20">
+                </div>
+            </div>
+
+
+            <div>
+                <div>
+                    <textarea class="border-[1px] border-[rgba(59,59,59,0.08)] rounded-[8px] w-full h-[113px] p-[16px] px-[20px] resize-none focus:outline-none focus:ring-2 focus:ring-[#2684FF]" id="message" name="message" placeholder="Enter your message" required></textarea>
+                </div>
+            </div>
+
+            <div>
+                <button type="submit" class="flex w-full h-[48px] px-[22px] py-[14px] justify-center items-center gap-[16px] rounded-[50px] border-[1.5px] border-[rgba(59, 59, 59, 0.12)] bg-[#2684FF] text-[#FFF] hover:bg-blue-600 transition-colors">Send Message</button>
+            </div>
+        </form>
+
+    </section>
+
+    <!-- log in modal -->
+    <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 backdrop-blur-xl hidden"
+        role="dialog" aria-modal="true" aria-label="Log in to Strivo">
+        <div id="loginModal"
+            class="modal relative w-full max-w-[581px] rounded-[13px] border-[1px] border-[#B3B3B3] bg-[#FFF] flex flex-col items-center justify-center px-6 py-12 min-h-[647px]">
+            <div class="modal-content flex flex-col items-center justify-center w-full">
+
+                <button type="button" aria-label="Close login dialog"
+                    class="closeModalBtn absolute right-5 top-4 text-[32px] leading-none text-[#4F4F59] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
+                <div class="flex items-center justify-center"><img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto"></div>
+
+                <div class="flex flex-col items-center justify-center mt-[53px]">
+                    <h2 class="text-[32px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#000]">Welcome Back</h2>
+                    <p class="text-center font-Inter-Tight text-h1 leading-[140%] tracking-h1 text-[#4D4D4D]">Please log in to continue</p>
+                </div>
+
+                <form class="flex flex-col items-center justify-center w-full">
+                    <div class="input-group w-full flex justify-center">
+                        <input type="email" placeholder="Email" aria-label="Email"
+                            class="w-full max-w-[421px] h-[57px] bg-[#F2F2F2] rounded-[33px] text-center mt-[40px] md:mt-[77px] focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+                    </div>
+                    <div class="input-group w-full flex justify-center">
+                        <input type="password" placeholder="Password" aria-label="Password"
+                            class="w-full max-w-[421px] h-[57px] bg-[#F2F2F2] rounded-[33px] text-center mt-[38px] focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+                    </div>
+                    <div><button type="submit"
+                            class="w-[230px] h-[51px] flex justify-center items-center bg-[#3189FE] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-[33px] transition-colors hover:bg-[#2C34F6]">Log in</button></div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

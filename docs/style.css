@@ -1,0 +1,131 @@
+/* ============================================================
+   Strivo — custom styles on top of Tailwind (output.css)
+   ============================================================ */
+
+html {
+  scroll-behavior: smooth;
+  /* The design is light-themed; force a white canvas so dark-mode
+     browsers don't render the page on a black background. */
+  background-color: #ffffff;
+  color-scheme: light;
+}
+
+/* ------------------------------------------------------------
+   Pricing cards — hover/active swap (driven by script.js)
+   ------------------------------------------------------------ */
+.card-1,
+.card-2,
+.card-3 {
+  transition: transform 0.3s ease, background-color 0.3s ease,
+    box-shadow 0.3s ease, border-radius 0.3s ease;
+}
+
+.card-1.active,
+.card-3.active {
+  background: #2C34F6 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 32px rgba(44, 52, 246, 0.15) !important;
+  transform: scale(1.05) !important;
+  z-index: 10 !important;
+}
+
+.card-1.active *,
+.card-3.active * {
+  color: #FFF !important;
+}
+
+.card-2:not(.active) {
+  background: #FFF !important;
+  transform: scale(1) !important;
+  z-index: 0 !important;
+}
+
+.card-2:not(.active) * {
+  color: #110F16 !important;
+}
+
+/* Keep the divider readable in both states */
+.card-1.active .line-1,
+.card-3.active .line-3 {
+  background: #FFF;
+  opacity: 0.7;
+}
+
+.card-2:not(.active) .line-2 {
+  background: black;
+  opacity: 1;
+}
+
+.card-1.active .price-button-1,
+.card-3.active .price-button-3 {
+  background: #FFF !important;
+  color: #110F16 !important;
+}
+
+/* ------------------------------------------------------------
+   Marquee tracks — GSAP drives the motion (see script.js);
+   CSS only provides the layout primitives.
+   ------------------------------------------------------------ */
+.brand-carousel-container {
+  width: 90%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+.brand-carousel-track,
+.testimonial-carousel-track,
+.testimonial-carousel-track-2 {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.logo,
+.card {
+  flex: 0 0 auto;
+}
+
+/* ------------------------------------------------------------
+   Hamburger icon → X
+   ------------------------------------------------------------ */
+.nav-toggle span {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-toggle.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ------------------------------------------------------------
+   Responsive helpers for the repeated testimonial cards
+   (their fixed Tailwind sizes are correct on desktop)
+   ------------------------------------------------------------ */
+@media (max-width: 767px) {
+
+  .testimonial-carousel-track .card,
+  .testimonial-carousel-track-2 .card {
+    width: 80vw !important;
+    height: auto !important;
+    min-height: 250px;
+  }
+}
+
+/* Respect users who prefer reduced motion for the nav toggle */
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .nav-toggle span {
+    transition: none;
+  }
+}
