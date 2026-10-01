@@ -1,0 +1,22 @@
+{
+  "name": "tailwind-test3",
+  "version": "1.0.0",
+  "description": "Strivo — SaaS landing site (Tailwind CSS v4 + GSAP)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./src/output.css",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "@tailwindcss/vite": "^4.1.13",
+    "tailwindcss": "^4.1.13"
+  },
+  "devDependencies": {
+    "tailwindcss-intersect": "^2.2.0",
+    "tailwindcss-motion": "^1.1.1"
+  }
+}

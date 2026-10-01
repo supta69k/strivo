@@ -1,0 +1,9 @@
+# dependencies
+node_modules/
+
+# local QA screenshots
+.qa/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
