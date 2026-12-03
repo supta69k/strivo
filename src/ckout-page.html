@@ -1,138 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Checkout — Strivo</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
-    <link href="./output.css" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
-    <style>
-        /* Custom styles to hide standard select arrow for custom styling */
-        .appearance-none {
-            -webkit-appearance: none;
-            -moz-appearance: none;
-            appearance: none;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Strivo</title>
+  <meta name="description" content="Complete your Strivo Standard plan checkout securely.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@300..700&display=swap">
+  <link href="./output.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <style>
+    .appearance-none {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+  </style>
 </head>
-<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen p-4">
+<body class="bg-gray-100 font-Inter-Tight flex flex-col items-center justify-center min-h-screen p-4 sm:p-6">
 
-    <header class="w-full max-w-[700px] flex items-center justify-between mb-6">
-        <a href="index.html" class="flex items-center gap-2 font-semibold text-lg text-[#110F16]">
-            <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto">
-        </a>
-        <a href="index.html" class="text-sm font-medium text-[#4F4F59] hover:text-[#2C34F6] transition-colors">&larr; Back to home</a>
-    </header>
+  <div id="checkout-toast" class="hidden fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-md bg-white border-l-4 border-[#2C34F6] shadow-lg rounded-md px-5 py-4 flex items-center gap-4" role="status" aria-live="polite">
+    <div class="text-green-500 shrink-0">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+    </div>
+    <div>
+      <h4 class="font-bold text-[#110F16]">Trial Started!</h4>
+      <p class="text-sm text-gray-600">Your 14-day Strivo Standard trial is ready.</p>
+    </div>
+  </div>
 
-    <div class="w-full max-w-[700px] bg-[#edf5ff]/20 border border-white/50 backdrop-blur-sm p-6 md:p-10 rounded-3xl shadow-sm">
-        
-        <div class="flex justify-center mb-8">
-            <div class="bg-white p-1 rounded-full inline-flex relative shadow-sm">
-                <button class="relative z-10 px-8 py-2 text-sm font-medium text-black bg-white border border-[#2684ff] rounded-full shadow-[2px_1px_21px_0_rgba(0,0,0,0.1)]">
-                    Pay with Card
-                </button>
-                <button class="relative z-10 px-8 py-2 text-sm font-medium text-black/70 hover:text-black transition-colors">
-                    Pay with Paypal
-                </button>
-            </div>
-        </div>
+  <header class="w-full max-w-[700px] flex items-center justify-between mb-6">
+    <a href="index.html" class="flex items-center gap-2 font-semibold text-lg text-[#110F16]" aria-label="Strivo home">
+      <picture>
+        <source srcset="strivo%20Logo.webp" type="image/webp">
+        <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
+      </picture>
+    </a>
+    <a href="index.html" class="text-sm font-medium text-[#4F4F59] hover:text-[#2C34F6] transition-colors">&larr; Back to home</a>
+  </header>
 
-        <form class="space-y-6">
-            
-            <div class="flex flex-col gap-2">
-                <label class="text-base font-medium text-black">Email</label>
-                <div class="relative">
-                    <input type="email" placeholder="Your@example.com" 
-                        class="w-full h-14 pl-5 rounded-lg border border-[#3b3b3b]/10 bg-white text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
-                </div>
-            </div>
-
-            <div class="flex flex-col gap-2">
-                <label class="text-base font-medium text-black">Card Number</label>
-                <div class="relative">
-                    <input type="text" placeholder="1234 1234 1234 1234" 
-                        class="w-full h-12 pl-5 rounded-lg border border-[#3b3b3b]/10 bg-white text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="flex flex-col gap-2">
-                    <label class="text-base font-medium text-black">Expiration date</label>
-                    <input type="text" placeholder="MM / YY" 
-                        class="w-full h-12 pl-5 rounded-lg border border-[#3b3b3b]/10 bg-white text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
-                </div>
-                <div class="flex flex-col gap-2">
-                    <label class="text-base font-medium text-black">Security code</label>
-                    <input type="text" placeholder="CVC" 
-                        class="w-full h-12 pl-5 rounded-lg border border-[#3b3b3b]/10 bg-white text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
-                </div>
-            </div>
-
-            <div class="flex flex-col gap-2">
-                <label class="text-base font-medium text-black">Cardholder name</label>
-                <div class="relative">
-                    <input type="text" placeholder="Jhon More Doe" 
-                        class="w-full h-12 pl-5 rounded-lg border border-[#3b3b3b]/10 bg-white text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
-                </div>
-            </div>
-
-            <div class="pt-4">
-                <label class="text-base font-medium text-black mb-2 block">Billing Address</label>
-                <div class="flex flex-col shadow-sm">
-                    <div class="relative">
-                        <select class="w-full h-12 pl-5 pr-10 appearance-none rounded-t-lg border border-[#3b3b3b]/30 bg-white text-sm font-medium text-black focus:outline-none focus:z-10 focus:border-[#2684ff]">
-                            <option>United States</option>
-                            <option>United Kingdom</option>
-                            <option>Canada</option>
-                        </select>
-                        <div class="pointer-events-none absolute inset-y-0 right-5 flex items-center px-2 text-gray-700">
-                            <svg class="fill-current h-3 w-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
-                        </div>
-                    </div>
-                    
-                    <input type="text" placeholder="Address line 1" 
-                        class="w-full h-12 pl-5 border-x border-b border-[#3b3b3b]/30 bg-white text-sm font-medium text-black placeholder:text-black/80 focus:outline-none focus:z-10 focus:border-[#2684ff]">
-
-                    <div class="relative">
-                        <select class="w-full h-12 pl-5 pr-10 appearance-none border-x border-b border-[#3b3b3b]/30 bg-white text-sm font-medium text-black/80 focus:outline-none focus:z-10 focus:border-[#2684ff]">
-                            <option value="" disabled selected>Select a state...</option>
-                            <option>California</option>
-                            <option>New York</option>
-                            <option>Texas</option>
-                        </select>
-                        <div class="pointer-events-none absolute inset-y-0 right-5 flex items-center px-2 text-gray-700">
-                            <svg class="fill-current h-3 w-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
-                        </div>
-                    </div>
-
-                    <div class="flex w-full">
-                        <input type="text" placeholder="City" 
-                            class="w-1/2 h-12 pl-5 rounded-bl-lg border-l border-b border-[#3b3b3b]/30 bg-white text-sm font-medium text-black placeholder:text-black/80 focus:outline-none focus:z-10 focus:border-[#2684ff]">
-                        
-                        <input type="text" placeholder="ZIP" 
-                            class="w-1/2 h-12 pl-5 rounded-br-lg border-x border-b border-[#3b3b3b]/30 bg-white text-sm font-medium text-black placeholder:text-black/80 focus:outline-none focus:z-10 focus:border-[#2684ff]">
-                    </div>
-                </div>
-            </div>
-
-            <div class="pt-4 space-y-3">
-                <div class="flex justify-between items-center">
-                    <p class="text-base font-medium text-black">Subtotal</p>
-                    <p class="text-base font-medium text-black">$99.00</p>
-                </div>
-                <div class="flex justify-between items-center">
-                    <p class="text-xl font-medium text-black">Total</p>
-                    <p class="text-xl font-medium text-black">$99.00</p>
-                </div>
-            </div>
-
-            <button class="w-full h-[88px] rounded-lg bg-[#2684ff]/50 hover:bg-[#2684ff] transition-colors flex items-center justify-center group">
-                <span class="text-2xl font-bold text-white group-hover:text-white">Pay $99.00</span>
-            </button>
-
-        </form>
+  <main class="w-full max-w-[700px] bg-white/80 border border-white/60 backdrop-blur-sm p-5 sm:p-8 md:p-10 rounded-3xl shadow-sm">
+    <div class="flex justify-center mb-7 sm:mb-8">
+      <div class="bg-gray-100 p-1 rounded-full w-full sm:w-auto flex relative shadow-inner" role="tablist" aria-label="Payment method">
+        <button type="button" role="tab" aria-selected="true" data-pay-tab="card"
+          class="flex-1 sm:flex-initial relative z-10 px-4 sm:px-8 py-2.5 text-sm font-medium text-black bg-white border border-[#2684ff] rounded-full shadow-[2px_1px_21px_0_rgba(0,0,0,0.08)] cursor-pointer transition-all">
+          Pay with Card
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-pay-tab="paypal"
+          class="flex-1 sm:flex-initial relative z-10 px-4 sm:px-8 py-2.5 text-sm font-medium text-black/70 hover:text-black rounded-full cursor-pointer transition-all">
+          Pay with Paypal
+        </button>
+      </div>
     </div>
 
+    <form id="checkoutForm" class="space-y-5 sm:space-y-6">
+      <div class="flex flex-col gap-2">
+        <label for="checkout-email" class="text-base font-medium text-black">Email</label>
+        <input id="checkout-email" type="email" placeholder="you@example.com" autocomplete="email" required
+          class="w-full min-w-0 h-12 sm:h-14 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+      </div>
+
+      <div data-card-fields class="space-y-5 sm:space-y-6">
+        <div class="flex flex-col gap-2">
+          <label for="card-number" class="text-base font-medium text-black">Card Number</label>
+          <input id="card-number" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234"
+            class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex flex-col gap-2">
+            <label for="card-exp" class="text-base font-medium text-black">Expiration date</label>
+            <input id="card-exp" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY"
+              class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="card-cvc" class="text-base font-medium text-black">Security code</label>
+            <input id="card-cvc" type="text" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC"
+              class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="card-name" class="text-base font-medium text-black">Cardholder name</label>
+          <input id="card-name" type="text" autocomplete="cc-name" placeholder="John Doe"
+            class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+        </div>
+      </div>
+
+      <div data-paypal-note class="hidden rounded-xl border border-[#2684ff]/30 bg-[#edf5ff]/50 p-4 text-sm text-[#110F16]">
+        You will be redirected to PayPal to authorize your 14-day free trial and $99.00/mo Standard subscription.
+      </div>
+
+      <div class="pt-2">
+        <label class="text-base font-medium text-black mb-2 block">Billing Address</label>
+        <div class="flex flex-col shadow-sm">
+          <div class="relative">
+            <select aria-label="Country" autocomplete="country-name" class="w-full min-w-0 h-12 pl-4 sm:pl-5 pr-10 appearance-none rounded-t-lg border border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black focus:outline-none focus:z-10 focus:border-[#2684ff]">
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Canada</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-4 flex items-center px-2 text-gray-700">
+              <svg class="fill-current h-3 w-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+            </div>
+          </div>
+
+          <input type="text" placeholder="Address line 1" aria-label="Address line 1" autocomplete="address-line1"
+            class="w-full min-w-0 h-12 px-4 sm:px-5 border-x border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black placeholder:text-black/60 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+
+          <div class="relative">
+            <select aria-label="State" autocomplete="address-level1" class="w-full min-w-0 h-12 pl-4 sm:pl-5 pr-10 appearance-none border-x border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black/80 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+              <option value="" disabled selected>Select a state...</option>
+              <option>California</option>
+              <option>New York</option>
+              <option>Texas</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-4 flex items-center px-2 text-gray-700">
+              <svg class="fill-current h-3 w-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+            </div>
+          </div>
+
+          <div class="flex w-full">
+            <input type="text" placeholder="City" aria-label="City" autocomplete="address-level2"
+              class="w-1/2 min-w-0 h-12 px-4 sm:px-5 rounded-bl-lg border-l border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black placeholder:text-black/60 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+
+            <input type="text" inputmode="numeric" placeholder="ZIP" aria-label="ZIP code" autocomplete="postal-code"
+              class="w-1/2 min-w-0 h-12 px-4 sm:px-5 rounded-br-lg border-x border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black placeholder:text-black/60 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-2 space-y-2 border-t border-black/5">
+        <div class="flex justify-between items-center pt-2">
+          <p class="text-base font-medium text-black">Subtotal</p>
+          <p class="text-base font-medium text-black">$99.00</p>
+        </div>
+        <div class="flex justify-between items-center">
+          <p class="text-xl font-semibold text-black">Total</p>
+          <p class="text-xl font-semibold text-black">$99.00</p>
+        </div>
+      </div>
+
+      <button type="submit" class="w-full h-14 sm:h-[68px] rounded-xl bg-[#2C34F6] hover:bg-[#1f28d8] transition-colors flex items-center justify-center text-lg sm:text-xl font-semibold text-white cursor-pointer">
+        Pay $99.00
+      </button>
+    </form>
+  </main>
+
+  <script defer src="script.js"></script>
 </body>
 </html>

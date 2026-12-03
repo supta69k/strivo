@@ -8,6 +8,30 @@ html {
      browsers don't render the page on a black background. */
   background-color: #ffffff;
   color-scheme: light;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+}
+
+/* ------------------------------------------------------------
+   Background banners with WebP + PNG fallback
+   ------------------------------------------------------------ */
+.cta-banner {
+  background-image: url("Cta.png");
+  background-image: image-set(
+    url("Cta.webp") type("image/webp"),
+    url("Cta.png") type("image/png")
+  );
+}
+
+.testimonial-banner {
+  background-image: url("Testimonial.png");
+  background-image: image-set(
+    url("Testimonial.webp") type("image/webp"),
+    url("Testimonial.png") type("image/png")
+  );
 }
 
 /* ------------------------------------------------------------
@@ -25,8 +49,14 @@ html {
   background: #2C34F6 !important;
   border-radius: 16px !important;
   box-shadow: 0 8px 32px rgba(44, 52, 246, 0.15) !important;
-  transform: scale(1.05) !important;
   z-index: 10 !important;
+}
+
+@media (min-width: 1024px) {
+  .card-1.active,
+  .card-3.active {
+    transform: scale(1.04) !important;
+  }
 }
 
 .card-1.active *,
@@ -63,11 +93,23 @@ html {
 }
 
 /* ------------------------------------------------------------
+   About page — team card touch/keyboard flip state
+   ------------------------------------------------------------ */
+.pic.is-flipped .card-content {
+  transform: translateY(0);
+}
+
+.pic.is-flipped > picture > img,
+.pic.is-flipped > img {
+  transform: scale(1.08);
+}
+
+/* ------------------------------------------------------------
    Marquee tracks — GSAP drives the motion (see script.js);
    CSS only provides the layout primitives.
    ------------------------------------------------------------ */
 .brand-carousel-container {
-  width: 90%;
+  width: 100%;
   max-width: 1200px;
   overflow: hidden;
 }
@@ -104,28 +146,18 @@ html {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* ------------------------------------------------------------
-   Responsive helpers for the repeated testimonial cards
-   (their fixed Tailwind sizes are correct on desktop)
-   ------------------------------------------------------------ */
-@media (max-width: 767px) {
-
-  .testimonial-carousel-track .card,
-  .testimonial-carousel-track-2 .card {
-    width: 80vw !important;
-    height: auto !important;
-    min-height: 250px;
-  }
-}
-
-/* Respect users who prefer reduced motion for the nav toggle */
+/* Respect users who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
-
   html {
     scroll-behavior: auto;
   }
 
   .nav-toggle span {
     transition: none;
+  }
+
+  [data-marquee] {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 }

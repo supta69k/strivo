@@ -2,411 +2,347 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About — Strivo</title>
-    <meta name="description" content="Meet the team and the mission behind Strivo.">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
-    <link href="./output.css" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Strivo</title>
+  <meta name="description" content="Meet the team and the mission behind Strivo.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@300..700&display=swap">
+  <link href="./output.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
 
-    <header class="navbar sticky top-0 z-40 mt-3 bg-white/85 backdrop-blur-md">
-        <div class="mx-auto flex w-full max-w-[1200px] items-center justify-between px-5 py-3">
-            <a href="index.html" class="flex items-center" aria-label="Strivo home"><img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto"></a>
-            <nav class="hidden md:block" aria-label="Main navigation">
-                <ul class="flex items-center gap-10 lg:gap-[48px] font-Inter-Tight font-normal">
-                    <li><a class="transition-colors hover:text-[#2C34F6]" href="index.html">Home</a></li>
-                    <li><a class="transition-colors hover:text-[#2C34F6]" href="Features.html">Features</a></li>
-                    <li><a class="transition-colors hover:text-[#2C34F6]" href="contact.html">Contact</a></li>
-                    <li><a class="transition-colors hover:text-[#2C34F6]" href="about.html">About</a></li>
-                </ul>
-            </nav>
-            <div class="flex items-center gap-2">
-                <button class="hidden border-2 px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn">Log In</button>
-                <button class="nav-toggle flex flex-col items-center justify-center gap-[5px] p-2.5 md:hidden" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
-                    <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
-                    <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-opacity duration-300"></span>
-                    <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
-                </button>
-            </div>
-        </div>
-        <div id="mobileMenu" class="mobile-menu hidden border-t border-black/5 bg-white md:hidden">
-            <ul class="flex flex-col gap-1 px-5 py-4 font-Inter-Tight">
-                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="index.html">Home</a></li>
-                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="Features.html">Features</a></li>
-                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="contact.html">Contact</a></li>
-                <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="about.html">About</a></li>
-                <li class="mt-2 sm:hidden"><button class="w-full rounded-[33px] bg-[#110F16] px-6 py-3 font-Inter-Tight text-white openModalBtn">Log In</button></li>
-            </ul>
-        </div>
-    </header>
+  <header class="navbar sticky top-0 z-40 mt-3 bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex w-full max-w-[1200px] items-center justify-between px-5 py-3">
+      <a href="index.html" class="flex items-center" aria-label="Strivo home">
+        <picture>
+          <source srcset="strivo%20Logo.webp" type="image/webp">
+          <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
+        </picture>
+      </a>
+      <nav class="hidden md:block" aria-label="Main navigation">
+        <ul class="flex items-center gap-10 lg:gap-[48px] font-Inter-Tight font-normal">
+          <li><a class="transition-colors hover:text-[#2C34F6]" href="index.html">Home</a></li>
+          <li><a class="transition-colors hover:text-[#2C34F6]" href="Features.html">Features</a></li>
+          <li><a class="transition-colors hover:text-[#2C34F6]" href="contact.html">Contact</a></li>
+          <li><a class="text-[#2C34F6] font-medium transition-colors hover:text-[#2C34F6]" href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button type="button" class="hidden border-2 px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn cursor-pointer">Log In</button>
+        <button type="button" class="nav-toggle flex flex-col items-center justify-center gap-[5px] p-2.5 md:hidden cursor-pointer" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
+          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-opacity duration-300"></span>
+          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="mobile-menu hidden overflow-hidden border-t border-black/5 bg-white md:hidden">
+      <ul class="flex flex-col gap-1 px-5 py-4 font-Inter-Tight">
+        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="index.html">Home</a></li>
+        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="Features.html">Features</a></li>
+        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="contact.html">Contact</a></li>
+        <li><a class="block rounded-lg px-3 py-2.5 text-[#2C34F6] font-medium bg-[#F2F2F2]" href="about.html" aria-current="page">About</a></li>
+        <li class="mt-2 sm:hidden"><button type="button" class="w-full rounded-[33px] bg-[#110F16] px-6 py-3 font-Inter-Tight text-white openModalBtn cursor-pointer">Log In</button></li>
+      </ul>
+    </div>
+  </header>
 
-
-
-
-
-    <section class="flex flex-col items-center mt-16 md:mt-[100px] gap-[102px] px-4">
-        <div class="flex flex-col w-full max-w-[363px] items-center justify-center gap-[16px]">
-            <div class="font-Inter-Tight text-h2 leading-h1 tracking-h2 text-[#FF8473] text-center">The Solutions</div>
-            <div
-                class="font-Fraunces text-Fraunces-h3 leading-Fraunces-h3 text-[#110F16] tracking-Fraunces-h3 text-center">
-                Meet The Team</div>
-        </div>
-
-
-    </section>
-
-
-    <div class="flex flex-wrap gap-6 items-center justify-center mt-[102px] px-4">
-        <div class="pic relative overflow-hidden group w-full max-w-[416px] h-auto aspect-[416/458] rounded-lg" data-reveal>
-
-            <img src="profile.png" alt="Portrait of team member one" class="w-full h-full object-cover
-                transition-transform duration-500 ease-in-out
-                group-hover:scale-110">
-
-            <div class="card-content absolute inset-0
-                transform translate-y-full 
-                transition-transform duration-500 ease-in-out
-                group-hover:translate-y-0 bottom-[-5px]">
-
-                <img src="image-hover.png" alt="Profile details" class="w-full h-full object-cover">
-            </div>
-        </div>
-
-
-        <div class="pic relative overflow-hidden group w-full max-w-[416px] h-auto aspect-[416/458] rounded-lg" data-reveal>
-
-            <img src="profile2.png" alt="Portrait of team member two" class="w-full h-full object-cover
-                transition-transform duration-500 ease-in-out
-                group-hover:scale-110">
-
-            <div class="card-content absolute inset-0
-                transform translate-y-full 
-                transition-transform duration-500 ease-in-out
-                group-hover:translate-y-0 bottom-[-5px]">
-
-                <img src="image-hover2.png" alt="Profile details" class="w-full h-full object-cover">
-            </div>
-        </div>
-
-
-        <div class="pic relative overflow-hidden group w-full max-w-[416px] h-auto aspect-[416/458] rounded-lg" data-reveal>
-
-            <img src="profile3.png" alt="Portrait of team member three" class="w-full h-full object-cover
-                transition-transform duration-500 ease-in-out
-                group-hover:scale-110">
-
-            <div class="card-content absolute inset-0
-                transform translate-y-full 
-                transition-transform duration-500 ease-in-out
-                group-hover:translate-y-0">
-
-                <img src="image-hover-3.png" alt="Profile details" class="w-full h-full object-cover">
-            </div>
-        </div>
+  <section class="flex flex-col items-center mt-12 sm:mt-16 md:mt-[100px] px-4">
+    <div class="flex flex-col w-full max-w-[420px] items-center justify-center gap-[12px]">
+      <div class="font-Inter-Tight text-h2 leading-h1 tracking-h2 text-[#FF8473] text-center">The Solutions</div>
+      <h1 class="font-Fraunces text-[34px] sm:text-[44px] md:text-Fraunces-h3 leading-[120%] text-[#110F16] tracking-Fraunces-h3 text-center">
+        Meet The Team
+      </h1>
     </div>
 
-
-    <section class="flex flex-col items-center mt-24 md:mt-[200px] justify-center px-4">
-        <div class="flex flex-col w-full max-w-[697px] gap-[32px]" data-reveal>
-            <div class="font-Fraunces text-[40px] md:text-[72px] leading-[115%] tracking-Fraunces-h2 text-[#110F16]">Our Story
-            </div>
-            <div class="font-Inter-Tight text-h1 leading-h1 tracking-h1 font-medium  text-[#110F16]">There are many
-                variations of passages of available, but the majority have suffered alteration in some form, by injected
-                humour, or randomised words which don't look even</div>
-            <div class="font-Inter-Tight text-h2 leading-h1 text-[#110F16] mt-[-8px]">lf the generators on the Internet
-                tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It
-                uses a dictionary of over Latin words, combined with a handful of model sentence structures.</div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-[1296px] mx-auto mt-10 md:mt-[72px] justify-items-center">
+      <div class="pic relative overflow-hidden group w-full max-w-[416px] aspect-[416/458] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" data-reveal tabindex="0" aria-label="Team member one details">
+        <picture>
+          <source srcset="profile.webp" type="image/webp">
+          <img src="profile.png" alt="Portrait of team member one" class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110" width="416" height="458" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="card-content absolute inset-0 transform translate-y-full transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+          <picture>
+            <source srcset="image-hover.webp" type="image/webp">
+            <img src="image-hover.png" alt="Profile details" class="w-full h-full object-cover" width="416" height="458" loading="lazy" decoding="async">
+          </picture>
         </div>
+      </div>
 
-        <div class="flex flex-wrap gap-6 md:gap-[24px] justify-center items-center mt-12 md:mt-[91px]" data-reveal>
-            <div><img src="Rectangle 3192.png" alt="Team at work" class="w-full max-w-[746px] h-auto" width="746" height="506" loading="lazy"></div>
-            <div><img src="Rectangle 3193.png" alt="Team collaboration" class="w-full max-w-[526px] h-auto" width="526" height="541" loading="lazy"></div>
-
+      <div class="pic relative overflow-hidden group w-full max-w-[416px] aspect-[416/458] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" data-reveal tabindex="0" aria-label="Team member two details">
+        <picture>
+          <source srcset="profile2.webp" type="image/webp">
+          <img src="profile2.png" alt="Portrait of team member two" class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110" width="416" height="458" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="card-content absolute inset-0 transform translate-y-full transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+          <picture>
+            <source srcset="image-hover2.webp" type="image/webp">
+            <img src="image-hover2.png" alt="Profile details" class="w-full h-full object-cover" width="416" height="458" loading="lazy" decoding="async">
+          </picture>
         </div>
-        <div class="flex flex-wrap gap-10 lg:gap-[62px] justify-center items-center mt-10 md:mt-[62px]">
-            <div> <img src="Rectangle 3194.png" alt="Office space" class="w-full max-w-[259px] h-auto" width="259" height="237" loading="lazy"></div>
-            <div class="w-full max-w-[576px] flex flex-col gap-[16px] lg:mt-[101px]" data-reveal>
-                <div class="font-Inter-Tight text-h1 font-medium leading-h1 tracking-h1 text-[#FF8473]">About us</div>
-                <div class="font-Fraunces text-[28px] md:text-Fraunces-h3 leading-Fraunces-h3 text-[#110F16]">What’s the mission behind
-                    Strivo?</div>
-                <div class="font-Inter-Tight text-h2 leading-h1 text-[#110F16]">If you are going to use a passage of
-                    text, you need to be sure there isn't anything. There are many variations of passages of available,
-                    but the majority have suffered alteration in some form, by injected humour, or randomised words.
-                </div>
-            </div>
+      </div>
+
+      <div class="pic relative overflow-hidden group w-full max-w-[416px] sm:col-span-2 lg:col-span-1 aspect-[416/458] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" data-reveal tabindex="0" aria-label="Team member three details">
+        <picture>
+          <source srcset="profile3.webp" type="image/webp">
+          <img src="profile3.png" alt="Portrait of team member three" class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110" width="416" height="458" loading="lazy" decoding="async">
+        </picture>
+        <div class="card-content absolute inset-0 transform translate-y-full transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+          <picture>
+            <source srcset="image-hover-3.webp" type="image/webp">
+            <img src="image-hover-3.png" alt="Profile details" class="w-full h-full object-cover" width="416" height="458" loading="lazy" decoding="async">
+          </picture>
         </div>
-
-
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <section class="flex flex-col mt-24 md:mt-[240px] items-center justify-center px-4">
-
-        <div
-            class="font-Fraunces text-Fraunces-h2 leading-Fraunces-h3 tracking-Fraunces-h3 text-[#0C0E17] flex flex-col items-center justify-center gap-10 lg:gap-[76px]">
-            <div class="text-[32px] md:text-[56px] split">Movers solutions to help buisess</div>
-
-            <div class="flex flex-wrap gap-10 lg:gap-[120px] justify-center items-center">
-                <div class="flex flex-col gap-[24px]">
-                    <div class="font-Fraunces text-[64px] md:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="40M">40M</div>
-                    <div class="font-Inter-Tight text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Happy clients
-                    </div>
-                    <div
-                        class="font-Inter-Tight text-h3 leading-h1 text-[#0C0E17] mt-[-14px] max-w-[286px] opacity-[0.7] tracking-[1px]">
-                        Whether you decide
-                        to proceed
-                        with a single job or use our discount.</div>
-                </div>
-
-                <div class="flex flex-col gap-[24px]">
-                    <div class="font-Fraunces text-[64px] md:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="15K+">15K+</div>
-                    <div class="font-Inter-Tight text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Revenue</div>
-                    <div
-                        class="font-Inter-Tight text-h3 leading-h1 text-[#0C0E17] mt-[-14px] max-w-[286px] opacity-[0.7] tracking-[1px]">
-                        Whether you decide
-                        to proceed
-                        with a single job or use our discount.</div>
-                </div>
-
-                <div class="flex flex-col gap-[24px]">
-                    <div class="font-Fraunces text-[64px] md:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="2K+">2K+</div>
-                    <div class="font-Inter-Tight text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Projects</div>
-                    <div
-                        class="font-Inter-Tight text-h3 leading-h1 text-[#0C0E17] mt-[-14px] max-w-[286px] opacity-[0.7] tracking-[1px]">
-                        Whether you decide
-                        to proceed
-                        with a single job or use our discount.</div>
-                </div>
-
-            </div>
-        </div>
-
-
-    </section>
-
-    <section class="flex flex-col items-center mt-24 md:mt-[240px] px-4">
-
-        <div class="flex flex-col items-center justify-center gap-[92px] w-full">
-            <div class="flex flex-col items-center justify-center gap-[24px] w-full max-w-[802px]">
-                <div
-                    class="font-Fraunces text-[40px] md:text-[72px] leading-Fraunces-h2 tracking-Fraunces-h2 text-[#110F16] flex flex-col items-center justify-center text-center">
-                    Our
-                    Blog</div>
-                <div class="font-Inter-Tight text-h1 leading-h1 text-center text-[#4F4F59]">It has variations of
-                    passages of available, but the majority have suffered alteration in some form, by injected humour,
-                    or randomised words which don't look even</div>
-            </div>
-
-            <div class="flex flex-wrap gap-8 lg:gap-[24px] justify-center items-center">
-                <div
-                    class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
-                    <div class="overflow-hidden rounded-t-[16px]">
-                        <img src="Rectangle 3441.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" loading="lazy">
-
-
-                    </div>
-                    <div class="max-w-[356px] gap-[8px] mt-[24px] px-[30px] py-8">
-                        <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023
-                        </div>
-                        <div class="font-Fraunces text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary
-                            to popular
-                            is belief is not simply random text</div>
-                    </div>
-
-                    <div
-                        class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-8 px-[30px] group-hover:gap-[16px] transition-all cursor-pointer">
-                        Read Full Story
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
-                            <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984"
-                                stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-
-                    </div>
-
-                </div>
-
-
-
-              <div
-                    class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
-                    <div class="overflow-hidden rounded-t-[16px]">
-                        <img src="Rectangle 3442.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" loading="lazy">
-
-
-                    </div>
-                    <div class="max-w-[356px] gap-[8px] mt-[24px] px-[30px] py-8">
-                        <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023
-                        </div>
-                        <div class="font-Fraunces text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary
-                            to popular
-                            is belief is not simply random text</div>
-                    </div>
-
-                    <div
-                        class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-8 px-[30px] group-hover:gap-[16px] transition-all cursor-pointer">
-                        Read Full Story
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
-                            <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984"
-                                stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-
-                    </div>
-
-                </div>
-
-
-
-<div
-                    class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
-                    <div class="overflow-hidden rounded-t-[16px]">
-                        <img src="Rectangle 3443.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" loading="lazy">
-
-
-                    </div>
-                    <div class="max-w-[356px] gap-[8px] mt-[24px] px-[30px] py-8">
-                        <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023
-                        </div>
-                        <div class="font-Fraunces text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary
-                            to popular
-                            is belief is not simply random text</div>
-                    </div>
-
-                    <div
-                        class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-8 px-[30px] group-hover:gap-[16px] transition-all cursor-pointer">
-                        Read Full Story
-                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none">
-                            <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984"
-                                stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-
-                    </div>
-
-                </div>
-
-
-
-            </div>
-
-
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOter -->
-    <footer class="w-full max-w-[1440px] mx-auto flex items-center justify-center mt-20 md:mt-[100px] px-6" data-reveal>
-        <div class="w-full max-w-[1286px] flex flex-wrap gap-10 lg:gap-[80px] xl:gap-[130px] items-start justify-center py-10">
-
-            <div class="w-full sm:w-[305px] flex flex-col gap-[36px]">
-                <div>
-                    <img src="Original Logo.png" alt="Strivo" class="h-[30px] w-auto">
-                </div>
-                <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">Strivo gives you the blocks needed to create a truly professional website for your SaaS.</div>
-            </div>
-
-            <nav class="flex flex-col gap-[29px]" aria-label="Solutions">
-                <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Solutions</div>
-                <ul class="gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Freelancer</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Data Analytics</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Small Business</a></li>
-                </ul>
-            </nav>
-
-            <nav class="flex flex-col gap-[29px]" aria-label="Company">
-                <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Company</div>
-                <ul class="gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">About</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Career</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-
-            <nav class="flex flex-col gap-[29px]" aria-label="Resource">
-                <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Resource</div>
-                <ul class="gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Customers</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Strategic Finance</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="#">Ebooks &amp; Guides</a></li>
-                </ul>
-            </nav>
-
-            <nav class="flex flex-col gap-[29px]" aria-label="Features">
-                <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Features</div>
-                <ul class="gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
-                    <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
-                </ul>
-            </nav>
-
-        </div>
-    </footer>
-
-
-
-
-    <!-- log in modal -->
-    <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 backdrop-blur-xl hidden"
-        role="dialog" aria-modal="true" aria-label="Log in to Strivo">
-        <div id="loginModal"
-            class="modal relative w-full max-w-[581px] rounded-[13px] border-[1px] border-[#B3B3B3] bg-[#FFF] flex flex-col items-center justify-center px-6 py-12 min-h-[647px]">
-            <div class="modal-content flex flex-col items-center justify-center w-full">
-
-                <button type="button" aria-label="Close login dialog"
-                    class="closeModalBtn absolute right-5 top-4 text-[32px] leading-none text-[#4F4F59] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
-                <div class="flex items-center justify-center"><img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto"></div>
-
-                <div class="flex flex-col items-center justify-center mt-[53px]">
-                    <h2 class="text-[32px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#000]">Welcome Back</h2>
-                    <p class="text-center font-Inter-Tight text-h1 leading-[140%] tracking-h1 text-[#4D4D4D]">Please log in to continue</p>
-                </div>
-
-                <form class="flex flex-col items-center justify-center w-full">
-                    <div class="input-group w-full flex justify-center">
-                        <input type="email" placeholder="Email" aria-label="Email"
-                            class="w-full max-w-[421px] h-[57px] bg-[#F2F2F2] rounded-[33px] text-center mt-[40px] md:mt-[77px] focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
-                    </div>
-                    <div class="input-group w-full flex justify-center">
-                        <input type="password" placeholder="Password" aria-label="Password"
-                            class="w-full max-w-[421px] h-[57px] bg-[#F2F2F2] rounded-[33px] text-center mt-[38px] focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
-                    </div>
-                    <div><button type="submit"
-                            class="w-[230px] h-[51px] flex justify-center items-center bg-[#3189FE] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-[33px] transition-colors hover:bg-[#2C34F6]">Log in</button></div>
-
-                </form>
-            </div>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flex flex-col items-center mt-20 md:mt-[160px] lg:mt-[200px] justify-center px-4">
+    <div class="flex flex-col w-full max-w-[697px] gap-6 sm:gap-[32px]" data-reveal>
+      <h2 class="font-Fraunces text-[36px] sm:text-[52px] md:text-[72px] leading-[115%] tracking-Fraunces-h2 text-[#110F16]">Our Story</h2>
+      <div class="font-Inter-Tight text-[18px] sm:text-h1 leading-h1 tracking-h1 font-medium text-[#110F16]">
+        There are many variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even.
+      </div>
+      <div class="font-Inter-Tight text-[16px] sm:text-h2 leading-h1 text-[#110F16] -mt-1 sm:mt-[-8px]">
+        If the generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over Latin words, combined with a handful of model sentence structures.
+      </div>
     </div>
 
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 w-full max-w-[1296px] mx-auto mt-10 md:mt-[91px] items-stretch" data-reveal>
+      <div class="md:col-span-7">
+        <picture class="block w-full h-full">
+          <source srcset="Rectangle%203192-sm.webp 640w, Rectangle%203192.webp 746w" sizes="(max-width: 768px) 95vw, 746px" type="image/webp">
+          <img src="Rectangle 3192.png" alt="Team at work" class="w-full h-full object-cover rounded-xl" width="746" height="506" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="md:col-span-5">
+        <picture class="block w-full h-full">
+          <source srcset="Rectangle%203193.webp" type="image/webp">
+          <img src="Rectangle 3193.png" alt="Team collaboration" class="w-full h-full object-cover rounded-xl" width="526" height="541" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-    <script src="script.js"></script>
+    <div class="flex flex-col md:flex-row gap-8 lg:gap-[62px] justify-center items-center mt-10 md:mt-[62px] w-full max-w-[900px]">
+      <div class="shrink-0 w-full max-w-[259px]">
+        <picture>
+          <source srcset="Rectangle%203194.webp" type="image/webp">
+          <img src="Rectangle 3194.png" alt="Office space" class="w-full h-auto rounded-xl" width="259" height="237" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="w-full max-w-[576px] flex flex-col gap-[16px]" data-reveal>
+        <div class="font-Inter-Tight text-[18px] sm:text-h1 font-medium leading-h1 tracking-h1 text-[#FF8473]">About us</div>
+        <h3 class="font-Fraunces text-[28px] sm:text-[36px] md:text-Fraunces-h3 leading-[120%] text-[#110F16]">What’s the mission behind Strivo?</h3>
+        <p class="font-Inter-Tight text-[16px] sm:text-h2 leading-h1 text-[#110F16]">
+          If you are going to use a passage of text, you need to be sure there isn't anything. There are many variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="flex flex-col mt-20 md:mt-[180px] lg:mt-[240px] items-center justify-center px-4">
+    <div class="font-Fraunces text-Fraunces-h2 leading-Fraunces-h3 tracking-Fraunces-h3 text-[#0C0E17] flex flex-col items-center justify-center gap-10 lg:gap-[76px] w-full">
+      <h2 class="text-[30px] sm:text-[42px] md:text-[56px] text-center max-w-[720px] split">Movers solutions to help business</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 lg:gap-[80px] xl:gap-[120px] w-full max-w-[1120px] text-center sm:text-left justify-items-center">
+        <div class="flex flex-col gap-3 sm:gap-[20px]">
+          <div class="font-Fraunces text-[56px] sm:text-[68px] lg:text-[100px] xl:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="40M">40M</div>
+          <div class="font-Inter-Tight text-[20px] sm:text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Happy clients</div>
+          <div class="font-Inter-Tight text-[15px] sm:text-h3 leading-h1 text-[#0C0E17] max-w-[286px] opacity-[0.7] tracking-[0.4px]">
+            Whether you decide to proceed with a single job or use our discount.
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 sm:gap-[20px]">
+          <div class="font-Fraunces text-[56px] sm:text-[68px] lg:text-[100px] xl:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="15K+">15K+</div>
+          <div class="font-Inter-Tight text-[20px] sm:text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Revenue</div>
+          <div class="font-Inter-Tight text-[15px] sm:text-h3 leading-h1 text-[#0C0E17] max-w-[286px] opacity-[0.7] tracking-[0.4px]">
+            Whether you decide to proceed with a single job or use our discount.
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 sm:gap-[20px]">
+          <div class="font-Fraunces text-[56px] sm:text-[68px] lg:text-[100px] xl:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="2K+">2K+</div>
+          <div class="font-Inter-Tight text-[20px] sm:text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Projects</div>
+          <div class="font-Inter-Tight text-[15px] sm:text-h3 leading-h1 text-[#0C0E17] max-w-[286px] opacity-[0.7] tracking-[0.4px]">
+            Whether you decide to proceed with a single job or use our discount.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flex flex-col items-center mt-20 md:mt-[180px] lg:mt-[240px] px-4">
+    <div class="flex flex-col items-center justify-center gap-12 md:gap-[72px] w-full">
+      <div class="flex flex-col items-center justify-center gap-4 sm:gap-[24px] w-full max-w-[802px]">
+        <h2 class="font-Fraunces text-[36px] sm:text-[52px] md:text-[72px] leading-Fraunces-h2 tracking-Fraunces-h2 text-[#110F16] text-center">
+          Our Blog
+        </h2>
+        <p class="font-Inter-Tight text-[16px] sm:text-h1 leading-h1 text-center text-[#4F4F59]">
+          It has variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-[1296px] justify-items-center">
+        <article class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
+          <div class="overflow-hidden rounded-t-[16px]">
+            <picture>
+              <source srcset="Rectangle%203441.webp" type="image/webp">
+              <img src="Rectangle 3441.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" width="416" height="306" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="flex flex-col gap-[8px] px-5 sm:px-[30px] py-6 sm:py-8">
+            <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023</div>
+            <h3 class="font-Fraunces text-[22px] sm:text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary to popular belief is not simply random text</h3>
+          </div>
+          <a href="Features.html" class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-6 sm:pb-8 px-5 sm:px-[30px] group-hover:gap-[16px] transition-all">
+            Read Full Story
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none" aria-hidden="true">
+              <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984" stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </article>
+
+        <article class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
+          <div class="overflow-hidden rounded-t-[16px]">
+            <picture>
+              <source srcset="Rectangle%203442.webp" type="image/webp">
+              <img src="Rectangle 3442.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" width="416" height="306" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="flex flex-col gap-[8px] px-5 sm:px-[30px] py-6 sm:py-8">
+            <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023</div>
+            <h3 class="font-Fraunces text-[22px] sm:text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary to popular belief is not simply random text</h3>
+          </div>
+          <a href="Features.html" class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-6 sm:pb-8 px-5 sm:px-[30px] group-hover:gap-[16px] transition-all">
+            Read Full Story
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none" aria-hidden="true">
+              <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984" stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </article>
+
+        <article class="w-full max-w-[416px] md:col-span-2 lg:col-span-1 bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
+          <div class="overflow-hidden rounded-t-[16px]">
+            <picture>
+              <source srcset="Rectangle%203443.webp" type="image/webp">
+              <img src="Rectangle 3443.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" width="416" height="306" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="flex flex-col gap-[8px] px-5 sm:px-[30px] py-6 sm:py-8">
+            <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023</div>
+            <h3 class="font-Fraunces text-[22px] sm:text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary to popular belief is not simply random text</h3>
+          </div>
+          <a href="Features.html" class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-6 sm:pb-8 px-5 sm:px-[30px] group-hover:gap-[16px] transition-all">
+            Read Full Story
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none" aria-hidden="true">
+              <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984" stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="w-full max-w-[1440px] mx-auto flex items-center justify-center mt-16 md:mt-[100px] px-5 sm:px-6" data-reveal>
+    <div class="w-full max-w-[1286px] grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap lg:justify-between gap-8 sm:gap-10 lg:gap-12 xl:gap-[100px] items-start py-10">
+      <div class="col-span-2 sm:col-span-3 lg:w-[290px] flex flex-col gap-6 lg:gap-[36px]">
+        <div>
+          <picture>
+            <source srcset="Original%20Logo.webp" type="image/webp">
+            <img src="Original Logo.png" alt="Strivo" class="h-[30px] w-auto" width="129" height="30" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">Strivo gives you the blocks needed to create a truly professional website for your SaaS.</div>
+      </div>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Solutions">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Solutions</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
+        </ul>
+      </nav>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Company">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Company</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">About</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Career</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Resource">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Resource</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Customers</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Strategic Finance</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Ebooks &amp; Guides</a></li>
+        </ul>
+      </nav>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Features">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Features</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- log in modal -->
+  <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 backdrop-blur-xl hidden"
+    role="dialog" aria-modal="true" aria-label="Log in to Strivo">
+    <div id="loginModal"
+      class="modal relative w-full max-w-[581px] max-h-[90dvh] overflow-y-auto rounded-[13px] border border-[#B3B3B3] bg-[#FFF] flex flex-col items-center justify-center px-5 sm:px-8 py-8 sm:py-12 min-h-0 sm:min-h-[520px]">
+      <div class="modal-content flex flex-col items-center justify-center w-full">
+        <button type="button" aria-label="Close login dialog"
+          class="closeModalBtn absolute right-4 sm:right-5 top-3 sm:top-4 text-[32px] leading-none text-[#4F4F59] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
+        <div class="flex items-center justify-center">
+          <picture>
+            <source srcset="strivo%20Logo.webp" type="image/webp">
+            <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
+          </picture>
+        </div>
+
+        <div class="flex flex-col items-center justify-center mt-6 sm:mt-10">
+          <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#000]">Welcome Back</h2>
+          <p class="text-center font-Inter-Tight text-[16px] sm:text-h1 leading-[140%] tracking-h1 text-[#4D4D4D]">Please log in to continue</p>
+        </div>
+
+        <form class="flex flex-col items-center justify-center w-full">
+          <div class="input-group w-full flex justify-center">
+            <input type="email" placeholder="Email" aria-label="Email" autocomplete="email"
+              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-6 sm:mt-10 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+          </div>
+          <div class="input-group w-full flex justify-center">
+            <input type="password" placeholder="Password" aria-label="Password" autocomplete="current-password"
+              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-4 sm:mt-7 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+          </div>
+          <div class="w-full flex justify-center">
+            <button type="submit"
+              class="w-full max-w-[230px] h-[51px] flex justify-center items-center bg-[#3189FE] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-7 sm:mt-[33px] transition-colors hover:bg-[#2C34F6] cursor-pointer">Log in</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script defer src="script.js"></script>
 </body>
 
 </html>
