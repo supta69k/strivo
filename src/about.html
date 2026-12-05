@@ -1,333 +1,348 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <script>document.documentElement.classList.add('js')</script>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About — Strivo</title>
-  <meta name="description" content="Meet the team and the mission behind Strivo: calm, reliable tools for teams that ship on a schedule.">
-  <meta name="theme-color" content="#ededed">
-  <link rel="canonical" href="https://strivo-umber.vercel.app/about.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="About — Strivo">
-  <meta property="og:description" content="Meet the team and the mission behind Strivo: calm, reliable tools for teams that ship on a schedule.">
-  <meta property="og:url" content="https://strivo-umber.vercel.app/about.html">
-  <meta property="og:image" content="https://strivo-umber.vercel.app/Rectangle%203192.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Meet the team and the mission behind Strivo.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@300..700&display=swap">
+  <link href="./output.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
-<svg class="sr-only" aria-hidden="true" focusable="false">
-  <symbol id="strivo-logo" viewBox="0 0 108 22">
-    <path d="M11 1L14.6 7.4H11V1ZM21 11L14.6 14.6V11H21ZM11 21L7.4 14.6H11V21ZM1 11L7.4 7.4V11H1Z" fill="currentColor"/>
-    <text x="28" y="17" font-family="Geist, sans-serif" font-weight="700" font-size="18" letter-spacing="-0.5" fill="currentColor">Strivo</text>
-  </symbol>
-  <symbol id="i-plus" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 14 14"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-check" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3.2L12 3.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 18 18"><path d="M2 5.5h14M2 12.5h14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
-  <symbol id="i-close" viewBox="0 0 18 18"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
-</svg>
-<header class="nav" id="nav">
-  <div class="container nav__inner">
-    <a class="logo" href="index.html" aria-label="Strivo home"><svg viewBox="0 0 108 22" aria-hidden="true"><use href="#strivo-logo"></use></svg></a>
-    <div class="nav__right">
-      <nav class="nav__links" aria-label="Main">
-          <a class="nav__link" href="index.html">Home</a>
-          <a class="nav__link" href="Features.html">Features</a>
-          <a class="nav__link" href="about.html" aria-current="page">About</a>
-          <a class="nav__link" href="contact.html">Contact</a>
+
+  <header class="navbar sticky top-0 z-40 mt-3 bg-white/85 backdrop-blur-md">
+    <div class="mx-auto flex w-full max-w-[1200px] items-center justify-between px-5 py-3">
+      <a href="index.html" class="flex items-center" aria-label="Strivo home">
+        <picture>
+          <source srcset="strivo%20Logo.webp" type="image/webp">
+          <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
+        </picture>
+      </a>
+      <nav class="hidden md:block" aria-label="Main navigation">
+        <ul class="flex items-center gap-10 lg:gap-[48px] font-Inter-Tight font-normal">
+          <li><a class="transition-colors hover:text-[#2C34F6]" href="index.html">Home</a></li>
+          <li><a class="transition-colors hover:text-[#2C34F6]" href="Features.html">Features</a></li>
+          <li><a class="transition-colors hover:text-[#2C34F6]" href="contact.html">Contact</a></li>
+          <li><a class="text-[#2C34F6] font-medium transition-colors hover:text-[#2C34F6]" href="about.html" aria-current="page">About</a></li>
+        </ul>
       </nav>
-      <div class="nav__actions">
-        <button class="btn btn--secondary btn--sm openModalBtn" type="button">Log in</button>
-        <a class="btn btn--primary btn--sm" href="ckout-page.html">Start trial <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
+      <div class="flex items-center gap-2">
+        <button type="button" class="hidden border-2 px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn cursor-pointer">Log In</button>
+        <button type="button" class="nav-toggle flex flex-col items-center justify-center gap-[5px] p-2.5 md:hidden cursor-pointer" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
+          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-opacity duration-300"></span>
+          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
+        </button>
       </div>
-      <button class="icon-btn nav__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></button>
     </div>
-  </div>
-</header>
-<div class="drawer" id="drawer" aria-hidden="true">
-  <ul class="drawer__links">
-    <li><a href="index.html">Home <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
-    <li><a href="Features.html">Features <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
-    <li><a href="about.html" aria-current="page">About <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
-    <li><a href="contact.html">Contact <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
-    <li><button class="openModalBtn" type="button">Log in <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button></li>
-  </ul>
-  <div class="drawer__foot">
-    <a class="btn btn--light btn--full" href="ckout-page.html">Start 14-day trial</a>
-    <span class="label-lg drawer__meta">hello@strivo.app</span>
-  </div>
-</div>
-<main id="main">
-<section class="hero-mosaic" aria-labelledby="hero-title">
-  <div class="container">
-    <div class="hero-mosaic__top">
-      <div style="display: flex; flex-direction: column; gap: 20px">
-        <span class="eyebrow label-lg muted reveal">00 — Company</span>
-        <h1 class="h2" id="hero-title" data-reveal="text">Built by operators who value quiet mornings.</h1>
-      </div>
-      <p class="body-lg muted reveal" style="--d: .15s">Strivo started as a set of internal tools for running a team without the noise. Today it helps thousands of teams do the same.</p>
+    <div id="mobileMenu" class="mobile-menu hidden overflow-hidden border-t border-black/5 bg-white md:hidden">
+      <ul class="flex flex-col gap-1 px-5 py-4 font-Inter-Tight">
+        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="index.html">Home</a></li>
+        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="Features.html">Features</a></li>
+        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="contact.html">Contact</a></li>
+        <li><a class="block rounded-lg px-3 py-2.5 text-[#2C34F6] font-medium bg-[#F2F2F2]" href="about.html" aria-current="page">About</a></li>
+        <li class="mt-2 sm:hidden"><button type="button" class="w-full rounded-[33px] bg-[#110F16] px-6 py-3 font-Inter-Tight text-white openModalBtn cursor-pointer">Log In</button></li>
+      </ul>
     </div>
-    <div class="mosaic" data-stagger="120">
-      <div class="mosaic__item mosaic__item--main" data-reveal="image"><picture><source srcset="Rectangle%203192.webp" type="image/webp"><img src="Rectangle%203192.png" alt="A bright shared office with seating and plants" width="746" height="506" fetchpriority="high" decoding="async"></picture></div>
-      <div class="mosaic__item" data-reveal="image"><picture><source srcset="Rectangle%203193.webp" type="image/webp"><img src="Rectangle%203193.png" alt="Colleagues meeting around a table" width="526" height="541" loading="lazy" decoding="async"></picture></div>
-      <div class="mosaic__item" data-reveal="image"><picture><source srcset="Rectangle%203194.webp" type="image/webp"><img src="Rectangle%203194.png" alt="A team member smiling at the camera" width="259" height="237" loading="lazy" decoding="async"></picture></div>
-    </div>
-  </div>
-</section>
+  </header>
 
-<section class="stats" aria-label="Strivo in numbers">
-  <div class="container">
-    <div class="stats__grid" data-stagger="80">
-      <div class="stat reveal"><span class="h1 stat__value" data-count>40M</span><span class="body-lg muted">Happy clients</span></div>
-      <div class="stat reveal"><span class="h1 stat__value" data-count>15K+</span><span class="body-lg muted">Revenue</span></div>
-      <div class="stat reveal"><span class="h1 stat__value" data-count>2K+</span><span class="body-lg muted">Projects</span></div>
-      <div class="stat reveal"><span class="h1 stat__value" data-count>300+</span><span class="body-lg muted">Connected apps</span></div>
+  <section class="flex flex-col items-center mt-12 sm:mt-16 md:mt-[100px] px-4">
+    <div class="flex flex-col w-full max-w-[420px] items-center justify-center gap-[12px]">
+      <div class="font-Inter-Tight text-h2 leading-h1 tracking-h2 text-[#FF8473] text-center">The Solutions</div>
+      <h1 class="font-Fraunces text-[34px] sm:text-[44px] md:text-Fraunces-h3 leading-[120%] text-[#110F16] tracking-Fraunces-h3 text-center">
+        Meet The Team
+      </h1>
     </div>
-  </div>
-</section>
 
-<section class="statement" aria-label="Our belief">
-  <div class="container">
-    <p class="h0 statement__text" data-words>Software should give teams their attention back, not compete for it every few minutes.</p>
-  </div>
-</section>
-
-<section class="section section--white" aria-labelledby="story-title">
-  <div class="container sticky-split">
-    <div class="sticky-split__aside">
-      <span class="eyebrow label-lg muted">01 — Our story</span>
-      <h2 class="h3" id="story-title">What is the mission behind Strivo?</h2>
-      <p class="body-md muted">Give small teams the same calm, reliable tools that large operations teams build for themselves.</p>
-      <a class="btn btn--secondary btn--sm" href="contact.html" style="align-self: flex-start">Talk to the team <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
-    </div>
-    <div class="sticky-split__body">
-      <div class="story-card reveal">
-        <div class="story-card__media"><picture><source srcset="Rectangle%203194.webp" type="image/webp"><img src="Rectangle%203194.png" alt="Portrait of a team member" width="259" height="237" loading="lazy" decoding="async"></picture></div>
-        <div>
-          <h3 class="h5">Fewer tabs, clearer work</h3>
-          <p class="body-md muted" style="margin-top: 10px">We started by removing the small handoffs that eat a day: copying numbers, chasing approvals, rebuilding the same report. Each one became a rule.</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-[1296px] mx-auto mt-10 md:mt-[72px] justify-items-center">
+      <div class="pic relative overflow-hidden group w-full max-w-[416px] aspect-[416/458] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" data-reveal tabindex="0" aria-label="Team member one details">
+        <picture>
+          <source srcset="profile.webp" type="image/webp">
+          <img src="profile.png" alt="Portrait of team member one" class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110" width="416" height="458" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="card-content absolute inset-0 transform translate-y-full transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+          <picture>
+            <source srcset="image-hover.webp" type="image/webp">
+            <img src="image-hover.png" alt="Profile details" class="w-full h-full object-cover" width="416" height="458" loading="lazy" decoding="async">
+          </picture>
         </div>
       </div>
-      <figure class="illo reveal" data-reveal="iso">
-        <svg class="iso" xmlns="http://www.w3.org/2000/svg" viewBox="-319.34 -199.5 638.69 473.1" role="img" aria-labelledby="iso-stack-title">
-<title id="iso-stack-title">Three stacked Strivo platform layers with clarity layer active</title>
-<style>.iso-grid line { stroke: #D4D4D4; stroke-width: .75; }
-.iso-face { stroke: #A3A3A3; stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.iso-top { fill: #FFFFFF; } .iso-left { fill: #F5F5F5; } .iso-right { fill: #E5E5E5; }
-.is-active .iso-face { stroke: #151515; } .is-active .iso-top { fill: #F5F5F5; }
-.iso-vertex { fill: #151515; }
-.iso-label { font: 400 11px "Geist Mono", ui-monospace, SFMono-Regular, monospace; letter-spacing: 1.6px; fill: #404040; }
-.iso-led { fill: #D4D4D4; } .is-active .iso-led { fill: #737373; }
-.iso-path { fill: none; stroke: #737373; stroke-width: 1; vector-effect: non-scaling-stroke; }
-.iso-path.is-dashed { stroke-dasharray: 3 4; }
-.iso-signal { fill: #FF4D2E; }
-.iso-ring { fill: none; stroke: #FF4D2E; stroke-opacity: .5; stroke-width: 1; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
-.iso-pulse { fill: none; stroke: #FF4D2E; stroke-width: 1; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; opacity: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  .iso-pulse { animation: isoPulse 2.4s cubic-bezier(.16, 1, .3, 1) infinite; }
-}
-@keyframes isoPulse { 0% { opacity: .6; transform: scale(.5); } 100% { opacity: 0; transform: scale(1.6); } }</style>
-<defs>
-<radialGradient id="iso-stack-fade" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".65" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-<mask id="iso-stack-mask"><rect x="-319.34" y="-199.5" width="638.69" height="473.1" fill="url(#iso-stack-fade)"/></mask>
-</defs>
-<g class="iso-grid" mask="url(#iso-stack-mask)"><line x1="0" y1="-1292" x2="-2435.26" y2="114"/><line x1="0" y1="-1292" x2="2435.26" y2="114"/><line x1="32.91" y1="-1273" x2="-2402.35" y2="133"/><line x1="-32.91" y1="-1273" x2="2402.35" y2="133"/><line x1="65.82" y1="-1254" x2="-2369.45" y2="152"/><line x1="-65.82" y1="-1254" x2="2369.45" y2="152"/><line x1="98.73" y1="-1235" x2="-2336.54" y2="171"/><line x1="-98.73" y1="-1235" x2="2336.54" y2="171"/><line x1="131.64" y1="-1216" x2="-2303.63" y2="190"/><line x1="-131.64" y1="-1216" x2="2303.63" y2="190"/><line x1="164.54" y1="-1197" x2="-2270.72" y2="209"/><line x1="-164.54" y1="-1197" x2="2270.72" y2="209"/><line x1="197.45" y1="-1178" x2="-2237.81" y2="228"/><line x1="-197.45" y1="-1178" x2="2237.81" y2="228"/><line x1="230.36" y1="-1159" x2="-2204.9" y2="247"/><line x1="-230.36" y1="-1159" x2="2204.9" y2="247"/><line x1="263.27" y1="-1140" x2="-2171.99" y2="266"/><line x1="-263.27" y1="-1140" x2="2171.99" y2="266"/><line x1="296.18" y1="-1121" x2="-2139.08" y2="285"/><line x1="-296.18" y1="-1121" x2="2139.08" y2="285"/><line x1="329.09" y1="-1102" x2="-2106.17" y2="304"/><line x1="-329.09" y1="-1102" x2="2106.17" y2="304"/><line x1="362" y1="-1083" x2="-2073.26" y2="323"/><line x1="-362" y1="-1083" x2="2073.26" y2="323"/><line x1="394.91" y1="-1064" x2="-2040.36" y2="342"/><line x1="-394.91" y1="-1064" x2="2040.36" y2="342"/><line x1="427.82" y1="-1045" x2="-2007.45" y2="361"/><line x1="-427.82" y1="-1045" x2="2007.45" y2="361"/><line x1="460.73" y1="-1026" x2="-1974.54" y2="380"/><line x1="-460.73" y1="-1026" x2="1974.54" y2="380"/><line x1="493.63" y1="-1007" x2="-1941.63" y2="399"/><line x1="-493.63" y1="-1007" x2="1941.63" y2="399"/><line x1="526.54" y1="-988" x2="-1908.72" y2="418"/><line x1="-526.54" y1="-988" x2="1908.72" y2="418"/><line x1="559.45" y1="-969" x2="-1875.81" y2="437"/><line x1="-559.45" y1="-969" x2="1875.81" y2="437"/><line x1="592.36" y1="-950" x2="-1842.9" y2="456"/><line x1="-592.36" y1="-950" x2="1842.9" y2="456"/><line x1="625.27" y1="-931" x2="-1809.99" y2="475"/><line x1="-625.27" y1="-931" x2="1809.99" y2="475"/><line x1="658.18" y1="-912" x2="-1777.08" y2="494"/><line x1="-658.18" y1="-912" x2="1777.08" y2="494"/><line x1="691.09" y1="-893" x2="-1744.18" y2="513"/><line x1="-691.09" y1="-893" x2="1744.18" y2="513"/><line x1="724" y1="-874" x2="-1711.27" y2="532"/><line x1="-724" y1="-874" x2="1711.27" y2="532"/><line x1="756.91" y1="-855" x2="-1678.36" y2="551"/><line x1="-756.91" y1="-855" x2="1678.36" y2="551"/><line x1="789.82" y1="-836" x2="-1645.45" y2="570"/><line x1="-789.82" y1="-836" x2="1645.45" y2="570"/><line x1="822.72" y1="-817" x2="-1612.54" y2="589"/><line x1="-822.72" y1="-817" x2="1612.54" y2="589"/><line x1="855.63" y1="-798" x2="-1579.63" y2="608"/><line x1="-855.63" y1="-798" x2="1579.63" y2="608"/><line x1="888.54" y1="-779" x2="-1546.72" y2="627"/><line x1="-888.54" y1="-779" x2="1546.72" y2="627"/><line x1="921.45" y1="-760" x2="-1513.81" y2="646"/><line x1="-921.45" y1="-760" x2="1513.81" y2="646"/><line x1="954.36" y1="-741" x2="-1480.9" y2="665"/><line x1="-954.36" y1="-741" x2="1480.9" y2="665"/><line x1="987.27" y1="-722" x2="-1447.99" y2="684"/><line x1="-987.27" y1="-722" x2="1447.99" y2="684"/><line x1="1020.18" y1="-703" x2="-1415.09" y2="703"/><line x1="-1020.18" y1="-703" x2="1415.09" y2="703"/><line x1="1053.09" y1="-684" x2="-1382.18" y2="722"/><line x1="-1053.09" y1="-684" x2="1382.18" y2="722"/><line x1="1086" y1="-665" x2="-1349.27" y2="741"/><line x1="-1086" y1="-665" x2="1349.27" y2="741"/><line x1="1118.9" y1="-646" x2="-1316.36" y2="760"/><line x1="-1118.9" y1="-646" x2="1316.36" y2="760"/><line x1="1151.81" y1="-627" x2="-1283.45" y2="779"/><line x1="-1151.81" y1="-627" x2="1283.45" y2="779"/><line x1="1184.72" y1="-608" x2="-1250.54" y2="798"/><line x1="-1184.72" y1="-608" x2="1250.54" y2="798"/><line x1="1217.63" y1="-589" x2="-1217.63" y2="817"/><line x1="-1217.63" y1="-589" x2="1217.63" y2="817"/><line x1="1250.54" y1="-570" x2="-1184.72" y2="836"/><line x1="-1250.54" y1="-570" x2="1184.72" y2="836"/><line x1="1283.45" y1="-551" x2="-1151.81" y2="855"/><line x1="-1283.45" y1="-551" x2="1151.81" y2="855"/><line x1="1316.36" y1="-532" x2="-1118.9" y2="874"/><line x1="-1316.36" y1="-532" x2="1118.9" y2="874"/><line x1="1349.27" y1="-513" x2="-1086" y2="893"/><line x1="-1349.27" y1="-513" x2="1086" y2="893"/><line x1="1382.18" y1="-494" x2="-1053.09" y2="912"/><line x1="-1382.18" y1="-494" x2="1053.09" y2="912"/><line x1="1415.09" y1="-475" x2="-1020.18" y2="931"/><line x1="-1415.09" y1="-475" x2="1020.18" y2="931"/><line x1="1447.99" y1="-456" x2="-987.27" y2="950"/><line x1="-1447.99" y1="-456" x2="987.27" y2="950"/><line x1="1480.9" y1="-437" x2="-954.36" y2="969"/><line x1="-1480.9" y1="-437" x2="954.36" y2="969"/><line x1="1513.81" y1="-418" x2="-921.45" y2="988"/><line x1="-1513.81" y1="-418" x2="921.45" y2="988"/><line x1="1546.72" y1="-399" x2="-888.54" y2="1007"/><line x1="-1546.72" y1="-399" x2="888.54" y2="1007"/><line x1="1579.63" y1="-380" x2="-855.63" y2="1026"/><line x1="-1579.63" y1="-380" x2="855.63" y2="1026"/><line x1="1612.54" y1="-361" x2="-822.72" y2="1045"/><line x1="-1612.54" y1="-361" x2="822.72" y2="1045"/><line x1="1645.45" y1="-342" x2="-789.82" y2="1064"/><line x1="-1645.45" y1="-342" x2="789.82" y2="1064"/><line x1="1678.36" y1="-323" x2="-756.91" y2="1083"/><line x1="-1678.36" y1="-323" x2="756.91" y2="1083"/><line x1="1711.27" y1="-304" x2="-724" y2="1102"/><line x1="-1711.27" y1="-304" x2="724" y2="1102"/><line x1="1744.18" y1="-285" x2="-691.09" y2="1121"/><line x1="-1744.18" y1="-285" x2="691.09" y2="1121"/><line x1="1777.08" y1="-266" x2="-658.18" y2="1140"/><line x1="-1777.08" y1="-266" x2="658.18" y2="1140"/><line x1="1809.99" y1="-247" x2="-625.27" y2="1159"/><line x1="-1809.99" y1="-247" x2="625.27" y2="1159"/><line x1="1842.9" y1="-228" x2="-592.36" y2="1178"/><line x1="-1842.9" y1="-228" x2="592.36" y2="1178"/><line x1="1875.81" y1="-209" x2="-559.45" y2="1197"/><line x1="-1875.81" y1="-209" x2="559.45" y2="1197"/><line x1="1908.72" y1="-190" x2="-526.54" y2="1216"/><line x1="-1908.72" y1="-190" x2="526.54" y2="1216"/><line x1="1941.63" y1="-171" x2="-493.63" y2="1235"/><line x1="-1941.63" y1="-171" x2="493.63" y2="1235"/><line x1="1974.54" y1="-152" x2="-460.73" y2="1254"/><line x1="-1974.54" y1="-152" x2="460.73" y2="1254"/><line x1="2007.45" y1="-133" x2="-427.82" y2="1273"/><line x1="-2007.45" y1="-133" x2="427.82" y2="1273"/><line x1="2040.36" y1="-114" x2="-394.91" y2="1292"/><line x1="-2040.36" y1="-114" x2="394.91" y2="1292"/><line x1="2073.26" y1="-95" x2="-362" y2="1311"/><line x1="-2073.26" y1="-95" x2="362" y2="1311"/><line x1="2106.17" y1="-76" x2="-329.09" y2="1330"/><line x1="-2106.17" y1="-76" x2="329.09" y2="1330"/><line x1="2139.08" y1="-57" x2="-296.18" y2="1349"/><line x1="-2139.08" y1="-57" x2="296.18" y2="1349"/><line x1="2171.99" y1="-38" x2="-263.27" y2="1368"/><line x1="-2171.99" y1="-38" x2="263.27" y2="1368"/><line x1="2204.9" y1="-19" x2="-230.36" y2="1387"/><line x1="-2204.9" y1="-19" x2="230.36" y2="1387"/><line x1="2237.81" y1="0" x2="-197.45" y2="1406"/><line x1="-2237.81" y1="0" x2="197.45" y2="1406"/><line x1="2270.72" y1="19" x2="-164.54" y2="1425"/><line x1="-2270.72" y1="19" x2="164.54" y2="1425"/><line x1="2303.63" y1="38" x2="-131.64" y2="1444"/><line x1="-2303.63" y1="38" x2="131.64" y2="1444"/><line x1="2336.54" y1="57" x2="-98.73" y2="1463"/><line x1="-2336.54" y1="57" x2="98.73" y2="1463"/><line x1="2369.45" y1="76" x2="-65.82" y2="1482"/><line x1="-2369.45" y1="76" x2="65.82" y2="1482"/><line x1="2402.35" y1="95" x2="-32.91" y2="1501"/><line x1="-2402.35" y1="95" x2="32.91" y2="1501"/><line x1="2435.26" y1="114" x2="0" y2="1520"/><line x1="-2435.26" y1="114" x2="0" y2="1520"/></g>
-<polyline class="iso-path is-dashed" points="-197.45,85.5 -197.45,53.2"/>
-<polyline class="iso-path is-dashed" points="0,199.5 0,167.2"/>
-<polyline class="iso-path is-dashed" points="197.45,85.5 197.45,53.2"/>
-<polyline class="iso-path is-dashed" points="-197.45,24.7 -197.45,-7.6"/>
-<polyline class="iso-path is-dashed" points="0,138.7 0,106.4"/>
-<polyline class="iso-path is-dashed" points="197.45,24.7 197.45,-7.6"/>
-<g class="iso-block" style="--d: 0ms">
-<polygon class="iso-face iso-left" points="-197.45,85.5 0,199.5 0,228 -197.45,114"/>
-<polygon class="iso-face iso-right" points="197.45,85.5 0,199.5 0,228 197.45,114"/>
-<polygon class="iso-face iso-top" points="0,-28.5 197.45,85.5 0,199.5 -197.45,85.5"/>
-<circle class="iso-vertex" cx="0" cy="-17.1" r="2"/>
-<circle class="iso-vertex" cx="177.71" cy="85.5" r="2"/>
-<circle class="iso-vertex" cx="0" cy="188.1" r="2"/>
-<circle class="iso-vertex" cx="-177.71" cy="85.5" r="2"/>
-<g transform="matrix(0.87 0.5 0 1 -197.45 85.5)">
-<text class="iso-label" x="13.3" y="18">LAYER 01 · DATA</text>
-</g>
-</g>
-<g class="iso-block" style="--d: 120ms">
-<polygon class="iso-face iso-left" points="-197.45,24.7 0,138.7 0,167.2 -197.45,53.2"/>
-<polygon class="iso-face iso-right" points="197.45,24.7 0,138.7 0,167.2 197.45,53.2"/>
-<polygon class="iso-face iso-top" points="0,-89.3 197.45,24.7 0,138.7 -197.45,24.7"/>
-<circle class="iso-vertex" cx="0" cy="-77.9" r="2"/>
-<circle class="iso-vertex" cx="177.71" cy="24.7" r="2"/>
-<circle class="iso-vertex" cx="0" cy="127.3" r="2"/>
-<circle class="iso-vertex" cx="-177.71" cy="24.7" r="2"/>
-<g transform="matrix(0.87 0.5 0 1 -197.45 24.7)">
-<text class="iso-label" x="13.3" y="18">LAYER 02 · RULES</text>
-</g>
-</g>
-<g class="iso-block is-active" style="--d: 240ms">
-<polygon class="iso-face iso-left" points="-197.45,-39.9 0,74.1 0,106.4 -197.45,-7.6"/>
-<polygon class="iso-face iso-right" points="197.45,-39.9 0,74.1 0,106.4 197.45,-7.6"/>
-<polygon class="iso-face iso-top" points="0,-153.9 197.45,-39.9 0,74.1 -197.45,-39.9"/>
-<circle class="iso-vertex" cx="0" cy="-142.5" r="2"/>
-<circle class="iso-vertex" cx="177.71" cy="-39.9" r="2"/>
-<circle class="iso-vertex" cx="0" cy="62.7" r="2"/>
-<circle class="iso-vertex" cx="-177.71" cy="-39.9" r="2"/>
-<g transform="matrix(0.87 0.5 0 1 -197.45 -39.9)">
-<text class="iso-label" x="13.3" y="18">LAYER 03 · CLARITY</text>
-</g>
-<ellipse class="iso-ring" cx="0" cy="-39.9" rx="50.26" ry="29.02"/>
-<ellipse class="iso-pulse" cx="0" cy="-39.9" rx="50.26" ry="29.02"/>
-<ellipse class="iso-signal" cx="0" cy="-39.9" rx="5.6" ry="3.4"/>
-</g>
-</svg>
-      </figure>
-      <p class="body-md muted reveal" style="max-width: 560px">The platform is built in layers. Data comes first, rules sit on top of it, and the top layer is the clarity you see every morning.</p>
-    </div>
-  </div>
-</section>
 
-<section class="section" id="team" aria-labelledby="team-title">
-  <div class="container">
-    <div class="intro--simple">
-      <div>
-        <span class="eyebrow label-lg intro__eyebrow">02 — Team</span>
-        <h2 class="h3" id="team-title" data-reveal="text">Meet the team.</h2>
+      <div class="pic relative overflow-hidden group w-full max-w-[416px] aspect-[416/458] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" data-reveal tabindex="0" aria-label="Team member two details">
+        <picture>
+          <source srcset="profile2.webp" type="image/webp">
+          <img src="profile2.png" alt="Portrait of team member two" class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110" width="416" height="458" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="card-content absolute inset-0 transform translate-y-full transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+          <picture>
+            <source srcset="image-hover2.webp" type="image/webp">
+            <img src="image-hover2.png" alt="Profile details" class="w-full h-full object-cover" width="416" height="458" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+
+      <div class="pic relative overflow-hidden group w-full max-w-[416px] sm:col-span-2 lg:col-span-1 aspect-[416/458] rounded-lg cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" data-reveal tabindex="0" aria-label="Team member three details">
+        <picture>
+          <source srcset="profile3.webp" type="image/webp">
+          <img src="profile3.png" alt="Portrait of team member three" class="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110" width="416" height="458" loading="lazy" decoding="async">
+        </picture>
+        <div class="card-content absolute inset-0 transform translate-y-full transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+          <picture>
+            <source srcset="image-hover-3.webp" type="image/webp">
+            <img src="image-hover-3.png" alt="Profile details" class="w-full h-full object-cover" width="416" height="458" loading="lazy" decoding="async">
+          </picture>
+        </div>
       </div>
     </div>
-    <div class="grid grid--3" data-stagger="80">
-      <article class="member reveal">
-        <div class="member__media"><picture><source srcset="profile.webp" type="image/webp"><img src="profile.png" alt="Portrait of Bessie Cooper" width="416" height="458" loading="lazy" decoding="async"></picture></div>
-        <div class="member__info"><h3 class="h5">Bessie Cooper</h3><span class="label-lg muted">Marketing coordinator</span><p class="body-md muted">Leads launches and keeps the story consistent across every channel.</p></div>
-      </article>
-      <article class="member reveal">
-        <div class="member__media"><picture><source srcset="profile2.webp" type="image/webp"><img src="profile2.png" alt="Portrait of Marcus Hale" width="416" height="458" loading="lazy" decoding="async"></picture></div>
-        <div class="member__info"><h3 class="h5">Marcus Hale</h3><span class="label-lg muted">Head of product</span><p class="body-md muted">Decides what ships, and says no early so the rest can ship well.</p></div>
-      </article>
-      <article class="member reveal">
-        <div class="member__media"><picture><source srcset="profile3.webp" type="image/webp"><img src="profile3.png" alt="Portrait of Dana Whitfield" width="416" height="458" loading="lazy" decoding="async"></picture></div>
-        <div class="member__info"><h3 class="h5">Dana Whitfield</h3><span class="label-lg muted">Lead engineer</span><p class="body-md muted">Owns the ledger and the rules engine behind every scheduled step.</p></div>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section class="section section--white" id="journal" aria-labelledby="journal-title">
-  <div class="container">
-    <div class="intro--simple">
-      <div>
-        <span class="eyebrow label-lg intro__eyebrow">03 — Journal</span>
-        <h2 class="h3" id="journal-title">Our blog.</h2>
+  <section class="flex flex-col items-center mt-20 md:mt-[160px] lg:mt-[200px] justify-center px-4">
+    <div class="flex flex-col w-full max-w-[697px] gap-6 sm:gap-[32px]" data-reveal>
+      <h2 class="font-Fraunces text-[36px] sm:text-[52px] md:text-[72px] leading-[115%] tracking-Fraunces-h2 text-[#110F16]">Our Story</h2>
+      <div class="font-Inter-Tight text-[18px] sm:text-h1 leading-h1 tracking-h1 font-medium text-[#110F16]">
+        There are many variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even.
       </div>
-      <p class="body-md muted" style="max-width: 460px">Short notes on how we build and run a calm team.</p>
+      <div class="font-Inter-Tight text-[16px] sm:text-h2 leading-h1 text-[#110F16] -mt-1 sm:mt-[-8px]">
+        If the generators on the Internet tend to repeat predefined chunks as necessary, making this the first true generator on the Internet. It uses a dictionary of over Latin words, combined with a handful of model sentence structures.
+      </div>
     </div>
-    <div class="grid grid--3" data-stagger="80">
-      <article class="card-news reveal">
-        <div>
-          <div class="card-news__media"><picture><source srcset="Rectangle%203441.webp" type="image/webp"><img src="Rectangle%203441.png" alt="" width="416" height="306" loading="lazy" decoding="async"></picture></div>
-          <div class="card-news__head"><span class="eyebrow label-lg muted">Notes</span><h3 class="h5">Contrary to popular belief, plain text is not random</h3></div>
-        </div>
-        <div class="card-news__foot"><span class="body-sm">November 28, 2023</span><span class="body-sm muted">4 min read</span></div>
-      </article>
-      <article class="card-news reveal">
-        <div>
-          <div class="card-news__media"><picture><source srcset="Rectangle%203442.webp" type="image/webp"><img src="Rectangle%203442.png" alt="" width="416" height="306" loading="lazy" decoding="async"></picture></div>
-          <div class="card-news__head"><span class="eyebrow label-lg muted">Product</span><h3 class="h5">Why we log every automated step</h3></div>
-        </div>
-        <div class="card-news__foot"><span class="body-sm">November 28, 2023</span><span class="body-sm muted">6 min read</span></div>
-      </article>
-      <article class="card-news reveal">
-        <div>
-          <div class="card-news__media"><picture><source srcset="Rectangle%203443.webp" type="image/webp"><img src="Rectangle%203443.png" alt="" width="416" height="306" loading="lazy" decoding="async"></picture></div>
-          <div class="card-news__head"><span class="eyebrow label-lg muted">Team</span><h3 class="h5">How a small team keeps a calm release rhythm</h3></div>
-        </div>
-        <div class="card-news__foot"><span class="body-sm">November 28, 2023</span><span class="body-sm muted">5 min read</span></div>
-      </article>
-    </div>
-  </div>
-</section>
 
-<section class="section--dark type-cta on-dark" aria-labelledby="cta-title">
-  <div class="container type-cta__inner">
-    <span class="eyebrow label-lg muted">Next step</span>
-    <h2 class="h2 reveal" id="cta-title" style="max-width: 760px">Run your next quarter on a calmer workspace.</h2>
-    <div class="type-cta__bar reveal">
-      <p class="body-lg muted">Start with a 14-day trial, or talk to the team first.</p>
-      <div class="btn-row"><a class="btn btn--light btn--wide" href="ckout-page.html">Start 14-day trial</a><a class="btn btn--glass btn--wide" href="contact.html">Talk to the team</a></div>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="footer on-dark">
-  <div class="container">
-    <div class="footer__top">
-      <div class="footer__brand">
-        <a class="logo logo--white" href="index.html" aria-label="Strivo home"><svg viewBox="0 0 108 22" aria-hidden="true"><use href="#strivo-logo"></use></svg></a>
-        <p class="body-md">Strivo brings billing, scheduling, and reporting into one calm workspace for teams that ship on a schedule.</p>
-        <a class="btn btn--light btn--sm" href="ckout-page.html">Start 14-day trial</a>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 w-full max-w-[1296px] mx-auto mt-10 md:mt-[91px] items-stretch" data-reveal>
+      <div class="md:col-span-7">
+        <picture class="block w-full h-full">
+          <source srcset="Rectangle%203192-sm.webp 640w, Rectangle%203192.webp 746w" sizes="(max-width: 768px) 95vw, 746px" type="image/webp">
+          <img src="Rectangle 3192.png" alt="Team at work" class="w-full h-full object-cover rounded-xl" width="746" height="506" loading="lazy" decoding="async">
+        </picture>
       </div>
-      <div class="footer__col">
-        <h3 class="label-lg">Platform</h3>
-        <ul class="body-sm">
-          <li><a href="Features.html">Features</a></li>
-          <li><a href="Features.html#workflow">Workflow engine</a></li>
-          <li><a href="index.html#pricing">Pricing</a></li>
+      <div class="md:col-span-5">
+        <picture class="block w-full h-full">
+          <source srcset="Rectangle%203193.webp" type="image/webp">
+          <img src="Rectangle 3193.png" alt="Team collaboration" class="w-full h-full object-cover rounded-xl" width="526" height="541" loading="lazy" decoding="async">
+        </picture>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row gap-8 lg:gap-[62px] justify-center items-center mt-10 md:mt-[62px] w-full max-w-[900px]">
+      <div class="shrink-0 w-full max-w-[259px]">
+        <picture>
+          <source srcset="Rectangle%203194.webp" type="image/webp">
+          <img src="Rectangle 3194.png" alt="Office space" class="w-full h-auto rounded-xl" width="259" height="237" loading="lazy" decoding="async">
+        </picture>
+      </div>
+      <div class="w-full max-w-[576px] flex flex-col gap-[16px]" data-reveal>
+        <div class="font-Inter-Tight text-[18px] sm:text-h1 font-medium leading-h1 tracking-h1 text-[#FF8473]">About us</div>
+        <h3 class="font-Fraunces text-[28px] sm:text-[36px] md:text-Fraunces-h3 leading-[120%] text-[#110F16]">What’s the mission behind Strivo?</h3>
+        <p class="font-Inter-Tight text-[16px] sm:text-h2 leading-h1 text-[#110F16]">
+          If you are going to use a passage of text, you need to be sure there isn't anything. There are many variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="flex flex-col mt-20 md:mt-[180px] lg:mt-[240px] items-center justify-center px-4">
+    <div class="font-Fraunces text-Fraunces-h2 leading-Fraunces-h3 tracking-Fraunces-h3 text-[#0C0E17] flex flex-col items-center justify-center gap-10 lg:gap-[76px] w-full">
+      <h2 class="text-[30px] sm:text-[42px] md:text-[56px] text-center max-w-[720px] split">Movers solutions to help business</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 lg:gap-[80px] xl:gap-[120px] w-full max-w-[1120px] text-center sm:text-left justify-items-center">
+        <div class="flex flex-col gap-3 sm:gap-[20px]">
+          <div class="font-Fraunces text-[56px] sm:text-[68px] lg:text-[100px] xl:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="40M">40M</div>
+          <div class="font-Inter-Tight text-[20px] sm:text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Happy clients</div>
+          <div class="font-Inter-Tight text-[15px] sm:text-h3 leading-h1 text-[#0C0E17] max-w-[286px] opacity-[0.7] tracking-[0.4px]">
+            Whether you decide to proceed with a single job or use our discount.
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 sm:gap-[20px]">
+          <div class="font-Fraunces text-[56px] sm:text-[68px] lg:text-[100px] xl:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="15K+">15K+</div>
+          <div class="font-Inter-Tight text-[20px] sm:text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Revenue</div>
+          <div class="font-Inter-Tight text-[15px] sm:text-h3 leading-h1 text-[#0C0E17] max-w-[286px] opacity-[0.7] tracking-[0.4px]">
+            Whether you decide to proceed with a single job or use our discount.
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 sm:gap-[20px]">
+          <div class="font-Fraunces text-[56px] sm:text-[68px] lg:text-[100px] xl:text-[120px] leading-[100%] tracking-[-2px] text-[#356DFF] stat-num" data-value="2K+">2K+</div>
+          <div class="font-Inter-Tight text-[20px] sm:text-[24px] font-semibold leading-[140%] text-[#0C0E17]">Projects</div>
+          <div class="font-Inter-Tight text-[15px] sm:text-h3 leading-h1 text-[#0C0E17] max-w-[286px] opacity-[0.7] tracking-[0.4px]">
+            Whether you decide to proceed with a single job or use our discount.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flex flex-col items-center mt-20 md:mt-[180px] lg:mt-[240px] px-4">
+    <div class="flex flex-col items-center justify-center gap-12 md:gap-[72px] w-full">
+      <div class="flex flex-col items-center justify-center gap-4 sm:gap-[24px] w-full max-w-[802px]">
+        <h2 class="font-Fraunces text-[36px] sm:text-[52px] md:text-[72px] leading-Fraunces-h2 tracking-Fraunces-h2 text-[#110F16] text-center">
+          Our Blog
+        </h2>
+        <p class="font-Inter-Tight text-[16px] sm:text-h1 leading-h1 text-center text-[#4F4F59]">
+          It has variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full max-w-[1296px] justify-items-center">
+        <article class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
+          <div class="overflow-hidden rounded-t-[16px]">
+            <picture>
+              <source srcset="Rectangle%203441.webp" type="image/webp">
+              <img src="Rectangle 3441.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" width="416" height="306" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="flex flex-col gap-[8px] px-5 sm:px-[30px] py-6 sm:py-8">
+            <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023</div>
+            <h3 class="font-Fraunces text-[22px] sm:text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary to popular belief is not simply random text</h3>
+          </div>
+          <a href="Features.html" class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-6 sm:pb-8 px-5 sm:px-[30px] group-hover:gap-[16px] transition-all">
+            Read Full Story
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none" aria-hidden="true">
+              <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984" stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </article>
+
+        <article class="w-full max-w-[416px] bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
+          <div class="overflow-hidden rounded-t-[16px]">
+            <picture>
+              <source srcset="Rectangle%203442.webp" type="image/webp">
+              <img src="Rectangle 3442.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" width="416" height="306" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="flex flex-col gap-[8px] px-5 sm:px-[30px] py-6 sm:py-8">
+            <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023</div>
+            <h3 class="font-Fraunces text-[22px] sm:text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary to popular belief is not simply random text</h3>
+          </div>
+          <a href="Features.html" class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-6 sm:pb-8 px-5 sm:px-[30px] group-hover:gap-[16px] transition-all">
+            Read Full Story
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none" aria-hidden="true">
+              <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984" stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </article>
+
+        <article class="w-full max-w-[416px] md:col-span-2 lg:col-span-1 bg-[#FBFBFB] transition-all duration-500 ease-in-out hover:bg-[#FFF] hover:shadow-[0_28px_50px_0_rgba(0,0,0,0.06)] rounded-[16px] group" data-reveal>
+          <div class="overflow-hidden rounded-t-[16px]">
+            <picture>
+              <source srcset="Rectangle%203443.webp" type="image/webp">
+              <img src="Rectangle 3443.png" class="w-full h-auto transition-transform duration-500 ease-in-out group-hover:scale-110 rounded-t-[16px]" alt="Blog cover" width="416" height="306" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="flex flex-col gap-[8px] px-5 sm:px-[30px] py-6 sm:py-8">
+            <div class="font-Inter-Tight text-h3 font-medium leading-h1 text-[#FF8473]">November 28, 2023</div>
+            <h3 class="font-Fraunces text-[22px] sm:text-[24px] leading-Fraunces-h4 tracking-h1 text-[#110F16]">Contrary to popular belief is not simply random text</h3>
+          </div>
+          <a href="Features.html" class="flex gap-[10px] font-Inter-Tight text-h3 font-medium leading-h1 text-[#2C34F6] items-center pb-6 sm:pb-8 px-5 sm:px-[30px] group-hover:gap-[16px] transition-all">
+            Read Full Story
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="17" viewBox="0 0 16 17" fill="none" aria-hidden="true">
+              <path d="M9.33333 13.1665L14 8.49984M14 8.49984L9.33333 3.83317M14 8.49984L2 8.49984" stroke="#2C34F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="w-full max-w-[1440px] mx-auto flex items-center justify-center mt-16 md:mt-[100px] px-5 sm:px-6" data-reveal>
+    <div class="w-full max-w-[1286px] grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap lg:justify-between gap-8 sm:gap-10 lg:gap-12 xl:gap-[100px] items-start py-10">
+      <div class="col-span-2 sm:col-span-3 lg:w-[290px] flex flex-col gap-6 lg:gap-[36px]">
+        <div>
+          <picture>
+            <source srcset="Original%20Logo.webp" type="image/webp">
+            <img src="Original Logo.png" alt="Strivo" class="h-[30px] w-auto" width="129" height="30" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">Strivo gives you the blocks needed to create a truly professional website for your SaaS.</div>
+      </div>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Solutions">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Solutions</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
         </ul>
-      </div>
-      <div class="footer__col">
-        <h3 class="label-lg">Company</h3>
-        <ul class="body-sm">
-          <li><a href="about.html">About</a></li>
-          <li><a href="about.html#team">Team</a></li>
-          <li><a href="contact.html">Contact</a></li>
+      </nav>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Company">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Company</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">About</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Career</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="footer__col">
-        <h3 class="label-lg">Resources</h3>
-        <ul class="body-sm">
-          <li><a href="index.html#faq">Questions</a></li>
-          <li><a href="about.html#journal">Journal</a></li>
-          <li><a href="ckout-page.html">Start a trial</a></li>
+      </nav>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Resource">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Resource</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Customers</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Strategic Finance</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Ebooks &amp; Guides</a></li>
         </ul>
+      </nav>
+
+      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Features">
+        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Features</div>
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
+          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- log in modal -->
+  <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 backdrop-blur-xl hidden"
+    role="dialog" aria-modal="true" aria-label="Log in to Strivo">
+    <div id="loginModal"
+      class="modal relative w-full max-w-[581px] max-h-[90dvh] overflow-y-auto rounded-[13px] border border-[#B3B3B3] bg-[#FFF] flex flex-col items-center justify-center px-5 sm:px-8 py-8 sm:py-12 min-h-0 sm:min-h-[520px]">
+      <div class="modal-content flex flex-col items-center justify-center w-full">
+        <button type="button" aria-label="Close login dialog"
+          class="closeModalBtn absolute right-4 sm:right-5 top-3 sm:top-4 text-[32px] leading-none text-[#4F4F59] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
+        <div class="flex items-center justify-center">
+          <picture>
+            <source srcset="strivo%20Logo.webp" type="image/webp">
+            <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
+          </picture>
+        </div>
+
+        <div class="flex flex-col items-center justify-center mt-6 sm:mt-10">
+          <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#000]">Welcome Back</h2>
+          <p class="text-center font-Inter-Tight text-[16px] sm:text-h1 leading-[140%] tracking-h1 text-[#4D4D4D]">Please log in to continue</p>
+        </div>
+
+        <form class="flex flex-col items-center justify-center w-full">
+          <div class="input-group w-full flex justify-center">
+            <input type="email" placeholder="Email" aria-label="Email" autocomplete="email"
+              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-6 sm:mt-10 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+          </div>
+          <div class="input-group w-full flex justify-center">
+            <input type="password" placeholder="Password" aria-label="Password" autocomplete="current-password"
+              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-4 sm:mt-7 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+          </div>
+          <div class="w-full flex justify-center">
+            <button type="submit"
+              class="w-full max-w-[230px] h-[51px] flex justify-center items-center bg-[#3189FE] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-7 sm:mt-[33px] transition-colors hover:bg-[#2C34F6] cursor-pointer">Log in</button>
+          </div>
+        </form>
       </div>
-    </div>
-    <div class="footer__bottom label-lg">
-      <span>&copy; 2026 Strivo</span>
-      <span>hello@strivo.app</span>
-    </div>
-    <div class="footer__wordmark" aria-hidden="true">
-      <svg viewBox="0 0 1200 230" focusable="false"><text x="0" y="205" font-family="Geist, sans-serif" font-weight="700" font-size="260" letter-spacing="-8" textLength="1200" lengthAdjust="spacingAndGlyphs" fill="currentColor">STRIVO</text></svg>
     </div>
   </div>
-</footer>
-<div class="modal-backdrop" id="loginModal" hidden role="dialog" aria-modal="true" aria-labelledby="login-title">
-  <div class="modal-card">
-    <div class="modal-card__head">
-      <h2 class="h4" id="login-title">Log in to Strivo</h2>
-      <button class="icon-btn closeModalBtn" type="button" aria-label="Close log in dialog"><svg aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
-    </div>
-    <p class="body-md muted">Use the work email you signed up with.</p>
-    <form class="form-stack" data-validate novalidate>
-      <div class="field">
-  <div class="field__top"><label class="field__label" for="login-email">Work email</label></div>
-  <input class="field__input" id="login-email" name="login-email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="login-email-err">
-  <span class="field__error" id="login-email-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">That email looks incomplete. Check the part after the @.</span></span>
-</div>
-      <div class="field">
-  <div class="field__top"><label class="field__label" for="login-password">Password</label></div>
-  <input class="field__input" id="login-password" name="login-password" type="password" placeholder="Your password" autocomplete="current-password" required aria-describedby="login-password-err">
-  <span class="field__error" id="login-password-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter your password to continue.</span></span>
-</div>
-      <button class="btn btn--primary btn--full" type="submit">Log in</button>
-      <p class="form-banner body-sm" data-form-status role="status" aria-live="polite" hidden>This is a demo workspace. Accounts open after your trial starts.</p>
-    </form>
-  </div>
-</div>
-<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js"></script>
-<script defer src="script.js"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script defer src="script.js"></script>
 </body>
+
 </html>

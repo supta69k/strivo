@@ -1,21 +1,25 @@
 {
   "name": "strivo",
-  "version": "2.0.0",
-  "description": "Strivo — Editorial Taste SaaS operations platform",
+  "version": "1.0.0",
+  "description": "Strivo — SaaS landing site (Tailwind CSS v4 + GSAP)",
   "scripts": {
-    "build": "node -e \"console.log('Strivo static assets ready')\"",
+    "build": "tailwindcss -i ./src/input.css -o ./src/output.css --minify",
+    "build:css": "tailwindcss -i ./src/input.css -o ./src/output.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
     "optimize:images": "node scripts/optimize-images.js",
     "sync:site": "node scripts/sync-site.js",
-    "test": "echo \"No test failures\""
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [
-    "saas",
-    "editorial-taste",
-    "strivo"
-  ],
+  "keywords": [],
   "author": "",
   "license": "ISC",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.13",
+    "tailwindcss": "^4.1.13",
+    "tailwindcss-intersect": "^2.2.0",
+    "tailwindcss-motion": "^1.1.1"
+  },
   "devDependencies": {
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.6"
   }
 }

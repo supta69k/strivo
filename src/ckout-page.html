@@ -1,159 +1,154 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>document.documentElement.classList.add('js')</script>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Checkout — Strivo</title>
-  <meta name="description" content="Start your 14-day Strivo trial. No charge today, cancel anytime.">
-  <meta name="theme-color" content="#ededed">
-  <meta name="robots" content="noindex">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Checkout — Strivo">
-  <meta property="og:description" content="Start your 14-day Strivo trial. No charge today, cancel anytime.">
-  <meta property="og:url" content="https://strivo-umber.vercel.app/ckout-page.html">
-  <meta property="og:image" content="https://strivo-umber.vercel.app/Rectangle%203192.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Complete your Strivo Standard plan checkout securely.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@300..700&display=swap">
+  <link href="./output.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <style>
+    .appearance-none {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+    }
+  </style>
 </head>
-<body>
-<a class="skip-link" href="#main">Skip to main content</a>
-<svg class="sr-only" aria-hidden="true" focusable="false">
-  <symbol id="strivo-logo" viewBox="0 0 108 22">
-    <path d="M11 1L14.6 7.4H11V1ZM21 11L14.6 14.6V11H21ZM11 21L7.4 14.6H11V21ZM1 11L7.4 7.4V11H1Z" fill="currentColor"/>
-    <text x="28" y="17" font-family="Geist, sans-serif" font-weight="700" font-size="18" letter-spacing="-0.5" fill="currentColor">Strivo</text>
-  </symbol>
-  <symbol id="i-plus" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 14 14"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-check" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3.2L12 3.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 18 18"><path d="M2 5.5h14M2 12.5h14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
-  <symbol id="i-close" viewBox="0 0 18 18"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
-</svg>
+<body class="bg-gray-100 font-Inter-Tight flex flex-col items-center justify-center min-h-screen p-4 sm:p-6">
 
-<main id="main">
-<div class="checkout-head">
-  <div class="container checkout-head__inner">
-    <a class="logo" href="index.html" aria-label="Strivo home"><svg viewBox="0 0 108 22" aria-hidden="true"><use href="#strivo-logo"></use></svg></a>
-    <a class="btn btn--tertiary" href="index.html#pricing">Back to pricing</a>
-  </div>
-</div>
-<section class="section" aria-labelledby="hero-title" style="padding-top: 56px">
-  <div class="container">
-    <div style="display: flex; flex-direction: column; gap: 15px; margin-bottom: 32px">
-      <span class="eyebrow label-lg muted">Checkout</span>
-      <h1 class="h2" id="hero-title">Start your 14-day trial.</h1>
+  <div id="checkout-toast" class="hidden fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-md bg-white border-l-4 border-[#2C34F6] shadow-lg rounded-md px-5 py-4 flex items-center gap-4" role="status" aria-live="polite">
+    <div class="text-green-500 shrink-0">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
     </div>
-    <div class="checkout-grid">
-      <form class="panel form-stack" id="checkoutForm" data-validate novalidate>
-        <fieldset style="border: 0; padding: 0; margin: 0; min-width: 0">
-          <legend class="field__label" style="margin-bottom: 10px">Plan</legend>
-          <div class="plan-pills">
-            <button class="plan-pill" type="button" data-plan-btn data-plan="basic" data-name="Basic" data-price="39" aria-pressed="false"><span class="label-lg">Basic</span><span class="h5 tabular">$39</span><span class="label-lg muted">per user / month</span></button>
-            <button class="plan-pill" type="button" data-plan-btn data-plan="standard" data-name="Standard" data-price="99" aria-pressed="false"><span class="label-lg">Standard</span><span class="h5 tabular">$99</span><span class="label-lg muted">per user / month</span></button>
-            <button class="plan-pill" type="button" data-plan-btn data-plan="pro" data-name="Pro" data-price="199" aria-pressed="false"><span class="label-lg">Pro</span><span class="h5 tabular">$199</span><span class="label-lg muted">per user / month</span></button>
-          </div>
-        </fieldset>
-        <div class="field">
-  <div class="field__top"><label class="field__label" for="checkout-email">Email</label></div>
-  <input class="field__input" id="checkout-email" name="checkout-email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="checkout-email-err">
-  <span class="field__error" id="checkout-email-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">That email looks incomplete. Check the part after the @.</span></span>
-</div>
-        <div class="seg-toggle" role="tablist" aria-label="Payment method" style="align-self: flex-start">
-          <button class="seg-toggle__btn" type="button" role="tab" data-pay-tab="card" aria-selected="true">Pay with card</button>
-          <button class="seg-toggle__btn" type="button" role="tab" data-pay-tab="paypal" aria-selected="false">Pay with PayPal</button>
-        </div>
-        <div class="form-stack" data-card-fields>
-          <div class="field">
-  <div class="field__top"><label class="field__label" for="card-number">Card number</label></div>
-  <input class="field__input" id="card-number" name="card-number" type="text" placeholder="1234 1234 1234 1234" autocomplete="cc-number" required inputmode="numeric" maxlength="19" aria-describedby="card-number-err">
-  <span class="field__error" id="card-number-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter the 16 digits on the front of your card.</span></span>
-</div>
-          <div class="form-row">
-            <div class="field">
-  <div class="field__top"><label class="field__label" for="card-exp">Expiration date</label></div>
-  <input class="field__input" id="card-exp" name="card-exp" type="text" placeholder="MM / YY" autocomplete="cc-exp" required inputmode="numeric" maxlength="7" aria-describedby="card-exp-err">
-  <span class="field__error" id="card-exp-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Use the format MM / YY.</span></span>
-</div>
-            <div class="field">
-  <div class="field__top"><label class="field__label" for="card-cvc">Security code</label></div>
-  <input class="field__input" id="card-cvc" name="card-cvc" type="text" placeholder="CVC" autocomplete="cc-csc" required inputmode="numeric" maxlength="4" aria-describedby="card-cvc-err">
-  <span class="field__error" id="card-cvc-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter the 3 or 4 digit code.</span></span>
-</div>
-          </div>
-          <div class="field">
-  <div class="field__top"><label class="field__label" for="card-name">Cardholder name</label></div>
-  <input class="field__input" id="card-name" name="card-name" type="text" placeholder="Jane Cooper" autocomplete="cc-name" required aria-describedby="card-name-err">
-  <span class="field__error" id="card-name-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter the name on the card.</span></span>
-</div>
-        </div>
-        <p class="form-banner body-md" data-paypal-note hidden>You will confirm your 14-day trial in PayPal after you continue.</p>
-        <div class="form-stack">
-          <span class="field__label">Billing address</span>
-          <div class="field"><label class="sr-only" for="country">Country</label>
-            <select class="field__select" id="country" name="country" autocomplete="country-name"><option>United States</option><option>United Kingdom</option><option>Canada</option></select></div>
-          <div class="field">
-  <div class="field__top"><label class="field__label" for="address">Address line 1</label></div>
-  <input class="field__input" id="address" name="address" type="text" placeholder="14 Madison Street" autocomplete="address-line1" required aria-describedby="address-err">
-  <span class="field__error" id="address-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter your street address.</span></span>
-</div>
-          <div class="form-row">
-            <div class="field">
-  <div class="field__top"><label class="field__label" for="city">City</label></div>
-  <input class="field__input" id="city" name="city" type="text" placeholder="New York" autocomplete="address-level2" required aria-describedby="city-err">
-  <span class="field__error" id="city-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter your city.</span></span>
-</div>
-            <div class="field">
-  <div class="field__top"><label class="field__label" for="zip">ZIP</label></div>
-  <input class="field__input" id="zip" name="zip" type="text" placeholder="10006" autocomplete="postal-code" required inputmode="numeric" aria-describedby="zip-err">
-  <span class="field__error" id="zip-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter your ZIP code.</span></span>
-</div>
-          </div>
-        </div>
-        <button class="btn btn--primary btn--full" type="submit" style="height: 48px">Start trial</button>
-        <p class="form-banner body-md" data-form-status role="status" aria-live="polite" hidden>Thanks. Your 14-day trial is set up, and we sent the details to your email.</p>
-      </form>
-      <aside class="summary-card" aria-labelledby="summary-title">
-        <span class="eyebrow label-lg muted" id="summary-title">Order summary</span>
-        <div class="summary-lines">
-          <div class="summary-line"><span class="body-md" data-sum-plan>Standard plan</span><span class="body-md tabular" data-sum-price>$99.00</span></div>
-          <div class="summary-line"><span class="body-md muted">14-day free trial</span><span class="body-md tabular muted">&minus;$99.00</span></div>
-        </div>
-        <div class="summary-line"><span class="h5">Due today</span><span class="h4 tabular">$0.00</span></div>
-        <p class="body-sm muted">After 14 days you will be charged <span class="tabular" data-sum-renew>$99.00</span> per user each month. Cancel before then and you pay nothing.</p>
-      </aside>
+    <div>
+      <h4 class="font-bold text-[#110F16]">Trial Started!</h4>
+      <p class="text-sm text-gray-600">Your 14-day Strivo Standard trial is ready.</p>
     </div>
   </div>
-</section>
-</main>
 
-<div class="modal-backdrop" id="loginModal" hidden role="dialog" aria-modal="true" aria-labelledby="login-title">
-  <div class="modal-card">
-    <div class="modal-card__head">
-      <h2 class="h4" id="login-title">Log in to Strivo</h2>
-      <button class="icon-btn closeModalBtn" type="button" aria-label="Close log in dialog"><svg aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+  <header class="w-full max-w-[700px] flex items-center justify-between mb-6">
+    <a href="index.html" class="flex items-center gap-2 font-semibold text-lg text-[#110F16]" aria-label="Strivo home">
+      <picture>
+        <source srcset="strivo%20Logo.webp" type="image/webp">
+        <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
+      </picture>
+    </a>
+    <a href="index.html" class="text-sm font-medium text-[#4F4F59] hover:text-[#2C34F6] transition-colors">&larr; Back to home</a>
+  </header>
+
+  <main class="w-full max-w-[700px] bg-white/80 border border-white/60 backdrop-blur-sm p-5 sm:p-8 md:p-10 rounded-3xl shadow-sm">
+    <div class="flex justify-center mb-7 sm:mb-8">
+      <div class="bg-gray-100 p-1 rounded-full w-full sm:w-auto flex relative shadow-inner" role="tablist" aria-label="Payment method">
+        <button type="button" role="tab" aria-selected="true" data-pay-tab="card"
+          class="flex-1 sm:flex-initial relative z-10 px-4 sm:px-8 py-2.5 text-sm font-medium text-black bg-white border border-[#2684ff] rounded-full shadow-[2px_1px_21px_0_rgba(0,0,0,0.08)] cursor-pointer transition-all">
+          Pay with Card
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-pay-tab="paypal"
+          class="flex-1 sm:flex-initial relative z-10 px-4 sm:px-8 py-2.5 text-sm font-medium text-black/70 hover:text-black rounded-full cursor-pointer transition-all">
+          Pay with Paypal
+        </button>
+      </div>
     </div>
-    <p class="body-md muted">Use the work email you signed up with.</p>
-    <form class="form-stack" data-validate novalidate>
-      <div class="field">
-  <div class="field__top"><label class="field__label" for="login-email">Work email</label></div>
-  <input class="field__input" id="login-email" name="login-email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="login-email-err">
-  <span class="field__error" id="login-email-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">That email looks incomplete. Check the part after the @.</span></span>
-</div>
-      <div class="field">
-  <div class="field__top"><label class="field__label" for="login-password">Password</label></div>
-  <input class="field__input" id="login-password" name="login-password" type="password" placeholder="Your password" autocomplete="current-password" required aria-describedby="login-password-err">
-  <span class="field__error" id="login-password-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter your password to continue.</span></span>
-</div>
-      <button class="btn btn--primary btn--full" type="submit">Log in</button>
-      <p class="form-banner body-sm" data-form-status role="status" aria-live="polite" hidden>This is a demo workspace. Accounts open after your trial starts.</p>
+
+    <form id="checkoutForm" class="space-y-5 sm:space-y-6">
+      <div class="flex flex-col gap-2">
+        <label for="checkout-email" class="text-base font-medium text-black">Email</label>
+        <input id="checkout-email" type="email" placeholder="you@example.com" autocomplete="email" required
+          class="w-full min-w-0 h-12 sm:h-14 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+      </div>
+
+      <div data-card-fields class="space-y-5 sm:space-y-6">
+        <div class="flex flex-col gap-2">
+          <label for="card-number" class="text-base font-medium text-black">Card Number</label>
+          <input id="card-number" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="1234 1234 1234 1234"
+            class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex flex-col gap-2">
+            <label for="card-exp" class="text-base font-medium text-black">Expiration date</label>
+            <input id="card-exp" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM / YY"
+              class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+          </div>
+          <div class="flex flex-col gap-2">
+            <label for="card-cvc" class="text-base font-medium text-black">Security code</label>
+            <input id="card-cvc" type="text" inputmode="numeric" autocomplete="cc-csc" placeholder="CVC"
+              class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="card-name" class="text-base font-medium text-black">Cardholder name</label>
+          <input id="card-name" type="text" autocomplete="cc-name" placeholder="John Doe"
+            class="w-full min-w-0 h-12 px-4 sm:px-5 rounded-lg border border-[#3b3b3b]/15 bg-white text-base sm:text-sm text-[#3b3b3b] focus:outline-none focus:border-[#2684ff] transition-colors placeholder:opacity-80">
+        </div>
+      </div>
+
+      <div data-paypal-note class="hidden rounded-xl border border-[#2684ff]/30 bg-[#edf5ff]/50 p-4 text-sm text-[#110F16]">
+        You will be redirected to PayPal to authorize your 14-day free trial and $99.00/mo Standard subscription.
+      </div>
+
+      <div class="pt-2">
+        <label class="text-base font-medium text-black mb-2 block">Billing Address</label>
+        <div class="flex flex-col shadow-sm">
+          <div class="relative">
+            <select aria-label="Country" autocomplete="country-name" class="w-full min-w-0 h-12 pl-4 sm:pl-5 pr-10 appearance-none rounded-t-lg border border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black focus:outline-none focus:z-10 focus:border-[#2684ff]">
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Canada</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-4 flex items-center px-2 text-gray-700">
+              <svg class="fill-current h-3 w-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+            </div>
+          </div>
+
+          <input type="text" placeholder="Address line 1" aria-label="Address line 1" autocomplete="address-line1"
+            class="w-full min-w-0 h-12 px-4 sm:px-5 border-x border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black placeholder:text-black/60 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+
+          <div class="relative">
+            <select aria-label="State" autocomplete="address-level1" class="w-full min-w-0 h-12 pl-4 sm:pl-5 pr-10 appearance-none border-x border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black/80 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+              <option value="" disabled selected>Select a state...</option>
+              <option>California</option>
+              <option>New York</option>
+              <option>Texas</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-4 flex items-center px-2 text-gray-700">
+              <svg class="fill-current h-3 w-3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+            </div>
+          </div>
+
+          <div class="flex w-full">
+            <input type="text" placeholder="City" aria-label="City" autocomplete="address-level2"
+              class="w-1/2 min-w-0 h-12 px-4 sm:px-5 rounded-bl-lg border-l border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black placeholder:text-black/60 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+
+            <input type="text" inputmode="numeric" placeholder="ZIP" aria-label="ZIP code" autocomplete="postal-code"
+              class="w-1/2 min-w-0 h-12 px-4 sm:px-5 rounded-br-lg border-x border-b border-[#3b3b3b]/30 bg-white text-base sm:text-sm font-medium text-black placeholder:text-black/60 focus:outline-none focus:z-10 focus:border-[#2684ff]">
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-2 space-y-2 border-t border-black/5">
+        <div class="flex justify-between items-center pt-2">
+          <p class="text-base font-medium text-black">Subtotal</p>
+          <p class="text-base font-medium text-black">$99.00</p>
+        </div>
+        <div class="flex justify-between items-center">
+          <p class="text-xl font-semibold text-black">Total</p>
+          <p class="text-xl font-semibold text-black">$99.00</p>
+        </div>
+      </div>
+
+      <button type="submit" class="w-full h-14 sm:h-[68px] rounded-xl bg-[#2C34F6] hover:bg-[#1f28d8] transition-colors flex items-center justify-center text-lg sm:text-xl font-semibold text-white cursor-pointer">
+        Pay $99.00
+      </button>
     </form>
-  </div>
-</div>
-<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js"></script>
-<script defer src="script.js"></script>
+  </main>
+
+  <script defer src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-Fraunces: "Fraunces";
+  --font-Inter-Tight: "Inter Tight";
+  --font-Space-Grotesk: "Space Grotesk";
+
+  /* Fraunces display scale */
+  --text-Fraunces-h1: 72px;
+  --text-Fraunces-h2: 56px;
+  --text-Fraunces-h3: 52px;
+  --text-Fraunces-h4: 40px;
+  --text-Fraunces-h5: 24px;
+
+  --leading-Fraunces-h1: 110%;
+  --leading-Fraunces-h2: 120%;
+  --leading-Fraunces-h3: 120%;
+  --leading-Fraunces-h4: 140%;
+  --leading-Fraunces-h5: 160%;
+
+  --tracking-Fraunces-h1: -3px;
+  --tracking-Fraunces-h2: -2px;
+  --tracking-Fraunces-h3: -0.5px;
+  --tracking-Fraunces-h4: -0.8px;
+
+  /* Inter Tight body scale */
+  --text-h1: 20px;
+  --text-h2: 18px;
+  --text-h3: 16px;
+  --text-h4: 14px;
+
+  --leading-h1: 170%;
+  --leading-h2: 155%;
+  --leading-h4: 180%;
+
+  --tracking-h1: -0.6px;
+  --tracking-h2: -0.1px;
+}
+
+@plugin "tailwindcss-motion";
+@plugin "tailwindcss-intersect";
