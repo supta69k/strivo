@@ -1,641 +1,436 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Strivo — Embrace the solid team</title>
-  <meta name="description" content="Strivo gives you the blocks needed to create a truly professional website for your SaaS.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232C34F6'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strivo — Quiet software for teams that ship on schedule</title>
+  <meta name="description" content="Strivo gives you the blocks needed to run billing, scheduling, and reporting from one workspace. Start a 14-day trial, no credit card required.">
+  <meta name="theme-color" content="#ededed">
+  <link rel="canonical" href="https://strivo-umber.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Strivo — Quiet software for teams that ship on schedule">
+  <meta property="og:description" content="Strivo gives you the blocks needed to run billing, scheduling, and reporting from one workspace. Start a 14-day trial, no credit card required.">
+  <meta property="og:url" content="https://strivo-umber.vercel.app/">
+  <meta property="og:image" content="https://strivo-umber.vercel.app/Rectangle%203192.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@300..700&display=swap">
-  <link rel="preload" as="image" type="image/webp" imagesrcset="Dashboard-sm.webp 768w, Dashboard.webp 1413w" imagesizes="(max-width: 768px) 95vw, 1200px">
-  <link href="./output.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Geist+Mono:wght@400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the 14-day trial work?","acceptedAnswer":{"@type":"Answer","text":"You get full access to your chosen plan for 14 days. No credit card is needed to start, and you can cancel before the trial ends without being charged."}},{"@type":"Question","name":"Can I change plans later?","acceptedAnswer":{"@type":"Answer","text":"Yes. Move between Basic, Standard, and Pro at any time from your workspace settings. The new rate applies from your next billing date."}},{"@type":"Question","name":"Which tools can I connect?","acceptedAnswer":{"@type":"Answer","text":"Strivo connects with more than 300 apps, including calendars, chat, billing, and file storage. The Features page lists the main suites."}},{"@type":"Question","name":"Who do I contact for help?","acceptedAnswer":{"@type":"Answer","text":"Write to hello@strivo.app or use the contact form. Every message goes to a person on the team."}}]}</script>
 </head>
-
 <body>
-  <!-- Reusable 5-star SVG symbol -->
-  <svg class="hidden" aria-hidden="true">
-    <symbol id="five-stars" viewBox="0 0 106 18" fill="none">
-      <path fill-rule="evenodd" clip-rule="evenodd" fill="#FFBB29" d="M9.3526 0.230779L11.921 5.68903L17.6623 6.56451C17.811 6.58761 17.9342 6.69674 17.9805 6.84619C18.0268 6.99563 17.9882 7.15959 17.8807 7.2694L13.727 11.5171L14.7077 17.5162C14.7335 17.6709 14.6729 17.8275 14.5515 17.9199C14.43 18.0124 14.2689 18.0246 14.136 17.9515L9.00039 15.1197L3.86482 17.9523C3.73197 18.0257 3.57074 18.0137 3.44923 17.9212C3.32773 17.8288 3.26714 17.6722 3.29307 17.5174L4.27377 11.5171L0.118904 7.2694C0.0114452 7.15959 -0.0272373 6.99563 0.0190596 6.84619C0.0653565 6.69674 0.188641 6.58761 0.337273 6.56451L6.07864 5.68903L8.64818 0.230779C8.71357 0.0896426 8.85038 0 9.00039 0C9.1504 0 9.28721 0.0896426 9.3526 0.230779Z" />
-      <path transform="translate(22 0)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFBB29" d="M9.3526 0.230779L11.921 5.68903L17.6623 6.56451C17.811 6.58761 17.9342 6.69674 17.9805 6.84619C18.0268 6.99563 17.9882 7.15959 17.8807 7.2694L13.727 11.5171L14.7077 17.5162C14.7335 17.6709 14.6729 17.8275 14.5515 17.9199C14.43 18.0124 14.2689 18.0246 14.136 17.9515L9.00039 15.1197L3.86482 17.9523C3.73197 18.0257 3.57074 18.0137 3.44923 17.9212C3.32773 17.8288 3.26714 17.6722 3.29307 17.5174L4.27377 11.5171L0.118904 7.2694C0.0114452 7.15959 -0.0272373 6.99563 0.0190596 6.84619C0.0653565 6.69674 0.188641 6.58761 0.337273 6.56451L6.07864 5.68903L8.64818 0.230779C8.71357 0.0896426 8.85038 0 9.00039 0C9.1504 0 9.28721 0.0896426 9.3526 0.230779Z" />
-      <path transform="translate(44 0)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFBB29" d="M9.3526 0.230779L11.921 5.68903L17.6623 6.56451C17.811 6.58761 17.9342 6.69674 17.9805 6.84619C18.0268 6.99563 17.9882 7.15959 17.8807 7.2694L13.727 11.5171L14.7077 17.5162C14.7335 17.6709 14.6729 17.8275 14.5515 17.9199C14.43 18.0124 14.2689 18.0246 14.136 17.9515L9.00039 15.1197L3.86482 17.9523C3.73197 18.0257 3.57074 18.0137 3.44923 17.9212C3.32773 17.8288 3.26714 17.6722 3.29307 17.5174L4.27377 11.5171L0.118904 7.2694C0.0114452 7.15959 -0.0272373 6.99563 0.0190596 6.84619C0.0653565 6.69674 0.188641 6.58761 0.337273 6.56451L6.07864 5.68903L8.64818 0.230779C8.71357 0.0896426 8.85038 0 9.00039 0C9.1504 0 9.28721 0.0896426 9.3526 0.230779Z" />
-      <path transform="translate(66 0)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFBB29" d="M9.3526 0.230779L11.921 5.68903L17.6623 6.56451C17.811 6.58761 17.9342 6.69674 17.9805 6.84619C18.0268 6.99563 17.9882 7.15959 17.8807 7.2694L13.727 11.5171L14.7077 17.5162C14.7335 17.6709 14.6729 17.8275 14.5515 17.9199C14.43 18.0124 14.2689 18.0246 14.136 17.9515L9.00039 15.1197L3.86482 17.9523C3.73197 18.0257 3.57074 18.0137 3.44923 17.9212C3.32773 17.8288 3.26714 17.6722 3.29307 17.5174L4.27377 11.5171L0.118904 7.2694C0.0114452 7.15959 -0.0272373 6.99563 0.0190596 6.84619C0.0653565 6.69674 0.188641 6.58761 0.337273 6.56451L6.07864 5.68903L8.64818 0.230779C8.71357 0.0896426 8.85038 0 9.00039 0C9.1504 0 9.28721 0.0896426 9.3526 0.230779Z" />
-      <path transform="translate(88 0)" fill-rule="evenodd" clip-rule="evenodd" fill="#FFBB29" d="M9.3526 0.230779L11.921 5.68903L17.6623 6.56451C17.811 6.58761 17.9342 6.69674 17.9805 6.84619C18.0268 6.99563 17.9882 7.15959 17.8807 7.2694L13.727 11.5171L14.7077 17.5162C14.7335 17.6709 14.6729 17.8275 14.5515 17.9199C14.43 18.0124 14.2689 18.0246 14.136 17.9515L9.00039 15.1197L3.86482 17.9523C3.73197 18.0257 3.57074 18.0137 3.44923 17.9212C3.32773 17.8288 3.26714 17.6722 3.29307 17.5174L4.27377 11.5171L0.118904 7.2694C0.0114452 7.15959 -0.0272373 6.99563 0.0190596 6.84619C0.0653565 6.69674 0.188641 6.58761 0.337273 6.56451L6.07864 5.68903L8.64818 0.230779C8.71357 0.0896426 8.85038 0 9.00039 0C9.1504 0 9.28721 0.0896426 9.3526 0.230779Z" />
-    </symbol>
-  </svg>
-
-  <header class="navbar sticky top-0 z-40 mt-3 bg-white/85 backdrop-blur-md">
-    <div class="mx-auto flex w-full max-w-[1200px] items-center justify-between px-5 py-3">
-      <a href="index.html" class="flex items-center" aria-label="Strivo home">
-        <picture>
-          <source srcset="strivo%20Logo.webp" type="image/webp">
-          <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
-        </picture>
-      </a>
-      <nav class="hidden md:block" aria-label="Main navigation">
-        <ul class="flex items-center gap-10 lg:gap-[48px] font-Inter-Tight font-normal">
-          <li><a class="text-[#2C34F6] font-medium transition-colors hover:text-[#2C34F6]" href="index.html" aria-current="page">Home</a></li>
-          <li><a class="transition-colors hover:text-[#2C34F6]" href="Features.html">Features</a></li>
-          <li><a class="transition-colors hover:text-[#2C34F6]" href="contact.html">Contact</a></li>
-          <li><a class="transition-colors hover:text-[#2C34F6]" href="about.html">About</a></li>
-        </ul>
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg class="sr-only" aria-hidden="true" focusable="false">
+  <symbol id="strivo-logo" viewBox="0 0 108 22">
+    <path d="M11 1L14.6 7.4H11V1ZM21 11L14.6 14.6V11H21ZM11 21L7.4 14.6H11V21ZM1 11L7.4 7.4V11H1Z" fill="currentColor"/>
+    <text x="28" y="17" font-family="Geist, sans-serif" font-weight="700" font-size="18" letter-spacing="-0.5" fill="currentColor">Strivo</text>
+  </symbol>
+  <symbol id="i-plus" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 14 14"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 14 14"><path d="M2 7.5l3.2 3.2L12 3.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 18 18"><path d="M2 5.5h14M2 12.5h14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 18 18"><path d="M3.5 3.5l11 11M14.5 3.5l-11 11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+</svg>
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="logo" href="index.html" aria-label="Strivo home"><svg viewBox="0 0 108 22" aria-hidden="true"><use href="#strivo-logo"></use></svg></a>
+    <div class="nav__right">
+      <nav class="nav__links" aria-label="Main">
+          <a class="nav__link" href="index.html" aria-current="page">Home</a>
+          <a class="nav__link" href="Features.html">Features</a>
+          <a class="nav__link" href="about.html">About</a>
+          <a class="nav__link" href="contact.html">Contact</a>
       </nav>
-      <div class="flex items-center gap-2">
-        <button type="button" class="hidden border-2 px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn cursor-pointer">Log In</button>
-        <button type="button" class="nav-toggle flex flex-col items-center justify-center gap-[5px] p-2.5 md:hidden cursor-pointer" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
-          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
-          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-opacity duration-300"></span>
-          <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
-        </button>
+      <div class="nav__actions">
+        <button class="btn btn--secondary btn--sm openModalBtn" type="button">Log in</button>
+        <a class="btn btn--primary btn--sm" href="ckout-page.html">Start trial <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
       </div>
-    </div>
-    <div id="mobileMenu" class="mobile-menu hidden overflow-hidden border-t border-black/5 bg-white md:hidden">
-      <ul class="flex flex-col gap-1 px-5 py-4 font-Inter-Tight">
-        <li><a class="block rounded-lg px-3 py-2.5 text-[#2C34F6] font-medium bg-[#F2F2F2]" href="index.html" aria-current="page">Home</a></li>
-        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="Features.html">Features</a></li>
-        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="contact.html">Contact</a></li>
-        <li><a class="block rounded-lg px-3 py-2.5 hover:bg-[#F2F2F2]" href="about.html">About</a></li>
-        <li class="mt-2 sm:hidden"><button type="button" class="w-full rounded-[33px] bg-[#110F16] px-6 py-3 font-Inter-Tight text-white openModalBtn cursor-pointer">Log In</button></li>
-      </ul>
-    </div>
-  </header>
-
-  <section class="flex items-center justify-center mt-10 sm:mt-14 md:mt-[79px] px-4">
-    <div class="w-full max-w-[895px] flex flex-col items-center gap-7 sm:gap-[40px]">
-      <h1 class="text-[34px] sm:text-[52px] md:text-[64px] lg:text-[80px] font-Fraunces text-center leading-[112%] lg:leading-[110%] tracking-[-1px] lg:tracking-[-2px] hero-text header">Embrace
-        the solid team,<br class="hidden sm:inline"> with Strivo solutions.</h1>
-      <p class="text-[#110F16] text-center text-[16px] md:text-[20px] leading-[170%] font-Inter-Tight -mt-2 sm:mt-[-20px] font-medium header-body max-w-[680px]">
-        All the generators on the Internet tend to repeat predefined chunks<br class="hidden md:inline"> as necessary generator on the Internet.
-      </p>
-
-      <form action="ckout-page.html" class="w-full max-w-[512px] border border-[#4F4F59] rounded-[28px] sm:rounded-[58px] flex flex-col sm:flex-row sm:h-[72px] p-2 sm:p-0 gap-2 sm:gap-0 justify-between items-stretch sm:items-center box">
-        <div class="flex items-center flex-1 min-w-0 sm:ml-[22px]">
-          <input
-            class="w-full min-w-0 border-none bg-transparent px-4 py-3 sm:p-0 focus:outline-none text-[16px] font-Inter-Tight"
-            type="email" id="hero-email" name="email" placeholder="Enter your email" aria-label="Enter your email" autocomplete="email">
-        </div>
-        <button type="submit"
-          class="shrink-0 w-full sm:w-[192px] h-[50px] sm:h-[57px] bg-[#2C34F6] text-[#FFF] text-[15px] sm:text-[16px] rounded-[50px] sm:rounded-[70px] sm:ml-2 sm:mr-[9px] font-Inter-Tight font-medium transition-colors hover:bg-[#1f28d8] cursor-pointer">Get
-          Started Now</button>
-      </form>
-
-      <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 -mt-2 sm:mt-[-20px] box2">
-        <div class="flex justify-center items-center w-auto py-0.5">
-          <div class="mr-2 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="19"
-              height="19" viewBox="0 0 19 19" fill="none" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M15.5364 5.2636C15.8879 5.61508 15.8879 6.18492 15.5364 6.5364L8.33641 13.7364C7.98494 14.0879 7.41509 14.0879 7.06362 13.7364L3.46362 10.1364C3.11214 9.78492 3.11214 9.21508 3.46362 8.8636C3.81509 8.51213 4.38494 8.51213 4.73641 8.8636L7.70001 11.8272L14.2636 5.2636C14.6151 4.91213 15.1849 4.91213 15.5364 5.2636Z"
-                fill="#FF8473" />
-            </svg></div>
-          <div class="text-[#110F16] text-[15px] sm:text-[16px] leading-[170%] opacity-[0.7] font-Inter-Tight">No Credit Card
-            Required
-          </div>
-        </div>
-
-        <div class="flex justify-center items-center w-auto py-0.5">
-          <div class="mr-2 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="19"
-              height="19" viewBox="0 0 19 19" fill="none" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M15.5364 5.2636C15.8879 5.61508 15.8879 6.18492 15.5364 6.5364L8.33641 13.7364C7.98494 14.0879 7.41509 14.0879 7.06362 13.7364L3.46362 10.1364C3.11214 9.78492 3.11214 9.21508 3.46362 8.8636C3.81509 8.51213 4.38494 8.51213 4.73641 8.8636L7.70001 11.8272L14.2636 5.2636C14.6151 4.91213 15.1849 4.91213 15.5364 5.2636Z"
-                fill="#FF8473" />
-            </svg></div>
-          <div class="text-[#110F16] text-[15px] sm:text-[16px] leading-[170%] opacity-[0.7] font-Inter-Tight">Cancel Anytime</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="dashboard flex items-center justify-center mt-10 sm:mt-12 md:mt-[92px] px-4">
-    <picture class="w-full max-w-[1413px] flex justify-center">
-      <source srcset="Dashboard-sm.webp 768w, Dashboard.webp 1413w" sizes="(max-width: 768px) 95vw, 1200px" type="image/webp">
-      <img src="Dashboard.png" alt="Strivo dashboard preview" class="w-full max-w-[1413px] h-auto" width="1413" height="989" fetchpriority="high" decoding="async">
-    </picture>
-  </div>
-
-  <section class="flex items-center justify-center mt-20 md:mt-[200px] lg:mt-[240px] px-4">
-    <div class="flex flex-col justify-center items-center w-full max-w-[559px] making">
-      <div class="text-[#FF8473] text-[18px] sm:text-[20px] font-Inter-Tight font-medium leading-[170%] tracking-[-0.6px]">
-        Making things better</div>
-      <h2 class="text-[#110F16] font-Fraunces leading-[120%] tracking-[-0.5px] text-[30px] sm:text-[40px] md:text-[52px] mt-[16px] text-center">
-        Unlocking Potential with Our Strivo Insights</h2>
-    </div>
-  </section>
-
-  <section>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 xl:gap-[56px] max-w-[1264px] mx-auto mt-10 sm:mt-[49px] px-4 justify-items-center">
-      <div class="w-full max-w-[384px]">
-        <picture>
-          <source srcset="Card.webp" type="image/webp">
-          <img src="Card.png" alt="Analytics insight card" class="w-full h-auto" width="384" height="344" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <div class="w-full max-w-[384px]">
-        <picture>
-          <source srcset="Card2.webp" type="image/webp">
-          <img src="Card2.png" alt="Collaboration card" class="w-full h-auto" width="384" height="344" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <div class="w-full max-w-[384px] sm:col-span-2 lg:col-span-1">
-        <picture>
-          <source srcset="Card3.webp" type="image/webp">
-          <img src="Card3.png" alt="Project tracking card" class="w-full h-auto" width="384" height="344" loading="lazy" decoding="async">
-        </picture>
-      </div>
-    </div>
-  </section>
-
-  <section class="flex items-center justify-center mt-20 md:mt-[200px] lg:mt-[240px] px-4">
-    <div class="flex flex-col justify-center items-center w-full max-w-[559px] making">
-      <div class="text-[#FF8473] text-[18px] sm:text-[20px] font-Inter-Tight font-medium leading-[170%] tracking-[-0.6px]">
-        Choose a plan</div>
-      <h2 class="text-[#110F16] font-Fraunces leading-[120%] tracking-[-0.5px] text-[30px] sm:text-[40px] md:text-[52px] mt-[16px] text-center">
-        Unbeatable prices, no contracts, simple &amp; easy</h2>
-    </div>
-  </section>
-
-  <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-5 xl:gap-6 max-w-[1296px] mx-auto items-stretch justify-items-center mt-12 md:mt-[70px] px-4">
-    <!-- card-1 -->
-    <div class="w-full max-w-[416px] lg:max-w-none lg:min-h-[610px] rounded-[16px] border border-black/5 flex flex-col items-center justify-between px-6 py-10 card-1">
-      <div class="w-full flex flex-col items-center">
-        <div class="text-[#110F16] font-Inter-Tight text-[18px] tracking-[-0.36px] leading-[170%] flex items-center">
-          Basic
-        </div>
-        <div class="text-[#110F16] text-[56px] sm:text-[72px] leading-[115%] tracking-[-2px] font-Fraunces">$39</div>
-        <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">per user / month</div>
-        <div class="bg-[#110F16] w-full max-w-[336px] h-[1px] opacity-[0.7] mt-8 sm:mt-[36px] line-1"></div>
-        <div class="w-full max-w-[336px] mt-8">
-          <div class="flex gap-[8px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Flexible Subscription Plans</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Customizable Feature Bundles</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Free Trial Period</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Transparent Pricing Structure</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="w-full max-w-[336px] flex flex-col items-center mt-10">
-        <a href="ckout-page.html"
-          class="flex w-full h-[57px] items-center gap-[10px] rounded-[70px] bg-[#110F16] text-[#FFF] justify-center font-Inter-Tight text-[16px] font-medium leading-[170%] price-button-1 transition-colors hover:bg-[#2C34F6]">Start
-          14 Days Free Trial</a>
-        <div class="text-[#110F16] font-Inter-Tight text-[14px] leading-[170%] opacity-[0.7] mt-[10px]">No credit card required</div>
-      </div>
-    </div>
-
-    <!-- card-2 -->
-    <div class="w-full max-w-[416px] lg:max-w-none lg:min-h-[610px] flex flex-col bg-[#2C34F6] items-center justify-between rounded-[16px] px-6 py-10 card-2">
-      <div class="w-full flex flex-col items-center">
-        <div class="text-[#FFF] font-Inter-Tight text-[18px] tracking-[-0.36px] leading-[170%] flex items-center">
-          Standard
-        </div>
-        <div class="text-[#FFF] text-[56px] sm:text-[72px] leading-[115%] tracking-[-2px] font-Fraunces">$99</div>
-        <div class="text-[#FBFBFB] font-Inter-Tight text-[16px] leading-[170%]">per user / month</div>
-        <div class="bg-[#FFF] w-full max-w-[336px] h-[1px] mt-8 sm:mt-[36px] line-2"></div>
-        <div class="w-full max-w-[336px] mt-8">
-          <div class="flex gap-[8px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#FBFBFB] text-[16px] font-Inter-Tight font-medium leading-[170%]">Flexible Subscription Plans</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#FBFBFB] text-[16px] font-Inter-Tight font-medium leading-[170%]">Customizable Feature Bundles</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#FBFBFB] text-[16px] font-Inter-Tight font-medium leading-[170%]">Free Trial Period</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#FBFBFB] text-[16px] font-Inter-Tight font-medium leading-[170%]">Transparent Pricing Structure</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="w-full max-w-[336px] flex flex-col items-center mt-10">
-        <a href="ckout-page.html"
-          class="flex w-full h-[57px] items-center gap-[10px] rounded-[70px] bg-[#FFF] text-[#110F16] justify-center font-Inter-Tight text-[16px] font-medium leading-[170%] price-button-2 transition-colors hover:bg-[#110F16] hover:text-[#FFF]">Start
-          14 Days Free Trial</a>
-        <div class="text-[#FFF] font-Inter-Tight text-[14px] leading-[170%] opacity-[0.7] mt-[10px]">No credit card required</div>
-      </div>
-    </div>
-
-    <!-- card-3 -->
-    <div class="w-full max-w-[416px] lg:max-w-none lg:min-h-[610px] rounded-[16px] border border-black/5 flex flex-col items-center justify-between px-6 py-10 card-3">
-      <div class="w-full flex flex-col items-center">
-        <div class="text-[#110F16] font-Inter-Tight text-[18px] tracking-[-0.36px] leading-[170%] flex items-center">
-          Pro
-        </div>
-        <div class="text-[#110F16] text-[56px] sm:text-[72px] leading-[115%] tracking-[-2px] font-Fraunces">$199</div>
-        <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">per user / month</div>
-        <div class="bg-[#110F16] w-full max-w-[336px] h-[1px] opacity-[0.7] mt-8 sm:mt-[36px] line-3"></div>
-        <div class="w-full max-w-[336px] mt-8">
-          <div class="flex gap-[8px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Flexible Subscription Plans</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Customizable Feature Bundles</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Free Trial Period</div>
-          </div>
-          <div class="flex gap-[8px] mt-[16px] items-center">
-            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none" class="shrink-0" aria-hidden="true">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M9 16.2C12.9765 16.2 16.2 12.9765 16.2 9.00005C16.2 5.0236 12.9765 1.80005 9 1.80005C5.02355 1.80005 1.8 5.0236 1.8 9.00005C1.8 12.9765 5.02355 16.2 9 16.2ZM12.3364 7.83644C12.6879 7.48497 12.6879 6.91512 12.3364 6.56365C11.9849 6.21218 11.4151 6.21218 11.0636 6.56365L8.1 9.52726L6.9364 8.36365C6.58493 8.01218 6.01508 8.01218 5.66361 8.36365C5.31214 8.71512 5.31214 9.28497 5.66361 9.63645L7.46361 11.4364C7.81508 11.7879 8.38493 11.7879 8.7364 11.4364L12.3364 7.83644Z"
-                fill="#FF8473" />
-            </svg>
-            <div class="text-[#4F4F59] text-[16px] font-Inter-Tight font-medium leading-[170%]">Transparent Pricing Structure</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="w-full max-w-[336px] flex flex-col items-center mt-10">
-        <a href="ckout-page.html"
-          class="flex w-full h-[57px] items-center gap-[10px] rounded-[70px] bg-[#110F16] text-[#FFF] justify-center font-Inter-Tight text-[16px] font-medium leading-[170%] price-button-3 transition-colors hover:bg-[#2C34F6]">Start
-          14 Days Free Trial</a>
-        <div class="text-[#110F16] font-Inter-Tight text-[14px] leading-[170%] opacity-[0.7] mt-[10px]">No credit card required</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- testimonial -->
-  <section class="px-4">
-    <div class="flex items-center justify-center">
-      <div class="flex flex-col justify-center items-center w-full max-w-[559px] mt-20 md:mt-[200px] lg:mt-[240px] making">
-        <div class="text-[#FF8473] text-[18px] sm:text-[20px] font-Inter-Tight font-medium leading-[170%] tracking-[-0.6px] text-center">
-          Over 5,000+ happy customers
-        </div>
-        <h2 class="text-[#110F16] font-Fraunces leading-[120%] tracking-[-0.5px] text-[30px] sm:text-[40px] md:text-[52px] mt-[16px] text-center">
-          People are showing love all over the social media
-        </h2>
-      </div>
-    </div>
-  </section>
-
-  <!-- testimonial_row_1 -->
-  <div class="testimonial-carousel-container w-[92%] max-w-[1440px] mx-auto overflow-hidden mt-10 md:mt-14" data-marquee data-marquee-speed="70">
-    <div class="testimonial-carousel-track flex items-stretch gap-5 sm:gap-6">
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Get More Done in Less Time</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">I was skeptical at first, but Strivo has exceeded all of my expectations. I'm now able to automate repetitive tasks and focus on the things that matter most.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Francis Mullins</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@francismullins</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Built for Growing Teams</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Onboarding took less than ten minutes and our team immediately had visibility across every project milestone and client deliverable.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Kevin Martin</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@kevmartin</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Seamless Daily Workflow</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Switching our billing and reporting blocks into Strivo cut our weekly admin work in half without changing how we work.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Elena Rostova</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@elenarostova</div>
-        </div>
-      </div>
-
-      <!-- duplicate half for seamless loop -->
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Get More Done in Less Time</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">I was skeptical at first, but Strivo has exceeded all of my expectations. I'm now able to automate repetitive tasks and focus on the things that matter most.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Francis Mullins</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@francismullins</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Built for Growing Teams</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Onboarding took less than ten minutes and our team immediately had visibility across every project milestone and client deliverable.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Kevin Martin</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@kevmartin</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Seamless Daily Workflow</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Switching our billing and reporting blocks into Strivo cut our weekly admin work in half without changing how we work.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Elena Rostova</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@elenarostova</div>
-        </div>
-      </div>
+      <button class="icon-btn nav__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu"><svg aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></button>
     </div>
   </div>
-
-  <!-- testimonial_row_2 -->
-  <div class="testimonial-carousel-container-2 w-[92%] max-w-[1440px] mx-auto overflow-hidden mt-5 md:mt-6" data-marquee data-marquee-reverse data-marquee-speed="70">
-    <div class="testimonial-carousel-track-2 flex items-stretch gap-5 sm:gap-6">
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Zero Friction Setup</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Every integration worked out of the box. Our finance and product squads now share a single live dashboard with zero manual exports.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Daniel Brooks</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@dbrooks</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Fast, Reliable Insights</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Real-time metrics helped us spot churn risks weeks earlier and keep our quarterly retention targets consistently on track.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Maya Lin</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@mayalin</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Support That Actually Cares</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Whenever we had a question during rollout, Strivo responded in minutes with clear guidance tailored to our stack.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Liam O'Connor</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@liamoconnor</div>
-        </div>
-      </div>
-
-      <!-- duplicate half for seamless loop -->
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Zero Friction Setup</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Every integration worked out of the box. Our finance and product squads now share a single live dashboard with zero manual exports.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Daniel Brooks</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@dbrooks</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Fast, Reliable Insights</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Real-time metrics helped us spot churn risks weeks earlier and keep our quarterly retention targets consistently on track.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Maya Lin</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@mayalin</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Support That Actually Cares</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Whenever we had a question during rollout, Strivo responded in minutes with clear guidance tailored to our stack.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Liam O'Connor</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@liamoconnor</div>
-        </div>
-      </div>
-    </div>
+</header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <ul class="drawer__links">
+    <li><a href="index.html" aria-current="page">Home <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
+    <li><a href="Features.html">Features <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
+    <li><a href="about.html">About <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
+    <li><a href="contact.html">Contact <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a></li>
+    <li><button class="openModalBtn" type="button">Log in <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></button></li>
+  </ul>
+  <div class="drawer__foot">
+    <a class="btn btn--light btn--full" href="ckout-page.html">Start 14-day trial</a>
+    <span class="label-lg drawer__meta">hello@strivo.app</span>
   </div>
-
-  <!-- testimonial_row_3 -->
-  <div class="testimonial-carousel-container w-[92%] max-w-[1440px] mx-auto overflow-hidden mt-5 md:mt-6" data-marquee data-marquee-speed="70">
-    <div class="testimonial-carousel-track flex items-stretch gap-5 sm:gap-6">
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Clean Design &amp; Speed</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Our clients immediately noticed how crisp and responsive the portal feels across both desktop monitors and phones.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Chloe Patel</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@chloepatel</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Clarity at Every Step</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Having automated alerts alongside transparent pricing bundles made scaling from five to fifty seats completely painless.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Noah Bennett</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@noahbennett</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card">
-        <svg width="106" height="18" aria-label="5 out of 5 stars" role="img"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Best Tool in Our Stack</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Strivo replaced three disconnected spreadsheets with one unified space our remote team actually enjoys opening every day.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Sofia Alvarez</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@sofiaalvarez</div>
-        </div>
-      </div>
-
-      <!-- duplicate half for seamless loop -->
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Clean Design &amp; Speed</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Our clients immediately noticed how crisp and responsive the portal feels across both desktop monitors and phones.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Chloe Patel</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@chloepatel</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Clarity at Every Step</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Having automated alerts alongside transparent pricing bundles made scaling from five to fifty seats completely painless.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Noah Bennett</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@noahbennett</div>
-        </div>
-      </div>
-
-      <div class="w-[280px] sm:w-[350px] md:w-[416px] min-h-[250px] md:min-h-[276px] rounded-xl bg-[#FBFBFB] flex flex-col items-start gap-4 sm:gap-5 p-5 sm:p-6 card" aria-hidden="true">
-        <svg width="106" height="18"><use href="#five-stars"></use></svg>
-        <div class="text-[#171A1F] font-Inter-Tight text-[16px] font-semibold leading-[24px] tracking-[-0.2px]">Best Tool in Our Stack</div>
-        <div class="text-[#171A1F] font-Inter-Tight text-[15px] sm:text-[16px] leading-[24px] tracking-[-0.2px]">Strivo replaced three disconnected spreadsheets with one unified space our remote team actually enjoys opening every day.</div>
-        <div class="mt-auto flex flex-col gap-0.5">
-          <div class="text-[#171A1F] text-[16px] font-Inter-Tight font-semibold leading-[24px] tracking-[-0.2px]">Sofia Alvarez</div>
-          <div class="text-[#495460] text-[14px] font-Inter-Tight tracking-[-0.2px] leading-[22px]">@sofiaalvarez</div>
-        </div>
-      </div>
+</div>
+<main id="main">
+<section class="hero-type" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero-type__head">
+      <span class="eyebrow label-lg muted reveal">00 — Operations platform</span>
+      <h1 class="h2" id="hero-title" data-reveal="text">Quiet software for teams that ship on schedule.</h1>
     </div>
-  </div>
-
-  <!-- CTA -->
-  <div class="cta-banner mt-20 md:mt-[140px] flex items-center justify-center w-full bg-no-repeat bg-cover bg-center min-h-[360px] sm:min-h-[420px] px-4 py-16">
-    <div class="flex items-center flex-col justify-center gap-[16px]">
-      <h2 class="text-[#FFF] text-center text-[34px] sm:text-[52px] lg:text-[80px] leading-[110%] tracking-[-1.5px] lg:tracking-[-2px] font-Fraunces max-w-[712px]">Try Strivo for 14 days</h2>
-      <p class="text-[#FFF] font-Inter-Tight leading-[170%] text-[16px] sm:text-[18px] text-center max-w-[578px] opacity-[0.9] font-light">
-        Many desktop publishing packages and web page editors now use as their default model text, and a search for will uncover
-      </p>
-      <a href="ckout-page.html"
-        class="bg-[#2C34F6] rounded-[70px] text-[16px] font-Inter-Tight font-medium leading-[170%] text-[#FFF] w-[192px] h-[57px] flex items-center justify-center mt-[16px] transition-colors hover:bg-[#1f28d8]">Get
-        Started Now</a>
-    </div>
-  </div>
-
-  <!-- Footer -->
-  <footer class="w-full max-w-[1440px] mx-auto flex items-center justify-center mt-16 md:mt-[100px] px-5 sm:px-6" data-reveal>
-    <div class="w-full max-w-[1286px] grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap lg:justify-between gap-8 sm:gap-10 lg:gap-12 xl:gap-[100px] items-start py-10">
-      <div class="col-span-2 sm:col-span-3 lg:w-[290px] flex flex-col gap-6 lg:gap-[36px]">
-        <div>
-          <picture>
-            <source srcset="Original%20Logo.webp" type="image/webp">
-            <img src="Original Logo.png" alt="Strivo" class="h-[30px] w-auto" width="129" height="30" loading="lazy" decoding="async">
-          </picture>
-        </div>
-        <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">Strivo gives you the blocks needed to create a truly professional website for your SaaS.</div>
-      </div>
-
-      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Solutions">
-        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Solutions</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
-        </ul>
-      </nav>
-
-      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Company">
-        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Company</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">About</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Career</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
-
-      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Resource">
-        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Resource</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Customers</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Strategic Finance</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Ebooks &amp; Guides</a></li>
-        </ul>
-      </nav>
-
-      <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Features">
-        <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Features</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
-          <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
-        </ul>
-      </nav>
-    </div>
-  </footer>
-
-  <!-- log in modal -->
-  <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 backdrop-blur-xl hidden"
-    role="dialog" aria-modal="true" aria-label="Log in to Strivo">
-    <div id="loginModal"
-      class="modal relative w-full max-w-[581px] max-h-[90dvh] overflow-y-auto rounded-[13px] border border-[#B3B3B3] bg-[#FFF] flex flex-col items-center justify-center px-5 sm:px-8 py-8 sm:py-12 min-h-0 sm:min-h-[520px]">
-      <div class="modal-content flex flex-col items-center justify-center w-full">
-        <button type="button" aria-label="Close login dialog"
-          class="closeModalBtn absolute right-4 sm:right-5 top-3 sm:top-4 text-[32px] leading-none text-[#4F4F59] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
-        <div class="flex items-center justify-center">
-          <picture>
-            <source srcset="strivo%20Logo.webp" type="image/webp">
-            <img src="strivo Logo.png" alt="Strivo" class="h-[29px] w-auto" width="124" height="29" decoding="async">
-          </picture>
-        </div>
-
-        <div class="flex flex-col items-center justify-center mt-6 sm:mt-10">
-          <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#000]">Welcome Back</h2>
-          <p class="text-center font-Inter-Tight text-[16px] sm:text-h1 leading-[140%] tracking-h1 text-[#4D4D4D]">Please log in to continue</p>
-        </div>
-
-        <form class="flex flex-col items-center justify-center w-full">
-          <div class="input-group w-full flex justify-center">
-            <input type="email" placeholder="Email" aria-label="Email" autocomplete="email"
-              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-6 sm:mt-10 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+    <div class="hero-type__bar">
+      <p class="body-lg hero-type__lead reveal">Strivo gives you the blocks to run billing, scheduling, and reporting from one workspace, so your team spends less time switching tabs and more time on the work.</p>
+      <div class="hero-type__action reveal" style="--d: .15s">
+        <form class="trial-inline" action="ckout-page.html" method="get" data-validate data-trial novalidate>
+          <div class="field" style="flex: 1">
+            <label class="sr-only" for="hero-email">Work email</label>
+            <input class="field__input" id="hero-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="hero-email-err">
+            <span class="field__error" id="hero-email-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">That email looks incomplete. Check the part after the @.</span></span>
           </div>
-          <div class="input-group w-full flex justify-center">
-            <input type="password" placeholder="Password" aria-label="Password" autocomplete="current-password"
-              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-4 sm:mt-7 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
-          </div>
-          <div class="w-full flex justify-center">
-            <button type="submit"
-              class="w-full max-w-[230px] h-[51px] flex justify-center items-center bg-[#3189FE] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-7 sm:mt-[33px] transition-colors hover:bg-[#2C34F6] cursor-pointer">Log in</button>
-          </div>
+          <button class="btn btn--primary" type="submit">Start 14-day trial</button>
         </form>
+        <div class="trial-notes label-lg"><span>No credit card required</span><span>Cancel anytime</span></div>
+      </div>
+    </div>
+    <div class="platform-frame reveal">
+      <figure class="platform-frame__illo" data-reveal="iso">
+        <svg class="iso" xmlns="http://www.w3.org/2000/svg" viewBox="-356.7 -92 713.4 492" role="img" aria-labelledby="iso-platform-title">
+<title id="iso-platform-title">Four Strivo operational modules on an isometric grid, automation active</title>
+<style>.iso-grid line { stroke: #D4D4D4; stroke-width: .75; }
+.iso-face { stroke: #A3A3A3; stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.iso-top { fill: #FFFFFF; } .iso-left { fill: #F5F5F5; } .iso-right { fill: #E5E5E5; }
+.is-active .iso-face { stroke: #151515; } .is-active .iso-top { fill: #F5F5F5; }
+.iso-vertex { fill: #151515; }
+.iso-label { font: 400 11px "Geist Mono", ui-monospace, SFMono-Regular, monospace; letter-spacing: 1.6px; fill: #404040; }
+.iso-led { fill: #D4D4D4; } .is-active .iso-led { fill: #737373; }
+.iso-path { fill: none; stroke: #737373; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.iso-path.is-dashed { stroke-dasharray: 3 4; }
+.iso-signal { fill: #FF4D2E; }
+.iso-ring { fill: none; stroke: #FF4D2E; stroke-opacity: .5; stroke-width: 1; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+.iso-pulse { fill: none; stroke: #FF4D2E; stroke-width: 1; vector-effect: non-scaling-stroke; transform-box: fill-box; transform-origin: center; opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .iso-pulse { animation: isoPulse 2.4s cubic-bezier(.16, 1, .3, 1) infinite; }
+}
+@keyframes isoPulse { 0% { opacity: .6; transform: scale(.5); } 100% { opacity: 0; transform: scale(1.6); } }</style>
+<defs>
+<radialGradient id="iso-platform-fade" cx="50%" cy="50%" r="55%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".65" stop-color="#FFFFFF" stop-opacity=".9"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<mask id="iso-platform-mask"><rect x="-356.7" y="-92" width="713.4" height="492" fill="url(#iso-platform-fade)"/></mask>
+</defs>
+<g class="iso-grid" mask="url(#iso-platform-mask)"><line x1="-13.86" y1="-1392" x2="-2715.86" y2="168"/><line x1="13.86" y1="-1392" x2="2715.86" y2="168"/><line x1="20.78" y1="-1372" x2="-2681.21" y2="188"/><line x1="-20.78" y1="-1372" x2="2681.21" y2="188"/><line x1="55.43" y1="-1352" x2="-2646.57" y2="208"/><line x1="-55.43" y1="-1352" x2="2646.57" y2="208"/><line x1="90.07" y1="-1332" x2="-2611.93" y2="228"/><line x1="-90.07" y1="-1332" x2="2611.93" y2="228"/><line x1="124.71" y1="-1312" x2="-2577.29" y2="248"/><line x1="-124.71" y1="-1312" x2="2577.29" y2="248"/><line x1="159.35" y1="-1292" x2="-2542.65" y2="268"/><line x1="-159.35" y1="-1292" x2="2542.65" y2="268"/><line x1="193.99" y1="-1272" x2="-2508.01" y2="288"/><line x1="-193.99" y1="-1272" x2="2508.01" y2="288"/><line x1="228.63" y1="-1252" x2="-2473.37" y2="308"/><line x1="-228.63" y1="-1252" x2="2473.37" y2="308"/><line x1="263.27" y1="-1232" x2="-2438.73" y2="328"/><line x1="-263.27" y1="-1232" x2="2438.73" y2="328"/><line x1="297.91" y1="-1212" x2="-2404.09" y2="348"/><line x1="-297.91" y1="-1212" x2="2404.09" y2="348"/><line x1="332.55" y1="-1192" x2="-2369.45" y2="368"/><line x1="-332.55" y1="-1192" x2="2369.45" y2="368"/><line x1="367.19" y1="-1172" x2="-2334.8" y2="388"/><line x1="-367.19" y1="-1172" x2="2334.8" y2="388"/><line x1="401.84" y1="-1152" x2="-2300.16" y2="408"/><line x1="-401.84" y1="-1152" x2="2300.16" y2="408"/><line x1="436.48" y1="-1132" x2="-2265.52" y2="428"/><line x1="-436.48" y1="-1132" x2="2265.52" y2="428"/><line x1="471.12" y1="-1112" x2="-2230.88" y2="448"/><line x1="-471.12" y1="-1112" x2="2230.88" y2="448"/><line x1="505.76" y1="-1092" x2="-2196.24" y2="468"/><line x1="-505.76" y1="-1092" x2="2196.24" y2="468"/><line x1="540.4" y1="-1072" x2="-2161.6" y2="488"/><line x1="-540.4" y1="-1072" x2="2161.6" y2="488"/><line x1="575.04" y1="-1052" x2="-2126.96" y2="508"/><line x1="-575.04" y1="-1052" x2="2126.96" y2="508"/><line x1="609.68" y1="-1032" x2="-2092.32" y2="528"/><line x1="-609.68" y1="-1032" x2="2092.32" y2="528"/><line x1="644.32" y1="-1012" x2="-2057.68" y2="548"/><line x1="-644.32" y1="-1012" x2="2057.68" y2="548"/><line x1="678.96" y1="-992" x2="-2023.04" y2="568"/><line x1="-678.96" y1="-992" x2="2023.04" y2="568"/><line x1="713.6" y1="-972" x2="-1988.39" y2="588"/><line x1="-713.6" y1="-972" x2="1988.39" y2="588"/><line x1="748.25" y1="-952" x2="-1953.75" y2="608"/><line x1="-748.25" y1="-952" x2="1953.75" y2="608"/><line x1="782.89" y1="-932" x2="-1919.11" y2="628"/><line x1="-782.89" y1="-932" x2="1919.11" y2="628"/><line x1="817.53" y1="-912" x2="-1884.47" y2="648"/><line x1="-817.53" y1="-912" x2="1884.47" y2="648"/><line x1="852.17" y1="-892" x2="-1849.83" y2="668"/><line x1="-852.17" y1="-892" x2="1849.83" y2="668"/><line x1="886.81" y1="-872" x2="-1815.19" y2="688"/><line x1="-886.81" y1="-872" x2="1815.19" y2="688"/><line x1="921.45" y1="-852" x2="-1780.55" y2="708"/><line x1="-921.45" y1="-852" x2="1780.55" y2="708"/><line x1="956.09" y1="-832" x2="-1745.91" y2="728"/><line x1="-956.09" y1="-832" x2="1745.91" y2="728"/><line x1="990.73" y1="-812" x2="-1711.27" y2="748"/><line x1="-990.73" y1="-812" x2="1711.27" y2="748"/><line x1="1025.37" y1="-792" x2="-1676.63" y2="768"/><line x1="-1025.37" y1="-792" x2="1676.63" y2="768"/><line x1="1060.02" y1="-772" x2="-1641.98" y2="788"/><line x1="-1060.02" y1="-772" x2="1641.98" y2="788"/><line x1="1094.66" y1="-752" x2="-1607.34" y2="808"/><line x1="-1094.66" y1="-752" x2="1607.34" y2="808"/><line x1="1129.3" y1="-732" x2="-1572.7" y2="828"/><line x1="-1129.3" y1="-732" x2="1572.7" y2="828"/><line x1="1163.94" y1="-712" x2="-1538.06" y2="848"/><line x1="-1163.94" y1="-712" x2="1538.06" y2="848"/><line x1="1198.58" y1="-692" x2="-1503.42" y2="868"/><line x1="-1198.58" y1="-692" x2="1503.42" y2="868"/><line x1="1233.22" y1="-672" x2="-1468.78" y2="888"/><line x1="-1233.22" y1="-672" x2="1468.78" y2="888"/><line x1="1267.86" y1="-652" x2="-1434.14" y2="908"/><line x1="-1267.86" y1="-652" x2="1434.14" y2="908"/><line x1="1302.5" y1="-632" x2="-1399.5" y2="928"/><line x1="-1302.5" y1="-632" x2="1399.5" y2="928"/><line x1="1337.14" y1="-612" x2="-1364.86" y2="948"/><line x1="-1337.14" y1="-612" x2="1364.86" y2="948"/><line x1="1371.78" y1="-592" x2="-1330.22" y2="968"/><line x1="-1371.78" y1="-592" x2="1330.22" y2="968"/><line x1="1406.43" y1="-572" x2="-1295.57" y2="988"/><line x1="-1406.43" y1="-572" x2="1295.57" y2="988"/><line x1="1441.07" y1="-552" x2="-1260.93" y2="1008"/><line x1="-1441.07" y1="-552" x2="1260.93" y2="1008"/><line x1="1475.71" y1="-532" x2="-1226.29" y2="1028"/><line x1="-1475.71" y1="-532" x2="1226.29" y2="1028"/><line x1="1510.35" y1="-512" x2="-1191.65" y2="1048"/><line x1="-1510.35" y1="-512" x2="1191.65" y2="1048"/><line x1="1544.99" y1="-492" x2="-1157.01" y2="1068"/><line x1="-1544.99" y1="-492" x2="1157.01" y2="1068"/><line x1="1579.63" y1="-472" x2="-1122.37" y2="1088"/><line x1="-1579.63" y1="-472" x2="1122.37" y2="1088"/><line x1="1614.27" y1="-452" x2="-1087.73" y2="1108"/><line x1="-1614.27" y1="-452" x2="1087.73" y2="1108"/><line x1="1648.91" y1="-432" x2="-1053.09" y2="1128"/><line x1="-1648.91" y1="-432" x2="1053.09" y2="1128"/><line x1="1683.55" y1="-412" x2="-1018.45" y2="1148"/><line x1="-1683.55" y1="-412" x2="1018.45" y2="1148"/><line x1="1718.19" y1="-392" x2="-983.8" y2="1168"/><line x1="-1718.19" y1="-392" x2="983.8" y2="1168"/><line x1="1752.84" y1="-372" x2="-949.16" y2="1188"/><line x1="-1752.84" y1="-372" x2="949.16" y2="1188"/><line x1="1787.48" y1="-352" x2="-914.52" y2="1208"/><line x1="-1787.48" y1="-352" x2="914.52" y2="1208"/><line x1="1822.12" y1="-332" x2="-879.88" y2="1228"/><line x1="-1822.12" y1="-332" x2="879.88" y2="1228"/><line x1="1856.76" y1="-312" x2="-845.24" y2="1248"/><line x1="-1856.76" y1="-312" x2="845.24" y2="1248"/><line x1="1891.4" y1="-292" x2="-810.6" y2="1268"/><line x1="-1891.4" y1="-292" x2="810.6" y2="1268"/><line x1="1926.04" y1="-272" x2="-775.96" y2="1288"/><line x1="-1926.04" y1="-272" x2="775.96" y2="1288"/><line x1="1960.68" y1="-252" x2="-741.32" y2="1308"/><line x1="-1960.68" y1="-252" x2="741.32" y2="1308"/><line x1="1995.32" y1="-232" x2="-706.68" y2="1328"/><line x1="-1995.32" y1="-232" x2="706.68" y2="1328"/><line x1="2029.96" y1="-212" x2="-672.04" y2="1348"/><line x1="-2029.96" y1="-212" x2="672.04" y2="1348"/><line x1="2064.6" y1="-192" x2="-637.39" y2="1368"/><line x1="-2064.6" y1="-192" x2="637.39" y2="1368"/><line x1="2099.25" y1="-172" x2="-602.75" y2="1388"/><line x1="-2099.25" y1="-172" x2="602.75" y2="1388"/><line x1="2133.89" y1="-152" x2="-568.11" y2="1408"/><line x1="-2133.89" y1="-152" x2="568.11" y2="1408"/><line x1="2168.53" y1="-132" x2="-533.47" y2="1428"/><line x1="-2168.53" y1="-132" x2="533.47" y2="1428"/><line x1="2203.17" y1="-112" x2="-498.83" y2="1448"/><line x1="-2203.17" y1="-112" x2="498.83" y2="1448"/><line x1="2237.81" y1="-92" x2="-464.19" y2="1468"/><line x1="-2237.81" y1="-92" x2="464.19" y2="1468"/><line x1="2272.45" y1="-72" x2="-429.55" y2="1488"/><line x1="-2272.45" y1="-72" x2="429.55" y2="1488"/><line x1="2307.09" y1="-52" x2="-394.91" y2="1508"/><line x1="-2307.09" y1="-52" x2="394.91" y2="1508"/><line x1="2341.73" y1="-32" x2="-360.27" y2="1528"/><line x1="-2341.73" y1="-32" x2="360.27" y2="1528"/><line x1="2376.37" y1="-12" x2="-325.63" y2="1548"/><line x1="-2376.37" y1="-12" x2="325.63" y2="1548"/><line x1="2411.01" y1="8" x2="-290.98" y2="1568"/><line x1="-2411.01" y1="8" x2="290.98" y2="1568"/><line x1="2445.66" y1="28" x2="-256.34" y2="1588"/><line x1="-2445.66" y1="28" x2="256.34" y2="1588"/><line x1="2480.3" y1="48" x2="-221.7" y2="1608"/><line x1="-2480.3" y1="48" x2="221.7" y2="1608"/><line x1="2514.94" y1="68" x2="-187.06" y2="1628"/><line x1="-2514.94" y1="68" x2="187.06" y2="1628"/><line x1="2549.58" y1="88" x2="-152.42" y2="1648"/><line x1="-2549.58" y1="88" x2="152.42" y2="1648"/><line x1="2584.22" y1="108" x2="-117.78" y2="1668"/><line x1="-2584.22" y1="108" x2="117.78" y2="1668"/><line x1="2618.86" y1="128" x2="-83.14" y2="1688"/><line x1="-2618.86" y1="128" x2="83.14" y2="1688"/><line x1="2653.5" y1="148" x2="-48.5" y2="1708"/><line x1="-2653.5" y1="148" x2="48.5" y2="1708"/><line x1="2688.14" y1="168" x2="-13.86" y2="1728"/><line x1="-2688.14" y1="168" x2="13.86" y2="1728"/></g>
+<polyline class="iso-path is-dashed" points="69.28,120 96.99,136"/>
+<polyline class="iso-path is-dashed" points="-69.28,120 -96.99,136"/>
+<polyline class="iso-path is-dashed" points="96.99,216 69.28,232"/>
+<polyline class="iso-path is-dashed" points="-96.99,216 -69.28,232"/>
+<g class="iso-block" style="--d: 0ms">
+<polygon class="iso-face iso-left" points="-138.56,36 0,116 0,160 -138.56,80"/>
+<polygon class="iso-face iso-right" points="138.56,36 0,116 0,160 138.56,80"/>
+<polygon class="iso-face iso-top" points="0,-44 138.56,36 0,116 -138.56,36"/>
+<circle class="iso-vertex" cx="0" cy="-32" r="2"/>
+<circle class="iso-vertex" cx="117.78" cy="36" r="2"/>
+<circle class="iso-vertex" cx="0" cy="104" r="2"/>
+<circle class="iso-vertex" cx="-117.78" cy="36" r="2"/>
+<g transform="matrix(0.87 0.5 0 1 -138.56 36)">
+<text class="iso-label" x="14" y="18">01 · LIVE LEDGER</text>
+<circle class="iso-led" cx="17" cy="29" r="2.4"/>
+<circle class="iso-led" cx="26" cy="29" r="2.4"/>
+<circle class="iso-led" cx="35" cy="29" r="2.4"/>
+<circle class="iso-led" cx="44" cy="29" r="2.4"/>
+<circle class="iso-led" cx="53" cy="29" r="2.4"/>
+</g>
+</g>
+<g class="iso-block is-active" style="--d: 120ms">
+<polygon class="iso-face iso-left" points="27.71,126 166.28,206 166.28,256 27.71,176"/>
+<polygon class="iso-face iso-right" points="304.84,126 166.28,206 166.28,256 304.84,176"/>
+<polygon class="iso-face iso-top" points="166.28,46 304.84,126 166.28,206 27.71,126"/>
+<circle class="iso-vertex" cx="166.28" cy="58" r="2"/>
+<circle class="iso-vertex" cx="284.06" cy="126" r="2"/>
+<circle class="iso-vertex" cx="166.28" cy="194" r="2"/>
+<circle class="iso-vertex" cx="48.5" cy="126" r="2"/>
+<g transform="matrix(0.87 0.5 0 1 27.71 126)">
+<text class="iso-label" x="14" y="18">02 · AUTOMATION</text>
+<circle class="iso-led" cx="17" cy="29" r="2.4"/>
+<circle class="iso-led" cx="26" cy="29" r="2.4"/>
+<circle class="iso-led" cx="35" cy="29" r="2.4"/>
+<circle class="iso-led" cx="44" cy="29" r="2.4"/>
+<circle class="iso-led" cx="53" cy="29" r="2.4"/>
+</g>
+<ellipse class="iso-ring" cx="166.28" cy="126" rx="35.27" ry="20.36"/>
+<ellipse class="iso-pulse" cx="166.28" cy="126" rx="35.27" ry="20.36"/>
+<ellipse class="iso-signal" cx="166.28" cy="126" rx="5.6" ry="3.4"/>
+</g>
+<g class="iso-block" style="--d: 240ms">
+<polygon class="iso-face iso-left" points="-304.84,132 -166.28,212 -166.28,256 -304.84,176"/>
+<polygon class="iso-face iso-right" points="-27.71,132 -166.28,212 -166.28,256 -27.71,176"/>
+<polygon class="iso-face iso-top" points="-166.28,52 -27.71,132 -166.28,212 -304.84,132"/>
+<circle class="iso-vertex" cx="-166.28" cy="64" r="2"/>
+<circle class="iso-vertex" cx="-48.5" cy="132" r="2"/>
+<circle class="iso-vertex" cx="-166.28" cy="200" r="2"/>
+<circle class="iso-vertex" cx="-284.06" cy="132" r="2"/>
+<g transform="matrix(0.87 0.5 0 1 -304.84 132)">
+<text class="iso-label" x="14" y="18">03 · FORECASTING</text>
+<circle class="iso-led" cx="17" cy="29" r="2.4"/>
+<circle class="iso-led" cx="26" cy="29" r="2.4"/>
+<circle class="iso-led" cx="35" cy="29" r="2.4"/>
+<circle class="iso-led" cx="44" cy="29" r="2.4"/>
+<circle class="iso-led" cx="53" cy="29" r="2.4"/>
+</g>
+</g>
+<g class="iso-block" style="--d: 360ms">
+<polygon class="iso-face iso-left" points="-138.56,228 0,308 0,352 -138.56,272"/>
+<polygon class="iso-face iso-right" points="138.56,228 0,308 0,352 138.56,272"/>
+<polygon class="iso-face iso-top" points="0,148 138.56,228 0,308 -138.56,228"/>
+<circle class="iso-vertex" cx="0" cy="160" r="2"/>
+<circle class="iso-vertex" cx="117.78" cy="228" r="2"/>
+<circle class="iso-vertex" cx="0" cy="296" r="2"/>
+<circle class="iso-vertex" cx="-117.78" cy="228" r="2"/>
+<g transform="matrix(0.87 0.5 0 1 -138.56 228)">
+<text class="iso-label" x="14" y="18">04 · AUDIT LOG</text>
+<circle class="iso-led" cx="17" cy="29" r="2.4"/>
+<circle class="iso-led" cx="26" cy="29" r="2.4"/>
+<circle class="iso-led" cx="35" cy="29" r="2.4"/>
+<circle class="iso-led" cx="44" cy="29" r="2.4"/>
+<circle class="iso-led" cx="53" cy="29" r="2.4"/>
+</g>
+</g>
+</svg>
+      </figure>
+      <div class="platform-frame__meta">
+        <div>
+          <span class="eyebrow label-lg muted">Inside the workspace</span>
+          <h2 class="h4" style="margin-top: 10px">Four modules, one active at a time.</h2>
+        </div>
+        <ol class="module-list body-md">
+          <li><span class="label-lg muted">01</span><span>Live ledger</span><span class="label-lg muted">Billing</span></li>
+          <li><span class="label-lg muted">02</span><span>Automation</span><span class="label-lg muted">Rules</span></li>
+          <li><span class="label-lg muted">03</span><span>Forecasting</span><span class="label-lg muted">Reports</span></li>
+          <li><span class="label-lg muted">04</span><span>Audit log</span><span class="label-lg muted">History</span></li>
+        </ol>
+        <a class="btn btn--tertiary" href="Features.html">See the platform <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
       </div>
     </div>
   </div>
+</section>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
-  <script defer src="script.js"></script>
+<section class="stats" aria-label="Strivo in numbers">
+  <div class="container">
+    <div class="stats__grid" data-stagger="80">
+      <div class="stat reveal"><span class="h1 stat__value" data-count>5K+</span><span class="body-lg muted">Happy customers</span></div>
+      <div class="stat reveal"><span class="h1 stat__value" data-count>300+</span><span class="body-lg muted">Connected apps</span></div>
+      <div class="stat reveal"><span class="h1 stat__value" data-count>14d</span><span class="body-lg muted">Free trial</span></div>
+      <div class="stat reveal"><span class="h1 stat__value" data-count>3</span><span class="body-lg muted">Plans, no contracts</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="statement" aria-label="Our belief">
+  <div class="container">
+    <p class="h0 statement__text" data-words>Most software adds another tab to babysit. Strivo brings the work into one calm place, so your team can stay in it.</p>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="cap-title">
+  <div class="container">
+    <div class="intro">
+      <div>
+        <span class="eyebrow label-lg intro__eyebrow">01 — Capabilities</span>
+        <h2 class="h3" id="cap-title" data-reveal="text">Unlocking potential with Strivo insights.</h2>
+      </div>
+      <div class="intro__aside">
+        <p class="body-md muted">Three blocks cover most of what a growing team needs each week. Add more as you grow.</p>
+        <a class="btn btn--secondary btn--sm" href="Features.html">Explore all features <svg aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg></a>
+      </div>
+    </div>
+    <div class="index" data-stagger="80">
+      <a class="index__row reveal" href="Features.html">
+        <span class="index__num">01</span>
+        <span class="h4">Live data</span>
+        <span class="body-md muted index__desc">Stream sales and balances as they happen, with totals that update on their own.</span>
+        <svg class="index__arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+      </a>
+      <a class="index__row reveal" href="Features.html">
+        <span class="index__num">02</span>
+        <span class="h4">AI automation</span>
+        <span class="body-md muted index__desc">Route repeat tasks by rule, and review every automated step in the audit log.</span>
+        <svg class="index__arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+      </a>
+      <a class="index__row reveal" href="Features.html">
+        <span class="index__num">03</span>
+        <span class="h4">Market analysis</span>
+        <span class="body-md muted index__desc">Research customers and compare products in one view, then share the result.</span>
+        <svg class="index__arrow" aria-hidden="true" focusable="false"><use href="#i-arrow"></use></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing" aria-labelledby="pricing-title">
+  <div class="container">
+    <div class="intro">
+      <div>
+        <span class="eyebrow label-lg intro__eyebrow">02 — Pricing</span>
+        <h2 class="h3" id="pricing-title" data-reveal="text">Unbeatable prices, no contracts, simple and easy.</h2>
+      </div>
+      <div class="intro__aside">
+        <p class="body-md muted">Every plan starts with a 14-day free trial. Pick one now and change it whenever you like.</p>
+      </div>
+    </div>
+    <div class="pricing">
+      <article class="plan reveal">
+        <div class="plan__top">
+          <div class="plan__head"><h3 class="label-lg">Basic</h3></div>
+          <div class="plan__price"><span class="h1 tabular">$39</span><span class="body-sm muted">per user / month</span></div>
+          <ul class="plan__list body-md">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Flexible subscription plans</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Customizable feature bundles</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>14-day free trial period</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Transparent pricing structure</span></li>
+          </ul>
+        </div>
+        <div class="plan__foot">
+          <a class="btn btn--secondary btn--full" href="ckout-page.html?plan=basic">Start Basic trial</a>
+          <span class="label-lg muted">No credit card required</span>
+        </div>
+      </article>
+      <article class="plan plan--featured reveal">
+        <div class="plan__top">
+          <div class="plan__head"><h3 class="label-lg">Standard</h3><span class="tag">Most chosen</span></div>
+          <div class="plan__price"><span class="h1 tabular">$99</span><span class="body-sm muted">per user / month</span></div>
+          <ul class="plan__list body-md">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Flexible subscription plans</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Customizable feature bundles</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>14-day free trial period</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Transparent pricing structure</span></li>
+          </ul>
+        </div>
+        <div class="plan__foot">
+          <a class="btn btn--primary btn--full" href="ckout-page.html?plan=standard">Start Standard trial</a>
+          <span class="label-lg muted">No credit card required</span>
+        </div>
+      </article>
+      <article class="plan reveal">
+        <div class="plan__top">
+          <div class="plan__head"><h3 class="label-lg">Pro</h3></div>
+          <div class="plan__price"><span class="h1 tabular">$199</span><span class="body-sm muted">per user / month</span></div>
+          <ul class="plan__list body-md">
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Flexible subscription plans</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Customizable feature bundles</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>14-day free trial period</span></li>
+            <li><svg aria-hidden="true" focusable="false"><use href="#i-check"></use></svg><span>Transparent pricing structure</span></li>
+          </ul>
+        </div>
+        <div class="plan__foot">
+          <a class="btn btn--secondary btn--full" href="ckout-page.html?plan=pro">Start Pro trial</a>
+          <span class="label-lg muted">No credit card required</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="proof-title">
+  <div class="container quote-wrap">
+    <div>
+      <span class="eyebrow label-lg intro__eyebrow">03 — Proof</span>
+      <h2 class="h3" id="proof-title">People are showing love all over social media.</h2>
+    </div>
+    <figure class="quote reveal">
+      <blockquote>I was skeptical at first, but Strivo exceeded my expectations. I can automate repetitive tasks and focus on the things that matter most.</blockquote>
+      <figcaption class="quote__cite label-lg"><span>Francis Mullins</span><span>&mdash;</span><span>@francismullins</span></figcaption>
+    </figure>
+    <div class="proof-strip" data-stagger="80">
+      <figure class="proof-item reveal"><blockquote class="body-lg">Onboarding took less than ten minutes, and the team could see every milestone right away.</blockquote><figcaption class="label-lg muted">Kevin Martin &middot; @kevmartin</figcaption></figure>
+      <figure class="proof-item reveal"><blockquote class="body-lg">Moving billing and reporting into Strivo cut our weekly admin work without changing how we work.</blockquote><figcaption class="label-lg muted">Elena Rostova &middot; @elenarostova</figcaption></figure>
+      <figure class="proof-item reveal"><blockquote class="body-lg">Every integration worked on the first try. Finance and product now share one live dashboard.</blockquote><figcaption class="label-lg muted">Daniel Brooks &middot; @dbrooks</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <div class="container faq">
+    <div>
+      <span class="eyebrow label-lg intro__eyebrow">04 — Questions</span>
+      <h2 class="h3" id="faq-title" data-reveal="text">Answers before you start.</h2>
+      <p class="body-md muted" style="margin-top: 15px; max-width: 360px">Still unsure? <a class="u-link" href="contact.html">Ask the team</a> and a person will reply.</p>
+    </div>
+    <div class="faq__list">
+      <details class="faq__item"><summary class="h5"><span>How does the 14-day trial work?</span><svg aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></summary><p class="body-md">You get full access to your chosen plan for 14 days. No credit card is needed to start, and you can cancel before the trial ends without being charged.</p></details>
+      <details class="faq__item"><summary class="h5"><span>Can I change plans later?</span><svg aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></summary><p class="body-md">Yes. Move between Basic, Standard, and Pro at any time from your workspace settings. The new rate applies from your next billing date.</p></details>
+      <details class="faq__item"><summary class="h5"><span>Which tools can I connect?</span><svg aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></summary><p class="body-md">Strivo connects with more than 300 apps, including calendars, chat, billing, and file storage. The Features page lists the main suites.</p></details>
+      <details class="faq__item"><summary class="h5"><span>Who do I contact for help?</span><svg aria-hidden="true" focusable="false"><use href="#i-plus"></use></svg></summary><p class="body-md">Write to hello@strivo.app or use the contact form. Every message goes to a person on the team.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta on-dark" aria-labelledby="cta-title">
+  <div class="cta__media" aria-hidden="true"><picture><source srcset="Rectangle%203192.webp" type="image/webp"><img src="Rectangle%203192.png" alt="" width="746" height="506" loading="lazy" decoding="async"></picture></div>
+  <div class="container cta__inner">
+    <span class="tag">14-day trial</span>
+    <h2 class="h2 cta__title" id="cta-title">Try Strivo for 14 days.</h2>
+    <p class="body-lg">Start with any plan, invite your team, and decide after two weeks of real work.</p>
+    <div class="btn-row"><a class="btn btn--light btn--wide" href="ckout-page.html">Start 14-day trial</a><a class="btn btn--glass btn--wide" href="contact.html">Book a walkthrough</a></div>
+  </div>
+</section>
+</main>
+<footer class="footer on-dark">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="logo logo--white" href="index.html" aria-label="Strivo home"><svg viewBox="0 0 108 22" aria-hidden="true"><use href="#strivo-logo"></use></svg></a>
+        <p class="body-md">Strivo brings billing, scheduling, and reporting into one calm workspace for teams that ship on a schedule.</p>
+        <a class="btn btn--light btn--sm" href="ckout-page.html">Start 14-day trial</a>
+      </div>
+      <div class="footer__col">
+        <h3 class="label-lg">Platform</h3>
+        <ul class="body-sm">
+          <li><a href="Features.html">Features</a></li>
+          <li><a href="Features.html#workflow">Workflow engine</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="label-lg">Company</h3>
+        <ul class="body-sm">
+          <li><a href="about.html">About</a></li>
+          <li><a href="about.html#team">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="label-lg">Resources</h3>
+        <ul class="body-sm">
+          <li><a href="index.html#faq">Questions</a></li>
+          <li><a href="about.html#journal">Journal</a></li>
+          <li><a href="ckout-page.html">Start a trial</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom label-lg">
+      <span>&copy; 2026 Strivo</span>
+      <span>hello@strivo.app</span>
+    </div>
+    <div class="footer__wordmark" aria-hidden="true">
+      <svg viewBox="0 0 1200 230" focusable="false"><text x="0" y="205" font-family="Geist, sans-serif" font-weight="700" font-size="260" letter-spacing="-8" textLength="1200" lengthAdjust="spacingAndGlyphs" fill="currentColor">STRIVO</text></svg>
+    </div>
+  </div>
+</footer>
+<div class="modal-backdrop" id="loginModal" hidden role="dialog" aria-modal="true" aria-labelledby="login-title">
+  <div class="modal-card">
+    <div class="modal-card__head">
+      <h2 class="h4" id="login-title">Log in to Strivo</h2>
+      <button class="icon-btn closeModalBtn" type="button" aria-label="Close log in dialog"><svg aria-hidden="true" focusable="false"><use href="#i-close"></use></svg></button>
+    </div>
+    <p class="body-md muted">Use the work email you signed up with.</p>
+    <form class="form-stack" data-validate novalidate>
+      <div class="field">
+  <div class="field__top"><label class="field__label" for="login-email">Work email</label></div>
+  <input class="field__input" id="login-email" name="login-email" type="email" placeholder="you@company.com" autocomplete="email" required aria-describedby="login-email-err">
+  <span class="field__error" id="login-email-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">That email looks incomplete. Check the part after the @.</span></span>
+</div>
+      <div class="field">
+  <div class="field__top"><label class="field__label" for="login-password">Password</label></div>
+  <input class="field__input" id="login-password" name="login-password" type="password" placeholder="Your password" autocomplete="current-password" required aria-describedby="login-password-err">
+  <span class="field__error" id="login-password-err" aria-live="polite"><span class="field__bang" aria-hidden="true">!</span><span class="field__msg">Enter your password to continue.</span></span>
+</div>
+      <button class="btn btn--primary btn--full" type="submit">Log in</button>
+      <p class="form-banner body-sm" data-form-status role="status" aria-live="polite" hidden>This is a demo workspace. Accounts open after your trial starts.</p>
+    </form>
+  </div>
+</div>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.3.1/dist/lenis.min.js"></script>
+<script defer src="script.js"></script>
 </body>
-
 </html>
