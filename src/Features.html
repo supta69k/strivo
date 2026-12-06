@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter+Tight:wght@300..700&display=swap">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="Icons-sm.webp 640w, Icons.webp 1124w" imagesizes="(max-width: 768px) 95vw, 1124px">
   <link href="./output.css" rel="stylesheet">
   <link href="style.css" rel="stylesheet">
 </head>
@@ -34,7 +35,7 @@
         </ul>
       </nav>
       <div class="flex items-center gap-2">
-        <button type="button" class="hidden border-2 px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn cursor-pointer">Log In</button>
+        <button type="button" class="hidden border border-[#110F16]/20 text-[#110F16] px-6 py-3 rounded-[33px] font-Inter-Tight transition-colors hover:border-[#2C34F6] hover:text-[#2C34F6] sm:block openModalBtn cursor-pointer">Log In</button>
         <button type="button" class="nav-toggle flex flex-col items-center justify-center gap-[5px] p-2.5 md:hidden cursor-pointer" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
           <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-transform duration-300"></span>
           <span class="block h-[2px] w-6 rounded bg-[#110F16] transition-opacity duration-300"></span>
@@ -60,7 +61,7 @@
         <h1 class="font-Fraunces text-[32px] sm:text-[42px] md:text-Fraunces-h3 leading-[120%] tracking-Fraunces-h3 text-[#110F16] text-center">
           Connect with 300+ popular apps
         </h1>
-        <p class="font-Inter-Tight text-[16px] sm:text-h2 text-center leading-h1 text-[#4F4F59]">
+        <p class="font-Inter-Tight text-[16px] sm:text-h2 text-center leading-h1 text-[#52525B]">
           There are many variations of passages of available, but the majority have suffered alteration in some form, by injected humour, or randomised words.
         </p>
       </div>
@@ -148,13 +149,13 @@
         </div>
 
         <div class="flex flex-col gap-6 sm:gap-8 lg:gap-[48px] w-full">
-          <blockquote data-testimonial-quote class="max-w-[587px] font-Fraunces text-[18px] sm:text-[21px] md:text-Fraunces-h5 leading-Fraunces-h5 text-[#101010] transition-opacity duration-200">
+          <blockquote data-testimonial-quote class="max-w-[587px] font-Fraunces text-[18px] sm:text-[21px] md:text-Fraunces-h5 leading-Fraunces-h5 text-[#110F16]">
             “Strivo has completely transformed how I manage my meetings! The automated scheduling and reminders have saved me so much time. No more back-and-forth emails, just smooth, seamless bookings. Highly recommend for anyone looking to streamline their workflow!”
           </blockquote>
           <div class="w-full flex flex-wrap gap-5 sm:gap-[30px] items-center justify-between lg:justify-start">
             <div class="flex flex-col gap-[4px]">
               <div data-testimonial-author class="font-Fraunces text-[20px] sm:text-Fraunces-h5 leading-Fraunces-h4 tracking-Fraunces-h4">Sarah Thomson</div>
-              <div data-testimonial-role class="font-Inter-Tight text-h4 leading-h4 tracking-[-0.28px] text-[#4D4845]">Marketing Consultant</div>
+              <div data-testimonial-role class="font-Inter-Tight text-h4 leading-h4 tracking-[-0.28px] text-[#52525B]">Marketing Consultant</div>
             </div>
             <div class="w-[2px] h-[46px] opacity-[0.1] bg-[#101010] hidden sm:block"></div>
             <div>
@@ -264,8 +265,8 @@
 
   <section class="flex items-center justify-center mt-20 md:mt-[160px] lg:mt-[200px] flex-col px-4">
     <div class="flex flex-col items-center justify-center gap-5 sm:gap-[30px] w-full max-w-[910px]">
-      <h2 class="font-Fraunces text-[34px] sm:text-[48px] md:text-[72px] text-center leading-h1 tracking-h1 text-[#1E1A1C]">Customer Stories</h2>
-      <p class="font-Inter-Tight text-center text-[16px] sm:text-h2 leading-h2 text-[#363435]">
+      <h2 class="font-Fraunces text-[34px] sm:text-[48px] md:text-[72px] text-center leading-[115%] tracking-[-1.5px] text-[#110F16]">Customer Stories</h2>
+      <p class="font-Inter-Tight text-center text-[16px] sm:text-h2 leading-h2 text-[#52525B]">
         We consider all the drivers of change gives you the blocks &amp; components you need to create a truly professional website — so you can save time and stay focused on it.
       </p>
     </div>
@@ -276,7 +277,7 @@
           <source srcset="BG.webp" type="image/webp">
           <img src="BG.png" alt="Customer story" class="w-full h-auto rounded-lg" width="306" height="200" loading="lazy" decoding="async">
         </picture>
-        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#1E1A1C]">Tripled Investment Returns with Strategic Planning</div>
+        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#110F16]">Tripled Investment Returns with Strategic Planning</div>
         <div class="font-Inter-Tight font-semibold text-h3 leading-h2 text-[#2C34F6]">Inity</div>
       </div>
 
@@ -285,7 +286,7 @@
           <source srcset="BG_2.webp" type="image/webp">
           <img src="BG_2.png" alt="Customer story" class="w-full h-auto rounded-lg" width="306" height="200" loading="lazy" decoding="async">
         </picture>
-        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#1E1A1C]">Tripled Investment Returns with Strategic Planning</div>
+        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#110F16]">Tripled Investment Returns with Strategic Planning</div>
         <div class="font-Inter-Tight font-semibold text-h3 leading-h2 text-[#2C34F6]">Inity</div>
       </div>
 
@@ -294,7 +295,7 @@
           <source srcset="BG_3.webp" type="image/webp">
           <img src="BG_3.png" alt="Customer story" class="w-full h-auto rounded-lg" width="306" height="200" loading="lazy" decoding="async">
         </picture>
-        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#1E1A1C]">Tripled Investment Returns with Strategic Planning</div>
+        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#110F16]">Tripled Investment Returns with Strategic Planning</div>
         <div class="font-Inter-Tight font-semibold text-h3 leading-h2 text-[#2C34F6]">Inity</div>
       </div>
 
@@ -303,7 +304,7 @@
           <source srcset="BG_4.webp" type="image/webp">
           <img src="BG_4.png" alt="Customer story" class="w-full h-auto rounded-lg" width="306" height="200" loading="lazy" decoding="async">
         </picture>
-        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#1E1A1C]">Tripled Investment Returns with Strategic Planning</div>
+        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#110F16]">Tripled Investment Returns with Strategic Planning</div>
         <div class="font-Inter-Tight font-semibold text-h3 leading-h2 text-[#2C34F6]">Inity</div>
       </div>
 
@@ -312,7 +313,7 @@
           <source srcset="BG_5.webp" type="image/webp">
           <img src="BG_5.png" alt="Customer story" class="w-full h-auto rounded-lg" width="306" height="200" loading="lazy" decoding="async">
         </picture>
-        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#1E1A1C]">Tripled Investment Returns with Strategic Planning</div>
+        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#110F16]">Tripled Investment Returns with Strategic Planning</div>
         <div class="font-Inter-Tight font-semibold text-h3 leading-h2 text-[#2C34F6]">Inity</div>
       </div>
 
@@ -321,7 +322,7 @@
           <source srcset="BG_6.webp" type="image/webp">
           <img src="BG_6.png" alt="Customer story" class="w-full h-auto rounded-lg" width="306" height="200" loading="lazy" decoding="async">
         </picture>
-        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#1E1A1C]">Tripled Investment Returns with Strategic Planning</div>
+        <div class="font-Inter-Tight text-h1 font-semibold leading-h2 text-[#110F16]">Tripled Investment Returns with Strategic Planning</div>
         <div class="font-Inter-Tight font-semibold text-h3 leading-h2 text-[#2C34F6]">Inity</div>
       </div>
     </div>
@@ -337,12 +338,12 @@
             <img src="Original Logo.png" alt="Strivo" class="h-[30px] w-auto" width="129" height="30" loading="lazy" decoding="async">
           </picture>
         </div>
-        <div class="text-[#4F4F59] font-Inter-Tight text-[16px] leading-[170%]">Strivo gives you the blocks needed to create a truly professional website for your SaaS.</div>
+        <div class="text-[#52525B] font-Inter-Tight text-[16px] leading-[170%]">Strivo gives you the blocks needed to create a truly professional website for your SaaS.</div>
       </div>
 
       <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Solutions">
         <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Solutions</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#52525B] text-[16px] leading-[170%]">
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
@@ -351,7 +352,7 @@
 
       <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Company">
         <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Company</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#52525B] text-[16px] leading-[170%]">
           <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">About</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Career</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="contact.html">Contact</a></li>
@@ -360,7 +361,7 @@
 
       <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Resource">
         <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Resource</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#52525B] text-[16px] leading-[170%]">
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Customers</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Strategic Finance</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="about.html">Ebooks &amp; Guides</a></li>
@@ -369,7 +370,7 @@
 
       <nav class="flex flex-col gap-5 sm:gap-[29px]" aria-label="Features">
         <div class="text-[#110F16] font-Inter-Tight text-[16px] font-medium leading-[170%]">Features</div>
-        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#4F4F59] text-[16px] leading-[170%]">
+        <ul class="gap-3 sm:gap-[16px] flex flex-col text-[#52525B] text-[16px] leading-[170%]">
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Freelancer</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Data Analytics</a></li>
           <li><a class="hover:text-[#2C34F6] transition-colors" href="Features.html">Small Business</a></li>
@@ -379,13 +380,13 @@
   </footer>
 
   <!-- log in modal -->
-  <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 backdrop-blur-xl hidden"
+  <div class="loginModal flex inset-0 items-center justify-center fixed z-50 p-4 bg-[#110F16]/45 backdrop-blur-md hidden"
     role="dialog" aria-modal="true" aria-label="Log in to Strivo">
     <div id="loginModal"
-      class="modal relative w-full max-w-[581px] max-h-[90dvh] overflow-y-auto rounded-[13px] border border-[#B3B3B3] bg-[#FFF] flex flex-col items-center justify-center px-5 sm:px-8 py-8 sm:py-12 min-h-0 sm:min-h-[520px]">
+      class="modal relative w-full max-w-[581px] max-h-[90dvh] overflow-y-auto rounded-[16px] border border-black/10 shadow-[0_24px_80px_rgba(17,15,22,0.16)] bg-[#FFF] flex flex-col items-center justify-center px-5 sm:px-8 py-8 sm:py-12 min-h-0 sm:min-h-[520px]">
       <div class="modal-content flex flex-col items-center justify-center w-full">
         <button type="button" aria-label="Close login dialog"
-          class="closeModalBtn absolute right-4 sm:right-5 top-3 sm:top-4 text-[32px] leading-none text-[#4F4F59] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
+          class="closeModalBtn absolute right-4 sm:right-5 top-3 sm:top-4 text-[32px] leading-none text-[#52525B] hover:text-[#110F16] transition-colors cursor-pointer">&times;</button>
         <div class="flex items-center justify-center">
           <picture>
             <source srcset="strivo%20Logo.webp" type="image/webp">
@@ -394,22 +395,22 @@
         </div>
 
         <div class="flex flex-col items-center justify-center mt-6 sm:mt-10">
-          <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#000]">Welcome Back</h2>
-          <p class="text-center font-Inter-Tight text-[16px] sm:text-h1 leading-[140%] tracking-h1 text-[#4D4D4D]">Please log in to continue</p>
+          <h2 class="text-[28px] sm:text-[36px] md:text-[40px] font-Fraunces leading-Fraunces-h4 tracking-h1 text-center text-[#110F16]">Welcome Back</h2>
+          <p class="text-center font-Inter-Tight text-[16px] sm:text-h1 leading-[140%] tracking-h1 text-[#52525B]">Please log in to continue</p>
         </div>
 
         <form class="flex flex-col items-center justify-center w-full">
           <div class="input-group w-full flex justify-center">
             <input type="email" placeholder="Email" aria-label="Email" autocomplete="email"
-              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-6 sm:mt-10 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F4F4F6] rounded-[33px] text-center text-base px-5 mt-6 sm:mt-10 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
           </div>
           <div class="input-group w-full flex justify-center">
             <input type="password" placeholder="Password" aria-label="Password" autocomplete="current-password"
-              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F2F2F2] rounded-[33px] text-center text-base px-5 mt-4 sm:mt-7 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
+              class="w-full max-w-[421px] h-[54px] sm:h-[57px] bg-[#F4F4F6] rounded-[33px] text-center text-base px-5 mt-4 sm:mt-7 focus:outline-none focus:ring-2 focus:ring-[#2C34F6]" required>
           </div>
           <div class="w-full flex justify-center">
             <button type="submit"
-              class="w-full max-w-[230px] h-[51px] flex justify-center items-center bg-[#3189FE] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-7 sm:mt-[33px] transition-colors hover:bg-[#2C34F6] cursor-pointer">Log in</button>
+              class="w-full max-w-[230px] h-[51px] flex justify-center items-center bg-[#2C34F6] text-[#FFF] font-Inter-Tight text-h3 font-medium tracking-h1 leading-h2 rounded-[34px] mt-7 sm:mt-[33px] transition-colors hover:bg-[#1F27D6] cursor-pointer">Log in</button>
           </div>
         </form>
       </div>
@@ -418,6 +419,7 @@
 
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
   <script defer src="script.js"></script>
 </body>
 

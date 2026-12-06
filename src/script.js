@@ -1,6 +1,7 @@
 /* ============================================================
    Strivo — shared scripts (all pages)
-   Requires: gsap 3.13 + ScrollTrigger (+ SplitText on index/about)
+   Requires: gsap 3.13 + ScrollTrigger (+ SplitText on index/about,
+   optional Lenis for buttery Editorial Taste wheel scrolling).
    Everything is guarded so pages without a feature still work.
    ============================================================ */
 
@@ -13,11 +14,77 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const canHover = window.matchMedia("(hover: hover)").matches;
 
-  if (hasGsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
-  if (hasGsap && window.SplitText) gsap.registerPlugin(SplitText);
+  if (hasGsap) {
+    gsap.defaults({ ease: "expo.out", duration: 0.9 });
+    if (window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
+    if (window.SplitText) gsap.registerPlugin(SplitText);
+  }
+
+  // Never stall hero/heading reveals if fonts load slowly (800ms cap)
+  const fontsReady =
+    document.fonts && document.fonts.ready
+      ? Promise.race([document.fonts.ready, new Promise((resolve) => setTimeout(resolve, 800))])
+      : Promise.resolve();
 
   /* ----------------------------------------------------------
-     1. Mobile navigation (hamburger)
+     0. Smooth wheel scroll (Lenis synced to GSAP ticker)
+     ---------------------------------------------------------- */
+  let lenis = null;
+  if (!reduceMotion && typeof window.Lenis !== "undefined") {
+    lenis = new window.Lenis({
+      lerp: 0.09,
+      smoothWheel: true,
+      autoRaf: !hasGsap,
+    });
+
+    if (hasGsap) {
+      if (window.ScrollTrigger) {
+        lenis.on("scroll", ScrollTrigger.update);
+      }
+      gsap.ticker.add((time) => {
+        lenis.raf(time * 1000);
+      });
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    // Smooth in-page anchor links below sticky navbar
+    $$('a[href^="#"]').forEach((anchor) => {
+      const id = anchor.getAttribute("href");
+      if (!id || id === "#") return;
+      anchor.addEventListener("click", (e) => {
+        const target = $(id);
+        if (!target) return;
+        e.preventDefault();
+        lenis.scrollTo(target, { offset: -88, duration: 1.2 });
+      });
+    });
+  }
+
+  /* ----------------------------------------------------------
+     0b. Sticky navbar hairline state on scroll (rAF-throttled)
+     ---------------------------------------------------------- */
+  const navbar = $("header.navbar");
+  if (navbar) {
+    let navTicking = false;
+    const syncNavbar = () => {
+      navbar.classList.toggle("is-scrolled", window.scrollY > 12);
+      navTicking = false;
+    };
+    syncNavbar();
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (!navTicking) {
+          navTicking = true;
+          requestAnimationFrame(syncNavbar);
+        }
+      },
+      { passive: true }
+    );
+  }
+
+  /* ----------------------------------------------------------
+     1. Mobile navigation (hamburger — compositor-only reveal)
      ---------------------------------------------------------- */
   const navToggle = $(".nav-toggle");
   const mobileMenu = $(".mobile-menu");
@@ -27,7 +94,7 @@
     mobileMenu.classList.add("hidden");
     navToggle.classList.remove("open");
     navToggle.setAttribute("aria-expanded", "false");
-    if (hasGsap) gsap.set(mobileMenu, { clearProps: "height,opacity" });
+    if (hasGsap) gsap.set(mobileMenu, { clearProps: "transform,opacity" });
   }
 
   if (navToggle && mobileMenu) {
@@ -38,13 +105,13 @@
       if (hasGsap && !reduceMotion && open) {
         gsap.fromTo(
           mobileMenu,
-          { height: 0, opacity: 0 },
+          { y: -8, opacity: 0 },
           {
-            height: "auto",
+            y: 0,
             opacity: 1,
-            duration: 0.3,
-            ease: "power2.out",
-            clearProps: "height,opacity",
+            duration: 0.36,
+            ease: "expo.out",
+            clearProps: "transform,opacity",
           }
         );
       }
@@ -61,7 +128,7 @@
   }
 
   /* ----------------------------------------------------------
-     2. Login modal (animated open/close, Esc + outside click)
+     2. Login modal (Editorial Taste expo-out open/close)
      ---------------------------------------------------------- */
   const loginModal = $(".loginModal");
   const modalCard = loginModal ? $(".modal", loginModal) : null;
@@ -73,16 +140,17 @@
     modalOpen = true;
     loginModal.classList.remove("hidden");
     document.body.style.overflow = "hidden";
+    if (lenis) lenis.stop();
     if (hasGsap && !reduceMotion) {
-      gsap.fromTo(loginModal, { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power1.out" });
+      gsap.fromTo(loginModal, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "expo.out" });
       gsap.fromTo(
         modalCard,
-        { y: 24, scale: 0.96, opacity: 0 },
-        { y: 0, scale: 1, opacity: 1, duration: 0.35, ease: "power3.out" }
+        { y: 20, scale: 0.97, opacity: 0 },
+        { y: 0, scale: 1, opacity: 1, duration: 0.45, ease: "expo.out" }
       );
     }
     const firstInput = $("input", loginModal);
-    if (firstInput) setTimeout(() => firstInput.focus(), 120);
+    if (firstInput) setTimeout(() => firstInput.focus(), 140);
   }
 
   function closeModal() {
@@ -90,11 +158,12 @@
     const hide = () => {
       loginModal.classList.add("hidden");
       document.body.style.overflow = "";
+      if (lenis) lenis.start();
       modalOpen = false;
     };
     if (hasGsap && !reduceMotion) {
-      gsap.to(loginModal, { opacity: 0, duration: 0.18, ease: "power1.in", onComplete: hide });
-      gsap.to(modalCard, { y: 16, scale: 0.97, duration: 0.18, ease: "power1.in" });
+      gsap.to(loginModal, { opacity: 0, duration: 0.2, ease: "power2.in", onComplete: hide });
+      gsap.to(modalCard, { y: 12, scale: 0.98, opacity: 0, duration: 0.2, ease: "power2.in" });
     } else {
       hide();
     }
@@ -119,31 +188,31 @@
   );
 
   /* ----------------------------------------------------------
-     3. Hero intro (index) — words+chars SplitText (word-wrap safe)
+     3. Hero intro (index) — words+chars SplitText (expo.out)
      ---------------------------------------------------------- */
   const heroHeader = $(".header");
   if (heroHeader && hasGsap && window.SplitText && !reduceMotion) {
-    document.fonts.ready.then(() => {
+    fontsReady.then(() => {
       const split = SplitText.create(heroHeader, { type: "words,chars", mask: "chars" });
       gsap
-        .timeline({ defaults: { ease: "power3.out" } })
+        .timeline({ defaults: { ease: "expo.out" } })
         .from(split.chars, {
-          yPercent: 120,
+          yPercent: 112,
           opacity: 0,
-          stagger: 0.02,
-          duration: 0.6,
+          stagger: 0.016,
+          duration: 0.75,
         })
-        .from(".header-body", { y: 20, opacity: 0, duration: 0.65 }, "-=0.3")
-        .from(".box", { y: 18, scale: 0.97, opacity: 0, duration: 0.45 }, "-=0.45")
-        .from(".box2 > *", { y: 12, opacity: 0, duration: 0.35, stagger: 0.1 }, "-=0.25");
+        .from(".header-body", { y: 20, opacity: 0, duration: 0.75 }, "-=0.45")
+        .from(".box", { y: 16, opacity: 0, duration: 0.6 }, "-=0.52")
+        .from(".box2 > *", { y: 12, opacity: 0, duration: 0.5, stagger: 0.08 }, "-=0.4");
     });
   }
 
   /* ----------------------------------------------------------
-     4. Section headings — SplitText lines with autoSplit resize reflow
+     4. Section headings — SplitText lines with autoSplit reflow
      ---------------------------------------------------------- */
   if (hasGsap && window.SplitText && !reduceMotion) {
-    document.fonts.ready.then(() => {
+    fontsReady.then(() => {
       $$(".making").forEach((el) => {
         SplitText.create(el, {
           type: "lines",
@@ -153,16 +222,16 @@
           onSplit(self) {
             return gsap.fromTo(
               self.lines,
-              { yPercent: 110 },
+              { yPercent: 112 },
               {
                 yPercent: 0,
-                duration: 0.85,
-                stagger: 0.1,
+                duration: 0.95,
+                stagger: 0.08,
                 ease: "expo.out",
                 scrollTrigger: {
                   trigger: el,
-                  start: "top 85%",
-                  toggleActions: "play none none none",
+                  start: "top 86%",
+                  once: true,
                 },
               }
             );
@@ -173,13 +242,13 @@
   }
 
   /* ----------------------------------------------------------
-     5. Dashboard image — scrubbed scale + parallax
+     5. Dashboard image — subtle scrubbed settle + parallax
      ---------------------------------------------------------- */
   const dashboard = $(".dashboard");
   if (dashboard && hasGsap && !reduceMotion) {
     gsap.fromTo(
       dashboard,
-      { scale: 0.9, opacity: 0, y: 40 },
+      { scale: 0.94, opacity: 0.85, y: 28 },
       {
         scale: 1,
         opacity: 1,
@@ -189,7 +258,7 @@
           trigger: dashboard,
           start: "top 95%",
           end: "top 45%",
-          scrub: 1,
+          scrub: 0.8,
         },
       }
     );
@@ -201,16 +270,18 @@
   const pricingCards = [$(".card-1"), $(".card-2"), $(".card-3")].filter(Boolean);
   if (pricingCards.length) {
     if (hasGsap && !reduceMotion) {
-      gsap.set(pricingCards, { opacity: 0 });
+      gsap.set(pricingCards, { opacity: 0, y: 24 });
       gsap.to(pricingCards, {
         opacity: 1,
-        duration: 0.8,
-        stagger: 0.12,
-        ease: "power2.out",
+        y: 0,
+        duration: 0.9,
+        stagger: 0.08,
+        ease: "expo.out",
+        clearProps: "transform",
         scrollTrigger: {
           trigger: pricingCards[0].parentElement,
-          start: "top 82%",
-          toggleActions: "play none none none",
+          start: "top 84%",
+          once: true,
         },
       });
     }
@@ -237,7 +308,7 @@
 
   /* ----------------------------------------------------------
      7. Marquees — seamless wide-screen clone, ResizeObserver,
-        and offscreen pause via IntersectionObserver
+        offscreen pause + dynamic will-change via IntersectionObserver
      ---------------------------------------------------------- */
   function initMarquee(container) {
     const track = container.firstElementChild;
@@ -248,7 +319,6 @@
     const halfCount = Math.floor(baseCards.length / 2) || baseCards.length;
     const baseItems = baseCards.slice(0, halfCount);
 
-    // Ensure one half is always wider than container + buffer on ultrawide displays
     const ensureCoverage = () => {
       const targetWidth = container.clientWidth + 160;
       let guard = 0;
@@ -281,8 +351,8 @@
       repeat: -1,
     });
 
-    const slow = () => gsap.to(tween, { timeScale: 0, duration: 0.35, overwrite: true });
-    const resume = () => gsap.to(tween, { timeScale: 1, duration: 0.35, overwrite: true });
+    const slow = () => gsap.to(tween, { timeScale: 0, duration: 0.45, ease: "expo.out", overwrite: true });
+    const resume = () => gsap.to(tween, { timeScale: 1, duration: 0.45, ease: "expo.out", overwrite: true });
     if (canHover) {
       container.addEventListener("mouseenter", slow);
       container.addEventListener("mouseleave", resume);
@@ -294,6 +364,7 @@
       resizeTimer = setTimeout(() => {
         ensureCoverage();
         const progress = tween.progress();
+        const wasPaused = tween.paused();
         tween.kill();
         gsap.set(track, { x: reverse ? getDistance() : 0 });
         tween = gsap.to(track, {
@@ -301,6 +372,7 @@
           duration: getDuration(),
           ease: "none",
           repeat: -1,
+          paused: wasPaused,
         });
         tween.progress(progress);
       }, 150);
@@ -318,13 +390,20 @@
       const io = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
-            if (entry.isIntersecting) tween.play();
-            else tween.pause();
+            if (entry.isIntersecting) {
+              track.classList.add("marquee-active");
+              tween.play();
+            } else {
+              tween.pause();
+              track.classList.remove("marquee-active");
+            }
           });
         },
         { rootMargin: "120px 0px" }
       );
       io.observe(container);
+    } else {
+      track.classList.add("marquee-active");
     }
   }
 
@@ -333,22 +412,28 @@
   }
 
   /* ----------------------------------------------------------
-     8. Generic scroll reveals — any element with data-reveal
+     8. Generic scroll reveals — compositor-only expo.out rise
      ---------------------------------------------------------- */
   if (hasGsap && !reduceMotion) {
     $$("[data-reveal]").forEach((el) => {
-      gsap.set(el, { y: 32, opacity: 0 });
+      gsap.set(el, { y: 28, opacity: 0 });
       gsap.to(el, {
         y: 0,
         opacity: 1,
-        duration: 0.8,
-        ease: "power3.out",
+        duration: 0.95,
+        ease: "expo.out",
+        clearProps: "transform",
         scrollTrigger: {
           trigger: el,
           start: "top 88%",
-          toggleActions: "play none none none",
+          once: true,
         },
       });
+    });
+
+    // Keep ScrollTrigger coordinates accurate after all images/fonts settle
+    window.addEventListener("load", () => {
+      if (window.ScrollTrigger) ScrollTrigger.refresh();
     });
   }
 
@@ -357,26 +442,23 @@
      ---------------------------------------------------------- */
   const aboutSplit = $(".split");
   if (aboutSplit && hasGsap && window.SplitText && !reduceMotion) {
-    document.fonts.ready.then(() => {
+    fontsReady.then(() => {
       const split = SplitText.create(aboutSplit, {
         type: "words,chars",
         mask: "chars",
         charsClass: "split-char",
       });
-      gsap.set(split.chars, {
-        yPercent: "random([-120, 120])",
-        xPercent: "random([-60, 60])",
-      });
+      gsap.set(split.chars, { yPercent: 112, opacity: 0 });
       gsap.to(split.chars, {
         yPercent: 0,
-        xPercent: 0,
-        duration: 0.6,
-        ease: "power3.out",
-        stagger: { from: "random", amount: 0.6 },
+        opacity: 1,
+        duration: 0.85,
+        ease: "expo.out",
+        stagger: { amount: 0.42 },
         scrollTrigger: {
           trigger: aboutSplit,
-          start: "top 82%",
-          toggleActions: "play none none none",
+          start: "top 84%",
+          once: true,
         },
       });
     });
@@ -415,12 +497,12 @@
       gsap.to(counter, {
         value: target,
         duration: 1.6,
-        ease: "power2.out",
+        ease: "expo.out",
         snap: { value: 1 },
         onUpdate: () => {
           el.textContent = prefix + Math.round(counter.value) + suffix;
         },
-        scrollTrigger: { trigger: el, start: "top 85%", toggleActions: "play none none none" },
+        scrollTrigger: { trigger: el, start: "top 86%", once: true },
       });
     });
   }
@@ -463,12 +545,14 @@
       const item = testimonials[idx];
       if (!quoteEl || !authorEl || !roleEl) return;
       quoteEl.style.opacity = "0";
+      quoteEl.style.transform = "translateY(6px)";
       setTimeout(() => {
         quoteEl.textContent = item.quote;
         authorEl.textContent = item.author;
         roleEl.textContent = item.role;
         quoteEl.style.opacity = "1";
-      }, 150);
+        quoteEl.style.transform = "translateY(0)";
+      }, 170);
     };
 
     if (prevBtn) prevBtn.addEventListener("click", () => renderTestimonial(idx - 1));
@@ -484,8 +568,11 @@
     contactForm.addEventListener("submit", (e) => {
       e.preventDefault();
       successPopup.classList.remove("hidden");
+      if (hasGsap && !reduceMotion) {
+        gsap.fromTo(successPopup, { y: -12, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "expo.out" });
+      }
       contactForm.reset();
-      setTimeout(() => successPopup.classList.add("hidden"), 3000);
+      setTimeout(() => successPopup.classList.add("hidden"), 3200);
     });
   }
 
@@ -511,10 +598,10 @@
           t.setAttribute("aria-selected", String(active));
           t.classList.toggle("bg-white", active);
           t.classList.toggle("border", active);
-          t.classList.toggle("border-[#2684ff]", active);
-          t.classList.toggle("shadow-[2px_1px_21px_0_rgba(0,0,0,0.08)]", active);
-          t.classList.toggle("text-black", active);
-          t.classList.toggle("text-black/70", !active);
+          t.classList.toggle("border-[#2C34F6]", active);
+          t.classList.toggle("shadow-[0_4px_16px_rgba(17,15,22,0.08)]", active);
+          t.classList.toggle("text-[#110F16]", active);
+          t.classList.toggle("text-[#52525B]", !active);
         });
         if (cardFields) cardFields.classList.toggle("hidden", mode !== "card");
         if (paypalNote) paypalNote.classList.toggle("hidden", mode !== "paypal");

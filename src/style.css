@@ -1,6 +1,25 @@
 /* ============================================================
    Strivo — custom styles on top of Tailwind (output.css)
+   Restrained Editorial Taste polish (typography, color, motion)
    ============================================================ */
+
+:root {
+  --brand: #2C34F6;
+  --brand-hover: #1F27D6;
+  --coral: #FF8473;
+  --ink: #110F16;
+  --muted: #52525B;
+  --surface: #F8F8FA;
+  --hairline: rgba(17, 15, 22, 0.08);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+}
+
+/* Smooth cross-document fade when navigating between pages */
+@view-transition {
+  navigation: auto;
+}
 
 html {
   scroll-behavior: smooth;
@@ -9,10 +28,78 @@ html {
   background-color: #ffffff;
   color-scheme: light;
   overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+html.lenis {
+  scroll-behavior: auto;
 }
 
 body {
   overflow-x: clip;
+  font-family: "Inter Tight", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background-color: #ffffff;
+}
+
+/* ------------------------------------------------------------
+   Typography craft (Fraunces + Inter Tight)
+   ------------------------------------------------------------ */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.stat-num,
+.price-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Prevent SplitText masks from clipping Fraunces descenders (g, y, p, q) */
+.split-line {
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+
+/* Accessible focus ring & subtle tactile press */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+button:active:not(:disabled),
+a.btn-press:active {
+  transform: translateY(1px);
+}
+
+/* ------------------------------------------------------------
+   Sticky navbar — crisp hairline on scroll
+   ------------------------------------------------------------ */
+header.navbar {
+  border-bottom: 1px solid transparent;
+  transition: border-color 300ms var(--ease-out), background-color 300ms var(--ease-out);
+}
+
+header.navbar.is-scrolled {
+  border-bottom-color: var(--hairline);
+  background-color: rgba(255, 255, 255, 0.92);
 }
 
 /* ------------------------------------------------------------
@@ -40,73 +127,91 @@ body {
 .card-1,
 .card-2,
 .card-3 {
-  transition: transform 0.3s ease, background-color 0.3s ease,
-    box-shadow 0.3s ease, border-radius 0.3s ease;
+  transition:
+    transform 450ms var(--ease-out),
+    background-color 350ms var(--ease-out),
+    border-color 350ms var(--ease-out);
 }
 
 .card-1.active,
 .card-3.active {
-  background: #2C34F6 !important;
+  background: var(--brand) !important;
+  border-color: transparent !important;
   border-radius: 16px !important;
-  box-shadow: 0 8px 32px rgba(44, 52, 246, 0.15) !important;
+  box-shadow: 0 18px 42px rgba(44, 52, 246, 0.18) !important;
   z-index: 10 !important;
 }
 
 @media (min-width: 1024px) {
   .card-1.active,
   .card-3.active {
-    transform: scale(1.04) !important;
+    transform: translateY(-4px) scale(1.03) !important;
   }
 }
 
 .card-1.active *,
 .card-3.active * {
-  color: #FFF !important;
+  color: #ffffff !important;
 }
 
 .card-2:not(.active) {
-  background: #FFF !important;
-  transform: scale(1) !important;
+  background: #ffffff !important;
+  transform: translateY(0) scale(1) !important;
   z-index: 0 !important;
+  border-color: var(--hairline) !important;
 }
 
 .card-2:not(.active) * {
-  color: #110F16 !important;
+  color: var(--ink) !important;
 }
 
 /* Keep the divider readable in both states */
 .card-1.active .line-1,
 .card-3.active .line-3 {
-  background: #FFF;
-  opacity: 0.7;
+  background: #ffffff;
+  opacity: 0.35;
 }
 
 .card-2:not(.active) .line-2 {
-  background: black;
-  opacity: 1;
+  background: var(--ink);
+  opacity: 0.14;
 }
 
 .card-1.active .price-button-1,
 .card-3.active .price-button-3 {
-  background: #FFF !important;
-  color: #110F16 !important;
+  background: #ffffff !important;
+  color: var(--ink) !important;
 }
 
 /* ------------------------------------------------------------
-   About page — team card touch/keyboard flip state
+   About page — team card & editorial hover motion
    ------------------------------------------------------------ */
+.pic > picture > img,
+.pic > img {
+  transition: transform 900ms var(--ease-out);
+}
+
+.pic .card-content {
+  transition: transform 550ms var(--ease-out);
+}
+
 .pic.is-flipped .card-content {
   transform: translateY(0);
 }
 
 .pic.is-flipped > picture > img,
 .pic.is-flipped > img {
-  transform: scale(1.08);
+  transform: scale(1.06);
+}
+
+/* Testimonial quote swap */
+[data-testimonial-quote] {
+  transition: opacity 280ms var(--ease-out), transform 360ms var(--ease-out);
 }
 
 /* ------------------------------------------------------------
    Marquee tracks — GSAP drives the motion (see script.js);
-   CSS only provides the layout primitives.
+   will-change is toggled only while visible in viewport.
    ------------------------------------------------------------ */
 .brand-carousel-container {
   width: 100%;
@@ -119,6 +224,9 @@ body {
 .testimonial-carousel-track-2 {
   display: flex;
   width: max-content;
+}
+
+.marquee-active {
   will-change: transform;
 }
 
@@ -128,10 +236,10 @@ body {
 }
 
 /* ------------------------------------------------------------
-   Hamburger icon → X
+   Hamburger icon -> X
    ------------------------------------------------------------ */
 .nav-toggle span {
-  transition: transform 0.3s ease, opacity 0.3s ease;
+  transition: transform 320ms var(--ease-out), opacity 220ms var(--ease-out);
 }
 
 .nav-toggle.open span:nth-child(1) {
@@ -148,12 +256,19 @@ body {
 
 /* Respect users who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+
   html {
     scroll-behavior: auto;
   }
 
-  .nav-toggle span {
-    transition: none;
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 
   [data-marquee] {

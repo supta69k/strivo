@@ -1,9 +1,20 @@
-@import "tailwindcss";
+@import "tailwindcss" source(".");
 
 @theme {
-  --font-Fraunces: "Fraunces";
-  --font-Inter-Tight: "Inter Tight";
-  --font-Space-Grotesk: "Space Grotesk";
+  --font-Fraunces: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-Inter-Tight: "Inter Tight", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Brand & editorial neutral tokens */
+  --color-brand: #2C34F6;
+  --color-brand-hover: #1F27D6;
+  --color-coral: #FF8473;
+  --color-ink: #110F16;
+  --color-muted: #52525B;
+  --color-surface: #F8F8FA;
+
+  /* Editorial Taste easing curves */
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-editorial-io: cubic-bezier(0.65, 0, 0.35, 1);
 
   /* Fraunces display scale */
   --text-Fraunces-h1: 72px;
@@ -15,13 +26,13 @@
   --leading-Fraunces-h1: 110%;
   --leading-Fraunces-h2: 120%;
   --leading-Fraunces-h3: 120%;
-  --leading-Fraunces-h4: 140%;
-  --leading-Fraunces-h5: 160%;
+  --leading-Fraunces-h4: 135%;
+  --leading-Fraunces-h5: 155%;
 
-  --tracking-Fraunces-h1: -3px;
-  --tracking-Fraunces-h2: -2px;
-  --tracking-Fraunces-h3: -0.5px;
-  --tracking-Fraunces-h4: -0.8px;
+  --tracking-Fraunces-h1: -2.5px;
+  --tracking-Fraunces-h2: -1.8px;
+  --tracking-Fraunces-h3: -0.6px;
+  --tracking-Fraunces-h4: -0.6px;
 
   /* Inter Tight body scale */
   --text-h1: 20px;
@@ -29,13 +40,10 @@
   --text-h3: 16px;
   --text-h4: 14px;
 
-  --leading-h1: 170%;
+  --leading-h1: 165%;
   --leading-h2: 155%;
-  --leading-h4: 180%;
+  --leading-h4: 170%;
 
-  --tracking-h1: -0.6px;
+  --tracking-h1: -0.4px;
   --tracking-h2: -0.1px;
 }
-
-@plugin "tailwindcss-motion";
-@plugin "tailwindcss-intersect";
